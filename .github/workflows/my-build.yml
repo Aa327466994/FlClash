@@ -16,14 +16,13 @@ jobs:
         with:
           submodules: recursive
 
-      - name: Create a throwaway signing key
+      - name: Setup Android signing
         run: |
-          PASS=$(openssl rand -hex 16)
-          keytool -genkeypair -keystore android/app/keystore.jks -alias myvpn -keyalg RSA -keysize 2048 -validity 10000 -storepass "$PASS" -keypass "$PASS" -dname "CN=MyVPN"
+          echo "${{ secrets.KEYSTORE }}" | base64 --decode > android/app/keystore.jks
           {
-            echo "keyAlias=myvpn"
-            echo "storePassword=$PASS"
-            echo "keyPassword=$PASS"
+            echo "keyAlias=${{ secrets.KEY_ALIAS }}"
+            echo "storePassword=${{ secrets.STORE_PASSWORD }}"
+            echo "keyPassword=${{ secrets.KEY_PASSWORD }}"
           } >> android/local.properties
 
       - name: Setup Go
