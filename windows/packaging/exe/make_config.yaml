@@ -1,7 +1,7 @@
 script_template: inno_setup.iss
-app_id: 728B3532-C74B-4870-9068-BE70FE12A3E6
+app_id: D4E8A1B7-3C92-4F65-8B0A-6E1C9F2A7D53
 app_name: chilibaby
-publisher: chen08209
+publisher: chilibaby
 publisher_url: https://github.com/chen08209/chilibaby
 display_name: chilibaby
 executable_name: chilibaby.exe
