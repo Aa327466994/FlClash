@@ -1278,7 +1278,7 @@ void main() {
       loadAppLocalizations(const Locale('en'));
       originalLastConfigMd5 = globalState.lastConfigMd5;
       globalState.packageInfo = PackageInfo(
-        appName: 'FlClash',
+        appName: 'ChiliRocket',
         packageName: 'com.chilirocket.app',
         version: '0.0.0',
         buildNumber: '0',

@@ -26,7 +26,7 @@ void main() {
   setUpAll(() {
     core = MockCoreHandlerInterface();
     globalState.packageInfo = PackageInfo(
-      appName: 'FlClash',
+      appName: 'ChiliRocket',
       packageName: 'com.chilirocket.app',
       version: runningVersion,
       buildNumber: '1',

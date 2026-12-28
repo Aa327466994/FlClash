@@ -771,7 +771,7 @@ tun:
 
     setUp(() async {
       loadAppLocalizations(const Locale('en'));
-      home = Directory.systemTemp.createTempSync('flclash-custom-import-');
+      home = Directory.systemTemp.createTempSync('ChiliRocket-custom-import-');
       await useAppPaths(home);
       testDatabase = db.Database(NativeDatabase.memory());
       db.database = testDatabase;
