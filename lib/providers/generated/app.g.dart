@@ -90,17 +90,17 @@ final class PackageIconSourceProvider
 
 String _$packageIconSourceHash() => r'382b2ece75e0827f4f89f37861cc228cb7f5936c';
 
-/// Android: su is there and granted FlClash's last request.
+/// Android: su is there and granted ChiliRocket's last request.
 
 @ProviderFor(rootAccess)
 final rootAccessProvider = RootAccessProvider._();
 
-/// Android: su is there and granted FlClash's last request.
+/// Android: su is there and granted ChiliRocket's last request.
 
 final class RootAccessProvider
     extends $FunctionalProvider<AsyncValue<bool>, bool, FutureOr<bool>>
     with $FutureModifier<bool>, $FutureProvider<bool> {
-  /// Android: su is there and granted FlClash's last request.
+  /// Android: su is there and granted ChiliRocket's last request.
   RootAccessProvider._()
     : super(
         from: null,
