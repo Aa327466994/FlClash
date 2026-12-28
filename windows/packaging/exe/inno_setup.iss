@@ -55,7 +55,7 @@ begin
   end;
 end;
 
-// chilibaby and chilibaby rs ship processes of the same names, so a name alone
+// chilirocket and chilirocket rs ship processes of the same names, so a name alone
 // would also end the other installation's.
 procedure KillProcesses;
 var
@@ -65,7 +65,7 @@ begin
   AppDir := AddBackslash(ExpandConstant('{app}'));
   StringChangeEx(AppDir, '''', '''''', True);
   Exec('powershell.exe',
-    '-NoProfile -NonInteractive -Command "Get-Process -Name chilibaby,FlClashCore,FlClashHelperService -ErrorAction SilentlyContinue | ' +
+    '-NoProfile -NonInteractive -Command "Get-Process -Name chilirocket,FlClashCore,FlClashHelperService -ErrorAction SilentlyContinue | ' +
     'Where-Object { $_.Path -and $_.Path.StartsWith(''' + AppDir + ''', [StringComparison]::OrdinalIgnoreCase) } | Stop-Process -Force"',
     '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
 end;
@@ -151,10 +151,10 @@ end;
 // windows/runner/Runner.rc.
 procedure RemoveUserData;
 begin
-  DelTree(ExpandConstant('{userappdata}\chilibaby\chilibaby'), True, True, True);
-  DelTree(ExpandConstant('{localappdata}\chilibaby\chilibaby'), True, True, True);
-  RemoveDir(ExpandConstant('{userappdata}\chilibaby'));
-  RemoveDir(ExpandConstant('{localappdata}\chilibaby'));
+  DelTree(ExpandConstant('{userappdata}\chilirocket\chilirocket'), True, True, True);
+  DelTree(ExpandConstant('{localappdata}\chilirocket\chilirocket'), True, True, True);
+  RemoveDir(ExpandConstant('{userappdata}\chilirocket'));
+  RemoveDir(ExpandConstant('{localappdata}\chilirocket'));
 end;
 
 procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
