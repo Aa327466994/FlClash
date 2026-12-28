@@ -1,7 +1,7 @@
 import 'dart:ffi' show Abi;
 import 'dart:io';
 
-import 'package:fl_clash/common/release_asset.dart';
+import 'package:chili_rocket/common/release_asset.dart';
 import 'package:path/path.dart' as p;
 
 import 'manifest.dart';

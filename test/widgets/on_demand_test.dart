@@ -1,16 +1,16 @@
 import 'dart:async';
 
-import 'package:fl_clash/common/constant.dart';
-import 'package:fl_clash/l10n/l10n.dart';
-import 'package:fl_clash/plugins/wifi_ssid.dart';
-import 'package:fl_clash/providers/app.dart';
-import 'package:fl_clash/providers/config.dart';
-import 'package:fl_clash/providers/on_demand.dart';
-import 'package:fl_clash/providers/state.dart';
-import 'package:fl_clash/state.dart';
-import 'package:fl_clash/ui/icons/icons.dart';
-import 'package:fl_clash/views/config/on_demand.dart';
-import 'package:fl_clash/widgets/widgets.dart';
+import 'package:chili_rocket/common/constant.dart';
+import 'package:chili_rocket/l10n/l10n.dart';
+import 'package:chili_rocket/plugins/wifi_ssid.dart';
+import 'package:chili_rocket/providers/app.dart';
+import 'package:chili_rocket/providers/config.dart';
+import 'package:chili_rocket/providers/on_demand.dart';
+import 'package:chili_rocket/providers/state.dart';
+import 'package:chili_rocket/state.dart';
+import 'package:chili_rocket/ui/icons/icons.dart';
+import 'package:chili_rocket/views/config/on_demand.dart';
+import 'package:chili_rocket/widgets/widgets.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

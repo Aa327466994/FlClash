@@ -1,11 +1,11 @@
 import 'dart:ui' as ui;
 
-import 'package:fl_clash/features/form/form.dart';
-import 'package:fl_clash/models/common.dart';
-import 'package:fl_clash/pages/editor.dart';
-import 'package:fl_clash/providers/app.dart';
-import 'package:fl_clash/ui/icons/icons.dart';
-import 'package:fl_clash/widgets/widgets.dart';
+import 'package:chili_rocket/features/form/form.dart';
+import 'package:chili_rocket/models/common.dart';
+import 'package:chili_rocket/pages/editor.dart';
+import 'package:chili_rocket/providers/app.dart';
+import 'package:chili_rocket/ui/icons/icons.dart';
+import 'package:chili_rocket/widgets/widgets.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
