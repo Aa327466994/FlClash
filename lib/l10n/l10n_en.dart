@@ -2181,12 +2181,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String coreBlockedByPolicyTip(Object code) {
-    return 'Windows refused to run FlClashCore.exe (error $code). An app control policy such as Smart App Control or AppLocker blocks unsigned programs; allow chilirocket in that policy or turn it off, then try again.';
+    return 'Windows refused to run ChiliRocketCore.exe (error $code). An app control policy such as Smart App Control or AppLocker blocks unsigned programs; allow chilirocket in that policy or turn it off, then try again.';
   }
 
   @override
   String get coreBlockedBySmartAppControlTip =>
-      'Windows Smart App Control blocked FlClashCore.exe because it is not signed. Open Windows Security → App & browser control → Smart App Control settings, choose Off, then start chilirocket again. Smart App Control cannot be turned back on without reinstalling Windows.';
+      'Windows Smart App Control blocked ChiliRocketCore.exe because it is not signed. Open Windows Security → App & browser control → Smart App Control settings, choose Off, then start chilirocket again. Smart App Control cannot be turned back on without reinstalling Windows.';
 
   @override
   String get hideFromList => 'Hide from list';
