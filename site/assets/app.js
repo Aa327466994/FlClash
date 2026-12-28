@@ -383,7 +383,7 @@
             'tipIntentTitle',
             'tipIntent',
             commandBlock(
-              ['com.follow.clash.action.START', 'com.follow.clash.action.STOP', 'com.follow.clash.action.TOGGLE'].join(
+              ['com.chilirocket.app.action.START', 'com.chilirocket.app.action.STOP', 'com.chilirocket.app.action.TOGGLE'].join(
                 '\n',
               ),
             ),

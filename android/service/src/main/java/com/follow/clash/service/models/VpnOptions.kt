@@ -1,6 +1,6 @@
-package com.follow.clash.service.models
+package com.chilirocket.app.service.models
 
-import com.follow.clash.common.AccessControlMode
+import com.chilirocket.app.common.AccessControlMode
 import com.google.gson.Gson
 import java.net.Inet4Address
 import java.net.Inet6Address

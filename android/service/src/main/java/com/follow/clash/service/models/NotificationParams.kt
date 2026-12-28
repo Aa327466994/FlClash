@@ -1,4 +1,4 @@
-package com.follow.clash.service.models
+package com.chilirocket.app.service.models
 
 data class NotificationParams(
     val title: String = "FlClash",

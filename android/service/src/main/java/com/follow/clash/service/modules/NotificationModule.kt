@@ -1,4 +1,4 @@
-package com.follow.clash.service.modules
+package com.chilirocket.app.service.modules
 
 import android.app.Notification.FOREGROUND_SERVICE_IMMEDIATE
 import android.app.Service
@@ -8,18 +8,18 @@ import android.os.Build
 import android.os.PowerManager
 import androidx.core.app.NotificationCompat
 import androidx.core.content.getSystemService
-import com.follow.clash.common.Components
-import com.follow.clash.common.GlobalState
-import com.follow.clash.common.QuickAction
-import com.follow.clash.common.ensureNotificationChannel
-import com.follow.clash.common.quickIntent
-import com.follow.clash.common.receiveBroadcastFlow
-import com.follow.clash.common.startForeground
-import com.follow.clash.common.toPendingIntent
-import com.follow.clash.service.R
-import com.follow.clash.service.ServiceConfig
-import com.follow.clash.service.SpeedTextReader
-import com.follow.clash.service.models.NotificationParams
+import com.chilirocket.app.common.Components
+import com.chilirocket.app.common.GlobalState
+import com.chilirocket.app.common.QuickAction
+import com.chilirocket.app.common.ensureNotificationChannel
+import com.chilirocket.app.common.quickIntent
+import com.chilirocket.app.common.receiveBroadcastFlow
+import com.chilirocket.app.common.startForeground
+import com.chilirocket.app.common.toPendingIntent
+import com.chilirocket.app.service.R
+import com.chilirocket.app.service.ServiceConfig
+import com.chilirocket.app.service.SpeedTextReader
+import com.chilirocket.app.service.models.NotificationParams
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest

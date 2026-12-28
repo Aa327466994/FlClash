@@ -1,8 +1,8 @@
-package com.follow.clash
+package com.chilirocket.app
 
 import android.app.Application
 import android.content.Context
-import com.follow.clash.common.GlobalState
+import com.chilirocket.app.common.GlobalState
 
 class FlClashApplication : Application() {
     override fun attachBaseContext(base: Context?) {

@@ -1,4 +1,4 @@
-package com.follow.clash.plugins
+package com.chilirocket.app.plugins
 
 import android.Manifest
 import android.app.Activity
@@ -35,18 +35,18 @@ import androidx.core.net.toUri
 import androidx.core.view.OnApplyWindowInsetsListener
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.follow.clash.R
-import com.follow.clash.SystemCaStore
-import com.follow.clash.common.Components
-import com.follow.clash.common.GlobalState
-import com.follow.clash.common.PendingCallback
-import com.follow.clash.common.QuickAction
-import com.follow.clash.common.quickIntent
-import com.follow.clash.common.registerReceiverCompat
-import com.follow.clash.common.shortcutId
-import com.follow.clash.getPackageIconPath
-import com.follow.clash.packages.PackageResolver
-import com.follow.clash.showToast
+import com.chilirocket.app.R
+import com.chilirocket.app.SystemCaStore
+import com.chilirocket.app.common.Components
+import com.chilirocket.app.common.GlobalState
+import com.chilirocket.app.common.PendingCallback
+import com.chilirocket.app.common.QuickAction
+import com.chilirocket.app.common.quickIntent
+import com.chilirocket.app.common.registerReceiverCompat
+import com.chilirocket.app.common.shortcutId
+import com.chilirocket.app.getPackageIconPath
+import com.chilirocket.app.packages.PackageResolver
+import com.chilirocket.app.showToast
 import com.google.gson.Gson
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware

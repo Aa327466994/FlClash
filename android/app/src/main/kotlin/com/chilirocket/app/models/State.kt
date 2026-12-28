@@ -1,6 +1,6 @@
-package com.follow.clash.models
+package com.chilirocket.app.models
 
-import com.follow.clash.service.models.VpnOptions
+import com.chilirocket.app.service.models.VpnOptions
 import com.google.gson.JsonObject
 
 data class SharedState(

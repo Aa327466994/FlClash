@@ -1,11 +1,11 @@
-package com.follow.clash.plugins
+package com.chilirocket.app.plugins
 
 import android.net.ConnectivityManager
 import android.net.Network
 import android.net.NetworkCapabilities
 import android.os.Handler
 import android.os.Looper
-import com.follow.clash.common.GlobalState
+import com.chilirocket.app.common.GlobalState
 
 // `activeNetwork` can name the previous default for seconds after the callbacks moved on.
 class DefaultNetworkWatcher(

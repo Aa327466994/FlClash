@@ -1,4 +1,4 @@
-package com.follow.clash
+package com.chilirocket.app
 
 import android.content.Context
 import java.io.File

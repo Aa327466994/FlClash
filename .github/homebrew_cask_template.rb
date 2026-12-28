@@ -30,12 +30,12 @@ cask "flclash" do
         writable_base:  :appdir
   end
 
-  uninstall quit: "com.follow.clash"
+  uninstall quit: "com.chilirocket.app"
 
   zap trash: [
-    "~/Library/Application Support/com.follow.clash",
-    "~/Library/Caches/com.follow.clash",
-    "~/Library/Preferences/com.follow.clash.plist",
-    "~/Library/Saved Application State/com.follow.clash.savedState",
+    "~/Library/Application Support/com.chilirocket.app",
+    "~/Library/Caches/com.chilirocket.app",
+    "~/Library/Preferences/com.chilirocket.app.plist",
+    "~/Library/Saved Application State/com.chilirocket.app.savedState",
   ]
 end

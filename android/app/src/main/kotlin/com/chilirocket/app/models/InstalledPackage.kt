@@ -1,4 +1,4 @@
-package com.follow.clash.models
+package com.chilirocket.app.models
 
 data class InstalledPackage(
     val packageName: String,

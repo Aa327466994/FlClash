@@ -1,18 +1,18 @@
-package com.follow.clash
+package com.chilirocket.app
 
 import android.Manifest
 import android.content.pm.PackageManager
 import android.net.VpnService
 import android.os.Build
 import androidx.core.content.ContextCompat
-import com.follow.clash.common.GlobalState
-import com.follow.clash.models.SharedState
-import com.follow.clash.plugins.AppPlugin
-import com.follow.clash.plugins.ServicePlugin
-import com.follow.clash.plugins.TilePlugin
-import com.follow.clash.service.ServiceConfig
-import com.follow.clash.service.models.NotificationParams
-import com.follow.clash.service.models.VpnOptions
+import com.chilirocket.app.common.GlobalState
+import com.chilirocket.app.models.SharedState
+import com.chilirocket.app.plugins.AppPlugin
+import com.chilirocket.app.plugins.ServicePlugin
+import com.chilirocket.app.plugins.TilePlugin
+import com.chilirocket.app.service.ServiceConfig
+import com.chilirocket.app.service.models.NotificationParams
+import com.chilirocket.app.service.models.VpnOptions
 import io.flutter.embedding.engine.FlutterEngine
 import kotlinx.coroutines.CoroutineScope
 

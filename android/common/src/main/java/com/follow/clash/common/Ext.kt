@@ -1,4 +1,4 @@
-package com.follow.clash.common
+package com.chilirocket.app.common
 
 import android.annotation.SuppressLint
 import android.app.Notification

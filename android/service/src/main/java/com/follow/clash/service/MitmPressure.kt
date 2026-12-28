@@ -1,8 +1,8 @@
-package com.follow.clash.service
+package com.chilirocket.app.service
 
 import android.app.ActivityManager
 import android.content.ComponentCallbacks2
-import com.follow.clash.core.Core
+import com.chilirocket.app.core.Core
 
 // The levels of mitm.SetPressure in the Core.
 internal object MitmPressure {

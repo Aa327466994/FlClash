@@ -1,7 +1,7 @@
-package com.follow.clash.service
+package com.chilirocket.app.service
 
-import com.follow.clash.service.models.NotificationParams
-import com.follow.clash.service.models.VpnOptions
+import com.chilirocket.app.service.models.NotificationParams
+import com.chilirocket.app.service.models.VpnOptions
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 

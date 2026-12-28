@@ -1,11 +1,11 @@
-package com.follow.clash.service
+package com.chilirocket.app.service
 
 import android.app.Service
 import android.content.ComponentCallbacks2
-import com.follow.clash.common.BroadcastAction
-import com.follow.clash.common.GlobalState
-import com.follow.clash.common.sendBroadcast
-import com.follow.clash.core.Core
+import com.chilirocket.app.common.BroadcastAction
+import com.chilirocket.app.common.GlobalState
+import com.chilirocket.app.common.sendBroadcast
+import com.chilirocket.app.core.Core
 
 interface ManagedService {
     fun start()

@@ -1,13 +1,13 @@
-package com.follow.clash
+package com.chilirocket.app
 
 import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import androidx.core.content.pm.ShortcutManagerCompat
-import com.follow.clash.common.GlobalState
-import com.follow.clash.common.QuickAction
-import com.follow.clash.common.action
-import com.follow.clash.common.shortcutId
+import com.chilirocket.app.common.GlobalState
+import com.chilirocket.app.common.QuickAction
+import com.chilirocket.app.common.action
+import com.chilirocket.app.common.shortcutId
 import kotlinx.coroutines.launch
 
 class QuickActionActivity : Activity() {

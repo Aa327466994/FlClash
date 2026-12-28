@@ -1,4 +1,4 @@
-package com.follow.clash
+package com.chilirocket.app
 
 import android.content.ComponentName
 import android.content.Context
@@ -7,15 +7,15 @@ import android.content.ServiceConnection
 import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
-import com.follow.clash.common.GlobalState
-import com.follow.clash.common.intent
-import com.follow.clash.core.Core
-import com.follow.clash.service.ManagedService
-import com.follow.clash.service.NetworkObserver
-import com.follow.clash.service.ProxyService
-import com.follow.clash.service.ServiceConfig
-import com.follow.clash.service.VpnService
-import com.follow.clash.service.models.VpnOptions
+import com.chilirocket.app.common.GlobalState
+import com.chilirocket.app.common.intent
+import com.chilirocket.app.core.Core
+import com.chilirocket.app.service.ManagedService
+import com.chilirocket.app.service.NetworkObserver
+import com.chilirocket.app.service.ProxyService
+import com.chilirocket.app.service.ServiceConfig
+import com.chilirocket.app.service.VpnService
+import com.chilirocket.app.service.models.VpnOptions
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.filterNotNull

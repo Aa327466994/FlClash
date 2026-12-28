@@ -1,8 +1,8 @@
-package com.follow.clash.core
+package com.chilirocket.app.core
 
-import com.follow.clash.core.mobile.Mobile
-import com.follow.clash.core.mobile.ResultHandler
-import com.follow.clash.core.mobile.TunHandler
+import com.chilirocket.app.core.mobile.Mobile
+import com.chilirocket.app.core.mobile.ResultHandler
+import com.chilirocket.app.core.mobile.TunHandler
 import java.net.InetAddress
 import java.net.InetSocketAddress
 import java.net.URI

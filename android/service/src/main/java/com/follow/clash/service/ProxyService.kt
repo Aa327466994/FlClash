@@ -1,10 +1,10 @@
-package com.follow.clash.service
+package com.chilirocket.app.service
 
 import android.app.Service
 import android.content.Intent
 import android.os.Binder
 import android.os.IBinder
-import com.follow.clash.service.modules.ServiceModules
+import com.chilirocket.app.service.modules.ServiceModules
 
 class ProxyService : Service(), ManagedService {
     private val modules = ServiceModules(this)

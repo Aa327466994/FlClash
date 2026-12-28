@@ -1,11 +1,11 @@
-package com.follow.clash
+package com.chilirocket.app
 
-import com.follow.clash.plugins.AppPlugin
-import com.follow.clash.plugins.BatteryPlugin
-import com.follow.clash.plugins.LinkPlugin
-import com.follow.clash.plugins.ServicePlugin
-import com.follow.clash.plugins.TilePlugin
-import com.follow.clash.plugins.WifiSsidPlugin
+import com.chilirocket.app.plugins.AppPlugin
+import com.chilirocket.app.plugins.BatteryPlugin
+import com.chilirocket.app.plugins.LinkPlugin
+import com.chilirocket.app.plugins.ServicePlugin
+import com.chilirocket.app.plugins.TilePlugin
+import com.chilirocket.app.plugins.WifiSsidPlugin
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 
