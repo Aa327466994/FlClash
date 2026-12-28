@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:fl_clash/common/macos_update.dart';
+import 'package:chili_rocket/common/macos_update.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 

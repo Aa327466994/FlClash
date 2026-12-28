@@ -1,4 +1,4 @@
-import 'package:fl_clash/common/constant.dart';
+import 'package:chili_rocket/common/constant.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

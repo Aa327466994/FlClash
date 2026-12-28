@@ -1,10 +1,10 @@
 import 'dart:convert';
 
-import 'package:fl_clash/common/constant.dart';
-import 'package:fl_clash/common/service_probe.dart';
-import 'package:fl_clash/core/controller.dart';
-import 'package:fl_clash/core/interface.dart';
-import 'package:fl_clash/models/models.dart';
+import 'package:chili_rocket/common/constant.dart';
+import 'package:chili_rocket/common/service_probe.dart';
+import 'package:chili_rocket/core/controller.dart';
+import 'package:chili_rocket/core/interface.dart';
+import 'package:chili_rocket/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 

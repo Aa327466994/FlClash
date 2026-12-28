@@ -1,5 +1,5 @@
-import 'package:fl_clash/common/constant.dart';
-import 'package:fl_clash/common/protocol.dart';
+import 'package:chili_rocket/common/constant.dart';
+import 'package:chili_rocket/common/protocol.dart';
 import 'package:test/test.dart';
 
 void main() {

@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:fl_clash/core/desktop/lifecycle.dart';
-import 'package:fl_clash/core/desktop/model.dart';
+import 'package:chili_rocket/core/desktop/lifecycle.dart';
+import 'package:chili_rocket/core/desktop/model.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'fakes.dart';

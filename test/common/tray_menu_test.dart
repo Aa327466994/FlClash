@@ -1,16 +1,16 @@
 import 'dart:io';
 
-import 'package:fl_clash/common/app_localizations.dart';
-import 'package:fl_clash/common/app_ports.dart';
-import 'package:fl_clash/common/constant.dart';
-import 'package:fl_clash/common/l10n_labels.dart';
-import 'package:fl_clash/common/tray.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart';
-import 'package:fl_clash/providers/action.dart';
-import 'package:fl_clash/providers/app.dart';
-import 'package:fl_clash/providers/state.dart';
-import 'package:fl_clash/state.dart';
+import 'package:chili_rocket/common/app_localizations.dart';
+import 'package:chili_rocket/common/app_ports.dart';
+import 'package:chili_rocket/common/constant.dart';
+import 'package:chili_rocket/common/l10n_labels.dart';
+import 'package:chili_rocket/common/tray.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart';
+import 'package:chili_rocket/providers/action.dart';
+import 'package:chili_rocket/providers/app.dart';
+import 'package:chili_rocket/providers/state.dart';
+import 'package:chili_rocket/state.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';

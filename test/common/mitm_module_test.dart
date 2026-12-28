@@ -1,9 +1,9 @@
 import 'dart:convert';
 
-import 'package:fl_clash/common/mitm_module.dart';
-import 'package:fl_clash/common/mitm_network.dart';
-import 'package:fl_clash/common/mitm_requirement.dart';
-import 'package:fl_clash/models/models.dart';
+import 'package:chili_rocket/common/mitm_module.dart';
+import 'package:chili_rocket/common/mitm_network.dart';
+import 'package:chili_rocket/common/mitm_requirement.dart';
+import 'package:chili_rocket/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 const _surge = r'''

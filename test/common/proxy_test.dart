@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:fl_clash/common/proxy.dart';
-import 'package:fl_clash/models/models.dart' show ProxyState;
+import 'package:chili_rocket/common/proxy.dart';
+import 'package:chili_rocket/models/models.dart' show ProxyState;
 import 'package:flutter_test/flutter_test.dart';
 
 class _FakeProxy implements SystemProxy {

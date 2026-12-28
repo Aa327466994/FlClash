@@ -1,5 +1,5 @@
-import 'package:fl_clash/core/interface.dart';
-import 'package:fl_clash/models/models.dart';
+import 'package:chili_rocket/core/interface.dart';
+import 'package:chili_rocket/models/models.dart';
 import 'package:mocktail/mocktail.dart';
 
 typedef ConnectionsPresenter<R> = R Function(List<TrackerInfo>);

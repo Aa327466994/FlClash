@@ -1,9 +1,9 @@
-import 'package:fl_clash/core/desktop/model.dart';
-import 'package:fl_clash/core/interface.dart';
-import 'package:fl_clash/core/method.dart';
-import 'package:fl_clash/core/spill.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart';
+import 'package:chili_rocket/core/desktop/model.dart';
+import 'package:chili_rocket/core/interface.dart';
+import 'package:chili_rocket/core/method.dart';
+import 'package:chili_rocket/core/spill.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart';
 import 'package:test/test.dart';
 
 class _NullCore extends CoreHandlerInterface {
