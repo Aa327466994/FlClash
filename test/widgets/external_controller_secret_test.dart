@@ -1,9 +1,9 @@
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/providers/app.dart';
-import 'package:fl_clash/providers/config.dart';
-import 'package:fl_clash/providers/database.dart';
-import 'package:fl_clash/state.dart';
-import 'package:fl_clash/views/config/general.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/providers/app.dart';
+import 'package:chili_rocket/providers/config.dart';
+import 'package:chili_rocket/providers/database.dart';
+import 'package:chili_rocket/state.dart';
+import 'package:chili_rocket/views/config/general.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';

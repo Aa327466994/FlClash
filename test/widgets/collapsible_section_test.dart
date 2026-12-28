@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:fl_clash/widgets/widgets.dart';
+import 'package:chili_rocket/widgets/widgets.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';

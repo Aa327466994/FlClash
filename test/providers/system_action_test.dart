@@ -1,13 +1,13 @@
 import 'dart:async';
 import 'dart:ui' show Brightness, Color;
 
-import 'package:fl_clash/common/app_ports.dart';
-import 'package:fl_clash/common/preferences.dart';
-import 'package:fl_clash/models/config.dart';
-import 'package:fl_clash/providers/action.dart';
-import 'package:fl_clash/providers/actions/system_exit.dart';
-import 'package:fl_clash/providers/config.dart';
-import 'package:fl_clash/state.dart';
+import 'package:chili_rocket/common/app_ports.dart';
+import 'package:chili_rocket/common/preferences.dart';
+import 'package:chili_rocket/models/config.dart';
+import 'package:chili_rocket/providers/action.dart';
+import 'package:chili_rocket/providers/actions/system_exit.dart';
+import 'package:chili_rocket/providers/config.dart';
+import 'package:chili_rocket/state.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:riverpod/riverpod.dart';
 

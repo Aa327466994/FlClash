@@ -1,10 +1,10 @@
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart';
-import 'package:fl_clash/providers/providers.dart';
-import 'package:fl_clash/state.dart';
-import 'package:fl_clash/views/proxies/card.dart';
-import 'package:fl_clash/views/proxies/list.dart';
-import 'package:fl_clash/views/views.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart';
+import 'package:chili_rocket/providers/providers.dart';
+import 'package:chili_rocket/state.dart';
+import 'package:chili_rocket/views/proxies/card.dart';
+import 'package:chili_rocket/views/proxies/list.dart';
+import 'package:chili_rocket/views/views.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';

@@ -1,21 +1,21 @@
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/common/ip_quality.dart';
-import 'package:fl_clash/common/service_probe.dart'
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/common/ip_quality.dart';
+import 'package:chili_rocket/common/service_probe.dart'
     show directOutbound, routedOutbound;
-import 'package:fl_clash/core/controller.dart';
-import 'package:fl_clash/core/interface.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart';
-import 'package:fl_clash/providers/ip_quality.dart';
-import 'package:fl_clash/providers/outbound_ip.dart';
-import 'package:fl_clash/providers/providers.dart';
-import 'package:fl_clash/providers/routed_probe.dart';
-import 'package:fl_clash/state.dart';
-import 'package:fl_clash/ui/icons/icons.dart';
-import 'package:fl_clash/views/dashboard/layout.dart';
-import 'package:fl_clash/views/dashboard/widgets/card.dart';
-import 'package:fl_clash/views/dashboard/widgets/current_outbound.dart';
-import 'package:fl_clash/widgets/widgets.dart';
+import 'package:chili_rocket/core/controller.dart';
+import 'package:chili_rocket/core/interface.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart';
+import 'package:chili_rocket/providers/ip_quality.dart';
+import 'package:chili_rocket/providers/outbound_ip.dart';
+import 'package:chili_rocket/providers/providers.dart';
+import 'package:chili_rocket/providers/routed_probe.dart';
+import 'package:chili_rocket/state.dart';
+import 'package:chili_rocket/ui/icons/icons.dart';
+import 'package:chili_rocket/views/dashboard/layout.dart';
+import 'package:chili_rocket/views/dashboard/widgets/card.dart';
+import 'package:chili_rocket/views/dashboard/widgets/current_outbound.dart';
+import 'package:chili_rocket/widgets/widgets.dart';
 import 'dart:async';
 import 'dart:math' as math;
 
