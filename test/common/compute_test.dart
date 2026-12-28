@@ -1,6 +1,6 @@
-import 'package:fl_clash/common/compute.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart';
+import 'package:chili_rocket/common/compute.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart';
 import 'package:test/test.dart';
 
 void main() {

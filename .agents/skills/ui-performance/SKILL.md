@@ -28,7 +28,7 @@ description: Use when a FlClash page, sheet, list, menu, or transition drops fra
 
 ## Probes
 
-A probe is scratch: write it in the scratchpad, copy it under `test/` to reach `package:fl_clash` and
+A probe is scratch: write it in the scratchpad, copy it under `test/` to reach `package:chili_rocket` and
 `test/helpers/`, and run and delete it in one command so a crash leaves nothing in the checkout. Compare against the
 base by writing `git show HEAD:<file>` over the file and restoring your version afterwards, never with `git stash`:
 another session may share the checkout.

@@ -3,8 +3,8 @@ import 'dart:ffi' show Abi;
 import 'dart:io';
 
 import 'package:crypto/crypto.dart';
-import 'package:fl_clash/common/app_update.dart';
-import 'package:fl_clash/common/release_asset.dart';
+import 'package:chili_rocket/common/app_update.dart';
+import 'package:chili_rocket/common/release_asset.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

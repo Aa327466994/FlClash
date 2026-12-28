@@ -1,8 +1,8 @@
-import 'package:fl_clash/bootstrap.dart';
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/providers/app.dart';
-import 'package:fl_clash/providers/config.dart';
-import 'package:fl_clash/state.dart';
+import 'package:chili_rocket/bootstrap.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/providers/app.dart';
+import 'package:chili_rocket/providers/config.dart';
+import 'package:chili_rocket/state.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:riverpod/riverpod.dart';
