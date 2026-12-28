@@ -6,7 +6,7 @@ import 'package:chili_rocket/models/changelog.dart';
 
 import 'common.dart';
 
-const releaseChangelogJsonMarker = '<!-- flclash:changelog:json';
+const releaseChangelogJsonMarker = '<!-- ChiliRocket:changelog:json';
 
 const _releaseChangelogJsonEndMarker = '-->';
 

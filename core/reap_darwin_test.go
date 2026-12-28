@@ -13,7 +13,7 @@ import (
 	"golang.org/x/sys/unix"
 )
 
-const reapHelperEnv = "FLCLASH_REAP_HELPER_SLEEP"
+const reapHelperEnv = "ChiliRocket_REAP_HELPER_SLEEP"
 
 // SZOMB in <sys/proc.h>.
 const zombieState = 5
