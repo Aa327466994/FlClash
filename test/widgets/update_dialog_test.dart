@@ -54,12 +54,12 @@ const _payload =
     '"Override scripts"}]}]}]}';
 
 const _bulletsOnly =
-    '<!-- flclash:changelog:begin -->\n'
+    '<!-- ChiliRocket:changelog:begin -->\n'
     '- Override scripts\n'
-    '<!-- flclash:changelog:end -->\n';
+    '<!-- ChiliRocket:changelog:end -->\n';
 
 String _bodyWith(String payload) =>
-    '$_bulletsOnly\n<!-- flclash:changelog:json\n$payload\n-->\n';
+    '$_bulletsOnly\n<!-- ChiliRocket:changelog:json\n$payload\n-->\n';
 
 Map<String, dynamic> release(String? body) => <String, dynamic>{
   'tag_name': 'v0.8.96',
@@ -100,7 +100,7 @@ Future<void> tapCancel(WidgetTester tester) async {
 void main() {
   setUpAll(() {
     globalState.packageInfo = PackageInfo(
-      appName: 'FlClash',
+      appName: 'ChiliRocket',
       packageName: 'com.chilirocket.app',
       version: _runningVersion,
       buildNumber: '1',
@@ -175,7 +175,7 @@ void main() {
   });
 
   group('a build that updates itself', () {
-    const asset = 'FlClash-0.8.96-android-arm64.apk';
+    const asset = 'ChiliRocket-0.8.96-android-arm64.apk';
     final package = utf8.encode('package');
     final digest = sha256.convert(package).toString();
     late Directory home;
@@ -263,7 +263,7 @@ void main() {
       tester,
     ) async {
       request.releaseDio.httpClientAdapter = _ReleaseAdapter(
-        sums: '$digest  FlClash-0.8.96-android-armv7.apk\n',
+        sums: '$digest  ChiliRocket-0.8.96-android-armv7.apk\n',
         asset: () => ResponseBody.fromBytes(package, 200),
       );
 

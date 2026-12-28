@@ -36,7 +36,7 @@ void main() {
     );
     globalState.container = container;
     globalState.packageInfo = PackageInfo(
-      appName: 'FlClash',
+      appName: 'ChiliRocket',
       packageName: 'com.chilirocket.app',
       version: '0.9.3',
       buildNumber: '1',

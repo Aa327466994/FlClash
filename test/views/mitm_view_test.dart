@@ -78,14 +78,14 @@ class _FakeStore implements MitmTrustStore {
 final _certificate = MitmCertificate(
   pem: '-----BEGIN CERTIFICATE-----\n',
   fingerprint: 'AB:CD',
-  subject: 'FlClash CA 0000ABCD',
+  subject: 'ChiliRocket CA 0000ABCD',
   notBefore: DateTime.utc(2026, 10, 20, 12),
   notAfter: DateTime.utc(2036, 10, 22, 12),
 );
 
 final _renewed = _certificate.copyWith(
   fingerprint: 'EF:01',
-  subject: 'FlClash CA 0000EF01',
+  subject: 'ChiliRocket CA 0000EF01',
 );
 
 void main() {
@@ -348,7 +348,7 @@ void main() {
       expect(saved().trustedFingerprint, isNull);
     });
 
-    testWidgets('installs on tap where FlClash has a trust store', (
+    testWidgets('installs on tap where ChiliRocket has a trust store', (
       tester,
     ) async {
       final store = _FakeStore(MitmTrust.notInstalled);
