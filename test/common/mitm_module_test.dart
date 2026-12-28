@@ -207,7 +207,7 @@ event-interaction https://cdn.test/info.js, tag=Info, img-url=info.system
       expect(content.skipVerifyHostname, ['a.test']);
     });
 
-    test('turn IP rewrites into rules and name the sections FlClash lacks', () {
+    test('turn IP rewrites into rules and name the sections ChiliRocket lacks', () {
       const module = r'''
 [IP Rewrite]
 203.0.113.0/24 = reject
@@ -1293,7 +1293,7 @@ DNS = type=dns,script-path=https://cdn.test/dns.js
       expect(content.declaredScripts, 11);
     });
 
-    test('a module asks only for the scripts FlClash runs', () {
+    test('a module asks only for the scripts ChiliRocket runs', () {
       expect(
         parseMitmModule('''
 [Script]
