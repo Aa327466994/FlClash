@@ -2,12 +2,12 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:code_forge/code_forge.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/pages/editor.dart';
-import 'package:fl_clash/providers/app.dart';
-import 'package:fl_clash/state.dart';
-import 'package:fl_clash/ui/icons/icons.dart';
-import 'package:fl_clash/ui/nested_sheet.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/pages/editor.dart';
+import 'package:chili_rocket/providers/app.dart';
+import 'package:chili_rocket/state.dart';
+import 'package:chili_rocket/ui/icons/icons.dart';
+import 'package:chili_rocket/ui/nested_sheet.dart';
 import 'package:flutter/gestures.dart' show PointerDeviceKind, kSecondaryButton;
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';

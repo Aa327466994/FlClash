@@ -1,5 +1,5 @@
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart';
 import 'package:test/test.dart';
 
 typedef _Item = ({String id, String network, String app});

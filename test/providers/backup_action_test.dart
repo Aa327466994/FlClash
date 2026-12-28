@@ -2,12 +2,12 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:drift/native.dart';
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/database/database.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart';
-import 'package:fl_clash/providers/action.dart';
-import 'package:fl_clash/providers/config.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/database/database.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart';
+import 'package:chili_rocket/providers/action.dart';
+import 'package:chili_rocket/providers/config.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_test/flutter_test.dart';

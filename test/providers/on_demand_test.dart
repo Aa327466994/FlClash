@@ -1,11 +1,11 @@
 import 'dart:async';
 
-import 'package:fl_clash/common/constant.dart';
-import 'package:fl_clash/plugins/battery.dart';
-import 'package:fl_clash/plugins/wifi_ssid.dart';
-import 'package:fl_clash/providers/app.dart';
-import 'package:fl_clash/providers/config.dart';
-import 'package:fl_clash/providers/on_demand.dart';
+import 'package:chili_rocket/common/constant.dart';
+import 'package:chili_rocket/plugins/battery.dart';
+import 'package:chili_rocket/plugins/wifi_ssid.dart';
+import 'package:chili_rocket/providers/app.dart';
+import 'package:chili_rocket/providers/config.dart';
+import 'package:chili_rocket/providers/on_demand.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:riverpod/riverpod.dart';

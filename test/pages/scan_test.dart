@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:fl_clash/common/app_localizations.dart';
-import 'package:fl_clash/pages/scan.dart';
-import 'package:fl_clash/providers/config.dart';
-import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:chili_rocket/common/app_localizations.dart';
+import 'package:chili_rocket/pages/scan.dart';
+import 'package:chili_rocket/providers/config.dart';
+import 'package:chili_rocket/ui/icons/icons.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
