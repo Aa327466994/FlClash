@@ -34,7 +34,7 @@
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <application
-        android:name=".FlClashApplication"
+        android:name=".ChiliRocketApplication"
         android:banner="@mipmap/ic_banner"
         android:hardwareAccelerated="true"
         android:icon="@mipmap/chili_icon"
@@ -72,7 +72,7 @@
 
                 <data android:scheme="clash" />
                 <data android:scheme="clashmeta" />
-                <data android:scheme="flclash" />
+                <data android:scheme="ChiliRocket" />
 
                 <data android:host="install-config" />
             </intent-filter>

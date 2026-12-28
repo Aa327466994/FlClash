@@ -4,7 +4,7 @@ import android.app.Application
 import android.content.Context
 import com.chilirocket.app.common.GlobalState
 
-class FlClashApplication : Application() {
+class ChiliRocketApplication : Application() {
     override fun attachBaseContext(base: Context?) {
         super.attachBaseContext(base)
         GlobalState.init(this)

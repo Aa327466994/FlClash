@@ -24,8 +24,8 @@ dart tool/package.dart android             # every ABI; --arch arm64 for one
 dart tool/package.dart linux --dry-run --arch arm64   # names and steps only, any platform
 ```
 
-Artifacts land in `dist/` as `FlClash-<version>-<os>-<arch>[-<form>].<ext>`, with `manifest.json` and
-`FlClash-<version>-SHA256SUMS`; see Packaging in `architecture.md`.
+Artifacts land in `dist/` as `ChiliRocket-<version>-<os>-<arch>[-<form>].<ext>`, with `manifest.json` and
+`ChiliRocket-<version>-SHA256SUMS`; see Packaging in `architecture.md`.
 
 The desktop Go core and the Rust helper build automatically: Flutter runs
 `plugins/setup/hook/build.dart` on every `flutter build` and `flutter test`,
@@ -96,7 +96,7 @@ Use `flutter test`, not `dart test`, because models pull in Flutter types.
 
 A development build takes over the host exactly like a release: it creates the TUN device, sets the system proxy, on
 macOS registers the TUN as the system resolver, registers itself as the login item, and on Windows and Linux starts its
-Core through the shared privileged Helper, which stops the Core an installed FlClash is running. Only the data directory
+Core through the shared privileged Helper, which stops the Core an installed ChiliRocket is running. Only the data directory
 is kept apart, and only for some builds: a macOS debug build is `com.chilirocket.app.debug` and an Android debug build `com.chilirocket.app.dev`,
 while profile and release builds, and every build on Windows and Linux, share the directory and preferences of the
 installed app. Safe mode keeps all of the host changes off and never opens the Core's listeners or external
@@ -303,7 +303,7 @@ The changelog is derived from Conventional Commits by `tool/changelog.dart` and 
 that decide the wording.
 
 The app ships no changelog of its own. `render release` appends the released version as JSON inside an HTML comment
-(`<!-- flclash:changelog:json … -->`), so the release body GitHub already returns to `checkForUpdate` carries the
+(`<!-- ChiliRocket:changelog:json … -->`), so the release body GitHub already returns to `checkForUpdate` carries the
 notes shown in the update dialog. `parseReleaseChangelog` reads that block and falls back to the English
 bullets when a release predates it.
 
@@ -393,7 +393,7 @@ take `--dry-run`, which prints the message or the releases it would delete:
 
 ```bash
 dart tool/publish.dart --dry-run telegram v0.9.5-pre.1
-gh api --paginate 'repos/chen08209/FlClash/releases?per_page=100' | jq -s add > releases.json
+gh api --paginate 'repos/chen08209/ChiliRocket/releases?per_page=100' | jq -s add > releases.json
 dart tool/publish.dart --dry-run prune v0.9.5-pre.1 --releases releases.json
 ```
 
@@ -412,7 +412,7 @@ to `releaseAssetName` or to the build matrix has to reach all of them:
 - `.github/release_template.md`: one link per file.
 - `.github/homebrew_cask_template.rb`: the disk image url.
 - `selfUpdateAssetFor` in `lib/common/release_asset.dart`: the APKs, Windows installers and macOS disk images the
-  updater downloads and verifies against `FlClash-<version>-SHA256SUMS`.
+  updater downloads and verifies against `ChiliRocket-<version>-SHA256SUMS`.
 
 `dart run tool/package.dart check dist` reads the names out of those files and fails when the merged release lacks one
 or its checksum file misstates an installer; the upload job runs it before it publishes anything, and
@@ -424,31 +424,31 @@ page and says to download the update there.
 
 Optional, after a stable release, and never in CI. Updaters of 0.9.3 and 0.9.4 ask for older names; without these
 copies their users see "Update failed" and download the update from the release page instead. 0.9.3 fetches
-`FlClash-<v>-android-{arm64-v8a,armeabi-v7a,x86_64}.apk` and the Windows installers under their current names, all
-listed in `SHA256SUMS`; 0.9.4 fetches `FlClash-dev-<v>-*` names listed in `FlClash-dev-<v>-SHA256SUMS`. Releases up to
+`ChiliRocket-<v>-android-{arm64-v8a,armeabi-v7a,x86_64}.apk` and the Windows installers under their current names, all
+listed in `SHA256SUMS`; 0.9.4 fetches `ChiliRocket-dev-<v>-*` names listed in `ChiliRocket-dev-<v>-SHA256SUMS`. Releases up to
 0.9.2 only open the release page.
 
 ```bash
 v=0.9.5
 cd "$(mktemp -d)"
-gh release download "v$v" -R chen08209/FlClash \
-  -p "FlClash-$v-android-arm64.apk" -p "FlClash-$v-android-armv7.apk" -p "FlClash-$v-android-amd64.apk" \
-  -p "FlClash-$v-windows-amd64-setup.exe" -p "FlClash-$v-windows-arm64-setup.exe"
-cp "FlClash-$v-android-arm64.apk" "FlClash-$v-android-arm64-v8a.apk"
-cp "FlClash-$v-android-armv7.apk" "FlClash-$v-android-armeabi-v7a.apk"
-cp "FlClash-$v-android-amd64.apk" "FlClash-$v-android-x86_64.apk"
-shasum -a 256 "FlClash-$v-android-arm64-v8a.apk" "FlClash-$v-android-armeabi-v7a.apk" \
-  "FlClash-$v-android-x86_64.apk" "FlClash-$v-windows-amd64-setup.exe" \
-  "FlClash-$v-windows-arm64-setup.exe" > SHA256SUMS
+gh release download "v$v" -R chen08209/ChiliRocket \
+  -p "ChiliRocket-$v-android-arm64.apk" -p "ChiliRocket-$v-android-armv7.apk" -p "ChiliRocket-$v-android-amd64.apk" \
+  -p "ChiliRocket-$v-windows-amd64-setup.exe" -p "ChiliRocket-$v-windows-arm64-setup.exe"
+cp "ChiliRocket-$v-android-arm64.apk" "ChiliRocket-$v-android-arm64-v8a.apk"
+cp "ChiliRocket-$v-android-armv7.apk" "ChiliRocket-$v-android-armeabi-v7a.apk"
+cp "ChiliRocket-$v-android-amd64.apk" "ChiliRocket-$v-android-x86_64.apk"
+shasum -a 256 "ChiliRocket-$v-android-arm64-v8a.apk" "ChiliRocket-$v-android-armeabi-v7a.apk" \
+  "ChiliRocket-$v-android-x86_64.apk" "ChiliRocket-$v-windows-amd64-setup.exe" \
+  "ChiliRocket-$v-windows-arm64-setup.exe" > SHA256SUMS
 for f in android-arm64.apk android-armv7.apk android-amd64.apk windows-amd64-setup.exe windows-arm64-setup.exe; do
-  cp "FlClash-$v-$f" "FlClash-dev-$v-$f"
+  cp "ChiliRocket-$v-$f" "ChiliRocket-dev-$v-$f"
 done
-shasum -a 256 "FlClash-dev-$v-android-arm64.apk" "FlClash-dev-$v-android-armv7.apk" \
-  "FlClash-dev-$v-android-amd64.apk" "FlClash-dev-$v-windows-amd64-setup.exe" \
-  "FlClash-dev-$v-windows-arm64-setup.exe" > "FlClash-dev-$v-SHA256SUMS"
-gh release upload "v$v" -R chen08209/FlClash \
-  "FlClash-$v-android-arm64-v8a.apk" "FlClash-$v-android-armeabi-v7a.apk" "FlClash-$v-android-x86_64.apk" \
-  SHA256SUMS "FlClash-dev-$v"-*
+shasum -a 256 "ChiliRocket-dev-$v-android-arm64.apk" "ChiliRocket-dev-$v-android-armv7.apk" \
+  "ChiliRocket-dev-$v-android-amd64.apk" "ChiliRocket-dev-$v-windows-amd64-setup.exe" \
+  "ChiliRocket-dev-$v-windows-arm64-setup.exe" > "ChiliRocket-dev-$v-SHA256SUMS"
+gh release upload "v$v" -R chen08209/ChiliRocket \
+  "ChiliRocket-$v-android-arm64-v8a.apk" "ChiliRocket-$v-android-armeabi-v7a.apk" "ChiliRocket-$v-android-x86_64.apk" \
+  SHA256SUMS "ChiliRocket-dev-$v"-*
 ```
 
 ### Website

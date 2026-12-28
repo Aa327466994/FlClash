@@ -117,7 +117,7 @@
 - **dashboard** IP quality cached for 3 days; simpler Android dashboard (8176cce)
 - Update the core to mihomo v1.19.33 (0817c3b)
 - **tray** Colored tray status icons; monochrome option on macOS (bbfafde)
-- **desktop** Sidebar blur; Windows fixes; keeps system proxies FlClash didn't set (6928521)
+- **desktop** Sidebar blur; Windows fixes; keeps system proxies ChiliRocket didn't set (6928521)
 - **profiles** Profile QR codes, phone-to-TV links, more proxy fields (eaaf3e3)
 - **proxies** Add proxies to local proxies; adjustable delay test timeout (0f9f89c)
 - **theme** Higher-contrast dark mode and a refreshed app icon (a4fc067)
