@@ -3,11 +3,11 @@ import 'dart:collection';
 import 'dart:convert';
 import 'dart:typed_data';
 
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/core/event.dart';
-import 'package:fl_clash/core/method.dart';
-import 'package:fl_clash/core/spill.dart';
-import 'package:fl_clash/enum/enum.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/core/event.dart';
+import 'package:chili_rocket/core/method.dart';
+import 'package:chili_rocket/core/spill.dart';
+import 'package:chili_rocket/enum/enum.dart';
 import 'package:flutter/foundation.dart' show compute, visibleForTesting;
 
 import 'transport.dart';

@@ -1,6 +1,6 @@
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/models/models.dart';
-import 'package:fl_clash/ui/ui.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/models/models.dart';
+import 'package:chili_rocket/ui/ui.dart';
 import 'package:flutter/widgets.dart';
 
 const _expireGap = 12.0;

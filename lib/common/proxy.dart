@@ -1,8 +1,8 @@
-import 'package:fl_clash/common/constant.dart';
-import 'package:fl_clash/common/print.dart';
-import 'package:fl_clash/common/system.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart' show ProxyState;
+import 'package:chili_rocket/common/constant.dart';
+import 'package:chili_rocket/common/print.dart';
+import 'package:chili_rocket/common/system.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart' show ProxyState;
 import 'package:rust_api/rust_api.dart' as rust_api;
 
 abstract interface class SystemProxy {

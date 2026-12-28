@@ -1,4 +1,4 @@
-import 'package:fl_clash/widgets/widgets.dart';
+import 'package:chili_rocket/widgets/widgets.dart';
 import 'package:flutter/widgets.dart';
 
 const _clearance = 20.0;

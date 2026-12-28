@@ -1,16 +1,16 @@
 import 'dart:math';
 
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/common/service_probe.dart';
-import 'package:fl_clash/features/features.dart';
-import 'package:fl_clash/providers/outbound_ip.dart';
-import 'package:fl_clash/providers/providers.dart';
-import 'package:fl_clash/providers/routed_probe.dart';
-import 'package:fl_clash/providers/service_status.dart';
-import 'package:fl_clash/ui/icons/icons.dart';
-import 'package:fl_clash/views/dashboard/layout.dart';
-import 'package:fl_clash/views/dashboard/style.dart';
-import 'package:fl_clash/widgets/widgets.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/common/service_probe.dart';
+import 'package:chili_rocket/features/features.dart';
+import 'package:chili_rocket/providers/outbound_ip.dart';
+import 'package:chili_rocket/providers/providers.dart';
+import 'package:chili_rocket/providers/routed_probe.dart';
+import 'package:chili_rocket/providers/service_status.dart';
+import 'package:chili_rocket/ui/icons/icons.dart';
+import 'package:chili_rocket/views/dashboard/layout.dart';
+import 'package:chili_rocket/views/dashboard/style.dart';
+import 'package:chili_rocket/widgets/widgets.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

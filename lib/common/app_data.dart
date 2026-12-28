@@ -1,8 +1,8 @@
 import 'dart:io';
 
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/database/database.dart';
-import 'package:fl_clash/enum/enum.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/database/database.dart';
+import 'package:chili_rocket/enum/enum.dart';
 
 Future<void> clearAppData() async {
   await preferences.clearPreferences();

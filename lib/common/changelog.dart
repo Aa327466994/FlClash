@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/l10n/l10n.dart';
-import 'package:fl_clash/models/changelog.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/l10n/l10n.dart';
+import 'package:chili_rocket/models/changelog.dart';
 
 import 'common.dart';
 

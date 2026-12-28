@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/models/models.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/models/models.dart';
 import 'package:flutter/foundation.dart';
 import 'package:path/path.dart';
 

@@ -1,7 +1,7 @@
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/l10n/l10n.dart';
-import 'package:fl_clash/models/common.dart';
-import 'package:fl_clash/ui/ui.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/l10n/l10n.dart';
+import 'package:chili_rocket/models/common.dart';
+import 'package:chili_rocket/ui/ui.dart';
 import 'package:flutter/widgets.dart';
 
 class BatchInput<T> {

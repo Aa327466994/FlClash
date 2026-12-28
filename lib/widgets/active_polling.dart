@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:fl_clash/common/print.dart';
-import 'package:fl_clash/enum/enum.dart';
+import 'package:chili_rocket/common/print.dart';
+import 'package:chili_rocket/enum/enum.dart';
 import 'package:flutter/widgets.dart';
 import 'package:prism_ui/inherited.dart';
 

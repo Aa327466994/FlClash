@@ -4,14 +4,14 @@ import 'dart:math';
 
 import 'package:collection/collection.dart';
 import 'package:crypto/crypto.dart';
-import 'package:fl_clash/common/constant.dart';
-import 'package:fl_clash/common/loon_rewrite.dart';
-import 'package:fl_clash/common/mitm_network.dart';
-import 'package:fl_clash/common/mitm_requirement.dart';
-import 'package:fl_clash/common/string.dart';
-import 'package:fl_clash/common/yaml.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart';
+import 'package:chili_rocket/common/constant.dart';
+import 'package:chili_rocket/common/loon_rewrite.dart';
+import 'package:chili_rocket/common/mitm_network.dart';
+import 'package:chili_rocket/common/mitm_requirement.dart';
+import 'package:chili_rocket/common/string.dart';
+import 'package:chili_rocket/common/yaml.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart';
 import 'package:path/path.dart' as p;
 
 enum MitmModuleArgumentType { input, select, toggle }

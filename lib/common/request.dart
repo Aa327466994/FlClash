@@ -5,12 +5,12 @@ import 'dart:typed_data';
 
 import 'package:dio/dio.dart';
 import 'package:dio/io.dart';
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/common/release_asset.dart';
-import 'package:fl_clash/common/release_version.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/plugins/app.dart';
-import 'package:fl_clash/state.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/common/release_asset.dart';
+import 'package:chili_rocket/common/release_version.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/plugins/app.dart';
+import 'package:chili_rocket/state.dart';
 import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:path/path.dart' show join;
 

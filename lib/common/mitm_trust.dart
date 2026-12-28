@@ -6,10 +6,10 @@ import 'dart:math';
 
 import 'package:crypto/crypto.dart';
 import 'package:ffi/ffi.dart';
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/models/models.dart';
-import 'package:fl_clash/plugins/app.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/models/models.dart';
+import 'package:chili_rocket/plugins/app.dart';
 import 'package:flutter/services.dart' show PlatformException;
 import 'package:path/path.dart';
 

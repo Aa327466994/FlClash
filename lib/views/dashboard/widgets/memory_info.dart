@@ -1,17 +1,17 @@
 import 'dart:io';
 import 'dart:math';
 
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/core/method.dart';
-import 'package:fl_clash/enum/enum.dart';
-import 'package:fl_clash/l10n/l10n.dart';
-import 'package:fl_clash/models/models.dart';
-import 'package:fl_clash/providers/app.dart';
-import 'package:fl_clash/providers/core.dart';
-import 'package:fl_clash/ui/icons/icons.dart';
-import 'package:fl_clash/views/dashboard/layout.dart';
-import 'package:fl_clash/views/dashboard/style.dart';
-import 'package:fl_clash/widgets/widgets.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/core/method.dart';
+import 'package:chili_rocket/enum/enum.dart';
+import 'package:chili_rocket/l10n/l10n.dart';
+import 'package:chili_rocket/models/models.dart';
+import 'package:chili_rocket/providers/app.dart';
+import 'package:chili_rocket/providers/core.dart';
+import 'package:chili_rocket/ui/icons/icons.dart';
+import 'package:chili_rocket/views/dashboard/layout.dart';
+import 'package:chili_rocket/views/dashboard/style.dart';
+import 'package:chili_rocket/widgets/widgets.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

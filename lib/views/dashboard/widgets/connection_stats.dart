@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/providers/app.dart';
-import 'package:fl_clash/views/dashboard/layout.dart';
-import 'package:fl_clash/views/dashboard/style.dart';
-import 'package:fl_clash/widgets/widgets.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/providers/app.dart';
+import 'package:chili_rocket/views/dashboard/layout.dart';
+import 'package:chili_rocket/views/dashboard/style.dart';
+import 'package:chili_rocket/widgets/widgets.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

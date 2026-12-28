@@ -1,8 +1,8 @@
-import 'package:fl_clash/common/common.dart';
-import 'package:fl_clash/features/features.dart';
-import 'package:fl_clash/models/models.dart';
-import 'package:fl_clash/ui/ui.dart';
-import 'package:fl_clash/widgets/widgets.dart';
+import 'package:chili_rocket/common/common.dart';
+import 'package:chili_rocket/features/features.dart';
+import 'package:chili_rocket/models/models.dart';
+import 'package:chili_rocket/ui/ui.dart';
+import 'package:chili_rocket/widgets/widgets.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 

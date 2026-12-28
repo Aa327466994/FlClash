@@ -1,4 +1,4 @@
-import 'package:fl_clash/enum/enum.dart';
+import 'package:chili_rocket/enum/enum.dart';
 import 'package:flutter/foundation.dart';
 
 // Assumed for a Core that reports no `ss-plugins` or `congestion-controllers`.
