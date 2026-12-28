@@ -1,4 +1,4 @@
-import 'package:fl_clash/common/iterable.dart';
+import 'package:chili_rocket/common/iterable.dart';
 import 'package:test/test.dart';
 
 void main() {
