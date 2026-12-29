@@ -1,6 +1,6 @@
-import 'package:chili_rocket/common/app_localizations.dart';
-import 'package:chili_rocket/providers/app.dart';
-import 'package:chili_rocket/ui/null_status_illustration.dart';
+import 'package:fl_clash/common/app_localizations.dart';
+import 'package:fl_clash/providers/app.dart';
+import 'package:fl_clash/ui/null_status_illustration.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:prism_ui/prism_ui.dart';

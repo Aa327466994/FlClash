@@ -1,14 +1,14 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/core/controller.dart';
-import 'package:chili_rocket/core/interface.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/providers/core.dart';
-import 'package:chili_rocket/providers/database.dart';
-import 'package:chili_rocket/providers/state.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/core/controller.dart';
+import 'package:fl_clash/core/interface.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/providers/core.dart';
+import 'package:fl_clash/providers/database.dart';
+import 'package:fl_clash/providers/state.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:riverpod/riverpod.dart';

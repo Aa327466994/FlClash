@@ -1,8 +1,8 @@
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/ui/icons/icons.dart';
-import 'package:chili_rocket/ui/ui.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:fl_clash/ui/ui.dart';
 import 'package:flutter/widgets.dart';
 
 import 'form_row.dart';

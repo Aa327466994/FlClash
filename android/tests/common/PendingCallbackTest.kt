@@ -1,4 +1,4 @@
-package com.chilirocket.app.common
+package com.flclash.app.common
 
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit

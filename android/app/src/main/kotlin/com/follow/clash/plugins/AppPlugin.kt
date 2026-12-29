@@ -1,4 +1,4 @@
-package com.chilirocket.app.plugins
+package com.flclash.app.plugins
 
 import android.Manifest
 import android.app.Activity
@@ -35,18 +35,18 @@ import androidx.core.net.toUri
 import androidx.core.view.OnApplyWindowInsetsListener
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.chilirocket.app.R
-import com.chilirocket.app.SystemCaStore
-import com.chilirocket.app.common.Components
-import com.chilirocket.app.common.GlobalState
-import com.chilirocket.app.common.PendingCallback
-import com.chilirocket.app.common.QuickAction
-import com.chilirocket.app.common.quickIntent
-import com.chilirocket.app.common.registerReceiverCompat
-import com.chilirocket.app.common.shortcutId
-import com.chilirocket.app.getPackageIconPath
-import com.chilirocket.app.packages.PackageResolver
-import com.chilirocket.app.showToast
+import com.flclash.app.R
+import com.flclash.app.SystemCaStore
+import com.flclash.app.common.Components
+import com.flclash.app.common.GlobalState
+import com.flclash.app.common.PendingCallback
+import com.flclash.app.common.QuickAction
+import com.flclash.app.common.quickIntent
+import com.flclash.app.common.registerReceiverCompat
+import com.flclash.app.common.shortcutId
+import com.flclash.app.getPackageIconPath
+import com.flclash.app.packages.PackageResolver
+import com.flclash.app.showToast
 import com.google.gson.Gson
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware

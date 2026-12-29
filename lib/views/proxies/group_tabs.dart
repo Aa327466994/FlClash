@@ -1,9 +1,9 @@
 import 'dart:math';
 
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/models/common.dart';
-import 'package:chili_rocket/ui/icons/icons.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/models/common.dart';
+import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/widgets.dart';
 import 'package:prism_ui/prism_ui.dart';

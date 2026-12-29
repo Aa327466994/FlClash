@@ -1,14 +1,14 @@
 import 'dart:async';
 
-import 'package:chili_rocket/common/app_localizations.dart';
-import 'package:chili_rocket/core/desktop/model.dart';
-import 'package:chili_rocket/core/lib.dart';
-import 'package:chili_rocket/core/method.dart';
-import 'package:chili_rocket/core/spill.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/plugins/service.dart';
-import 'package:chili_rocket/providers/providers.dart';
-import 'package:chili_rocket/state.dart';
+import 'package:fl_clash/common/app_localizations.dart';
+import 'package:fl_clash/core/desktop/model.dart';
+import 'package:fl_clash/core/lib.dart';
+import 'package:fl_clash/core/method.dart';
+import 'package:fl_clash/core/spill.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/plugins/service.dart';
+import 'package:fl_clash/providers/providers.dart';
+import 'package:fl_clash/state.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

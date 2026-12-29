@@ -1,6 +1,6 @@
-package com.chilirocket.app.service.models
+package com.flclash.app.service.models
 
-import com.chilirocket.app.common.AccessControlMode
+import com.flclash.app.common.AccessControlMode
 import com.google.gson.Gson
 import java.net.Inet4Address
 import java.net.Inet6Address

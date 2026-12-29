@@ -55,7 +55,7 @@ begin
   end;
 end;
 
-// chilirocket and chilirocket rs ship processes of the same names, so a name alone
+// flclash and flclash rs ship processes of the same names, so a name alone
 // would also end the other installation's.
 procedure KillProcesses;
 var
@@ -65,7 +65,7 @@ begin
   AppDir := AddBackslash(ExpandConstant('{app}'));
   StringChangeEx(AppDir, '''', '''''', True);
   Exec('powershell.exe',
-    '-NoProfile -NonInteractive -Command "Get-Process -Name chilirocket,ChiliRocketCore,ChiliRocketHelperService -ErrorAction SilentlyContinue | ' +
+    '-NoProfile -NonInteractive -Command "Get-Process -Name flclash,FlClashCore,FlClashHelperService -ErrorAction SilentlyContinue | ' +
     'Where-Object { $_.Path -and $_.Path.StartsWith(''' + AppDir + ''', [StringComparison]::OrdinalIgnoreCase) } | Stop-Process -Force"',
     '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
 end;
@@ -75,7 +75,7 @@ var
   HelperPath: String;
   ResultCode: Integer;
 begin
-  HelperPath := ExpandConstant('{app}\\ChiliRocketHelperService.exe');
+  HelperPath := ExpandConstant('{app}\\FlClashHelperService.exe');
   if FileExists(HelperPath) then
   begin
     Exec(HelperPath, 'uninstall', '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
@@ -113,7 +113,7 @@ begin
     RegDeleteValue(HKCU, 'Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run', '{{DISPLAY_NAME}}');
   end;
 
-  Schemes := ['clash', 'clashmeta', 'ChiliRocket'];
+  Schemes := ['clash', 'clashmeta', 'FlClash'];
   for i := 0 to GetArrayLength(Schemes)-1 do
   begin
     if RegQueryStringValue(HKCU, 'Software\Classes\' + Schemes[i] + '\shell\open\command', '', Value) and PointsIntoApp(Value) then
@@ -151,10 +151,10 @@ end;
 // windows/runner/Runner.rc.
 procedure RemoveUserData;
 begin
-  DelTree(ExpandConstant('{userappdata}\chilirocket\chilirocket'), True, True, True);
-  DelTree(ExpandConstant('{localappdata}\chilirocket\chilirocket'), True, True, True);
-  RemoveDir(ExpandConstant('{userappdata}\chilirocket'));
-  RemoveDir(ExpandConstant('{localappdata}\chilirocket'));
+  DelTree(ExpandConstant('{userappdata}\flclash\flclash'), True, True, True);
+  DelTree(ExpandConstant('{localappdata}\flclash\flclash'), True, True, True);
+  RemoveDir(ExpandConstant('{userappdata}\flclash'));
+  RemoveDir(ExpandConstant('{localappdata}\flclash'));
 end;
 
 procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);

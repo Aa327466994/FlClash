@@ -1,5 +1,5 @@
-import 'package:chili_rocket/common/boot_guard.dart';
-import 'package:chili_rocket/common/boot_record.dart';
+import 'package:fl_clash/common/boot_guard.dart';
+import 'package:fl_clash/common/boot_record.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class _RecordStore {

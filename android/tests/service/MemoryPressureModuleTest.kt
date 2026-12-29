@@ -1,7 +1,7 @@
-package com.chilirocket.app.service
+package com.flclash.app.service
 
-import com.chilirocket.app.service.modules.MEMORY_POLL_INTERVAL_MS
-import com.chilirocket.app.service.modules.pollWhile
+import com.flclash.app.service.modules.MEMORY_POLL_INTERVAL_MS
+import com.flclash.app.service.modules.pollWhile
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch

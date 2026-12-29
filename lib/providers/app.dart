@@ -3,12 +3,12 @@ import 'dart:collection';
 import 'dart:io';
 import 'dart:ui' show Locale;
 
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/plugins/app.dart';
-import 'package:chili_rocket/plugins/app_icon.dart';
-import 'package:chili_rocket/providers/core.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/plugins/app.dart';
+import 'package:fl_clash/plugins/app_icon.dart';
+import 'package:fl_clash/providers/core.dart';
 import 'package:flutter/services.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
@@ -20,7 +20,7 @@ bool safeMode(Ref ref) => safeModeBuild;
 @Riverpod(keepAlive: true)
 AppIconSource? packageIconSource(Ref ref) => app ?? DesktopAppIconSource();
 
-/// Android: su is there and granted ChiliRocket's last request.
+/// Android: su is there and granted FlClash's last request.
 @Riverpod(keepAlive: true)
 Future<bool> rootAccess(Ref ref) async {
   if (!system.isAndroid || app == null) {

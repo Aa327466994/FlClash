@@ -1,7 +1,7 @@
-package com.chilirocket.app.service
+package com.flclash.app.service
 
-import com.chilirocket.app.service.models.NotificationParams
-import com.chilirocket.app.service.models.VpnOptions
+import com.flclash.app.service.models.NotificationParams
+import com.flclash.app.service.models.VpnOptions
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 

@@ -1,6 +1,6 @@
-import 'package:chili_rocket/features/connection/mitm_texts.dart';
-import 'package:chili_rocket/l10n/l10n.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/features/connection/mitm_texts.dart';
+import 'package:fl_clash/l10n/l10n.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 

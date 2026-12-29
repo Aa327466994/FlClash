@@ -1,14 +1,14 @@
 import 'dart:async';
 
-import 'package:chili_rocket/core/controller.dart';
-import 'package:chili_rocket/core/interface.dart';
-import 'package:chili_rocket/core/method.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/providers/app.dart';
-import 'package:chili_rocket/providers/core.dart';
-import 'package:chili_rocket/providers/route_state.dart';
-import 'package:chili_rocket/providers/state.dart';
+import 'package:fl_clash/core/controller.dart';
+import 'package:fl_clash/core/interface.dart';
+import 'package:fl_clash/core/method.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/providers/app.dart';
+import 'package:fl_clash/providers/core.dart';
+import 'package:fl_clash/providers/route_state.dart';
+import 'package:fl_clash/providers/state.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';

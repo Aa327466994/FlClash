@@ -1,5 +1,5 @@
-import 'package:chili_rocket/main.dart';
-import 'package:chili_rocket/pages/error.dart';
+import 'package:fl_clash/main.dart';
+import 'package:fl_clash/pages/error.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -11,7 +11,7 @@ void main() {
     addTearDown(() => debugPrint = original);
     final error = StateError('boot failed');
     final stack = StackTrace.fromString(
-      '#0 boot (package:chili_rocket/main.dart:1)',
+      '#0 boot (package:fl_clash/main.dart:1)',
     );
 
     final app = initFailureApp(error, stack);
@@ -20,7 +20,7 @@ void main() {
     expect(printed, [
       allOf(
         startsWith('[APP] Startup failed: $error'),
-        contains('package:chili_rocket/main.dart:1'),
+        contains('package:fl_clash/main.dart:1'),
       ),
     ]);
   });

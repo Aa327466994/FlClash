@@ -3,12 +3,12 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:drift/native.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/database/database.dart' as db;
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/providers/action.dart';
-import 'package:chili_rocket/providers/database.dart';
-import 'package:chili_rocket/state.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/database/database.dart' as db;
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/providers/action.dart';
+import 'package:fl_clash/providers/database.dart';
+import 'package:fl_clash/state.dart';
 import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:package_info_plus/package_info_plus.dart';
@@ -34,8 +34,8 @@ void main() {
   setUpAll(() async {
     loadAppLocalizations(const Locale('en'));
     globalState.packageInfo = PackageInfo(
-      appName: 'ChiliRocket',
-      packageName: 'com.chilirocket.app',
+      appName: 'FlClash',
+      packageName: 'com.flclash.app',
       version: '1.0.0',
       buildNumber: '1',
     );

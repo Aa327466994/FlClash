@@ -1,10 +1,10 @@
-package com.chilirocket.app
+package com.flclash.app
 
-import com.chilirocket.app.common.AccessControlMode
-import com.chilirocket.app.models.SharedState
-import com.chilirocket.app.service.models.AccessControlProps
-import com.chilirocket.app.service.models.NotificationParams
-import com.chilirocket.app.service.models.VpnOptions
+import com.flclash.app.common.AccessControlMode
+import com.flclash.app.models.SharedState
+import com.flclash.app.service.models.AccessControlProps
+import com.flclash.app.service.models.NotificationParams
+import com.flclash.app.service.models.VpnOptions
 import com.google.gson.Gson
 import com.google.gson.JsonParser
 import kotlinx.coroutines.CoroutineScope
@@ -104,7 +104,7 @@ private class FakeHost(override val scope: CoroutineScope) : ServiceStateHost {
     var lastStartOptions: VpnOptions? = null
 
     override var runtime: ServiceRuntime? = null
-    override val homeDirPath = "/data/user/0/com.chilirocket.app/files"
+    override val homeDirPath = "/data/user/0/com.flclash.app/files"
     override val sdkInt = 34
 
     val toasts = mutableListOf<String>()

@@ -4,9 +4,9 @@ import 'dart:io';
 
 import 'package:dio/dio.dart';
 import 'package:dio/io.dart';
-import 'package:chili_rocket/common/constant.dart';
-import 'package:chili_rocket/common/print.dart';
-import 'package:chili_rocket/enum/enum.dart';
+import 'package:fl_clash/common/constant.dart';
+import 'package:fl_clash/common/print.dart';
+import 'package:fl_clash/enum/enum.dart';
 import 'package:path/path.dart' as p;
 import 'package:rust_api/rust_api.dart' as rust_api;
 

@@ -93,7 +93,7 @@ mod tests {
     #[test]
     fn a_program_that_cannot_launch_fails() {
         assert!(!super::spawn(&ProxyCommand::new(
-            "/nonexistent/ChiliRocket-proxy-probe",
+            "/nonexistent/FlClash-proxy-probe",
             [""; 0],
         )));
     }

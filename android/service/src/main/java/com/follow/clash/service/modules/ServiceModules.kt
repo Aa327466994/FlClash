@@ -1,4 +1,4 @@
-package com.chilirocket.app.service.modules
+package com.flclash.app.service.modules
 
 import android.app.Service
 import kotlinx.coroutines.CoroutineScope

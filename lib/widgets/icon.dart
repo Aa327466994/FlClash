@@ -1,17 +1,17 @@
 import 'dart:async';
 
-import 'package:chili_rocket/common/cache.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/providers/app.dart';
-import 'package:chili_rocket/ui/icons/icons.dart';
-import 'package:chili_rocket/ui/ui.dart';
+import 'package:fl_clash/common/cache.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/providers/app.dart';
+import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:fl_clash/ui/ui.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_svg/svg.dart';
 
-export 'package:chili_rocket/plugins/app_icon.dart'
+export 'package:fl_clash/plugins/app_icon.dart'
     show appIconBodies, appIconIdOf, hostAppIconBody;
 
 const _maxCachedIconBytes = 16 << 20;

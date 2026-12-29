@@ -4,26 +4,26 @@ import 'dart:io';
 import 'dart:math';
 
 import 'package:collection/collection.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter/widgets.dart';
 
-const appName = 'chilirocket';
-const appHelperService = 'ChiliRocketHelperService';
+const appName = 'flclash';
+const appHelperService = 'FlClashHelperService';
 const coreManifestName = 'manifest.json';
 const browserUa =
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
-const packageName = 'com.chilirocket.app';
-final unixSocketPath = '/tmp/ChiliRocketSocket_${Random().nextInt(10000)}.sock';
-final windowsPipeName = '\\\\.\\pipe\\ChiliRocketCore_${_randomPipeId()}';
+const packageName = 'com.flclash.app';
+final unixSocketPath = '/tmp/FlClashSocket_${Random().nextInt(10000)}.sock';
+final windowsPipeName = '\\\\.\\pipe\\FlClashCore_${_randomPipeId()}';
 const helperPort = 47890;
 const helperPortKey =
     'SYSTEM\\CurrentControlSet\\Services\\$appHelperService\\Runtime';
 const helperPortValue = 'Port';
-const helperSocketPath = '/run/ChiliRocket/helper.sock';
-const helperUnitPath = '/etc/systemd/system/ChiliRocket-helper.service';
-const helperProtocolVersionHeader = 'x-ChiliRocket-helper-protocol';
+const helperSocketPath = '/run/FlClash/helper.sock';
+const helperUnitPath = '/etc/systemd/system/FlClash-helper.service';
+const helperProtocolVersionHeader = 'x-FlClash-helper-protocol';
 final helperProtocolVersion = Platform.isWindows ? '8' : '6';
 const maxTextScale = 1.4;
 const minTextScale = 0.8;

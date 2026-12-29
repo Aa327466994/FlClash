@@ -1,7 +1,7 @@
-package com.chilirocket.app.service.models
+package com.flclash.app.service.models
 
 data class NotificationParams(
-    val title: String = "ChiliRocket",
+    val title: String = "FlClash",
     val stopText: String = "STOP",
     val onlyStatisticsProxy: Boolean = false,
     val showStopAction: Boolean = true,

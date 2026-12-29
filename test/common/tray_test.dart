@@ -1,4 +1,4 @@
-import 'package:chili_rocket/common/tray.dart';
+import 'package:fl_clash/common/tray.dart';
 import 'package:test/test.dart';
 
 void main() {

@@ -252,9 +252,9 @@ mod tests {
     #[test]
     fn an_icon_path_splits_into_theme_directory_and_name() {
         assert_eq!(
-            icon_parts("/opt/ChiliRocket/data/flutter_assets/tray/unix/4.0x/status_1.png"),
+            icon_parts("/opt/FlClash/data/flutter_assets/tray/unix/4.0x/status_1.png"),
             (
-                "/opt/ChiliRocket/data/flutter_assets/tray/unix/4.0x".to_owned(),
+                "/opt/FlClash/data/flutter_assets/tray/unix/4.0x".to_owned(),
                 "status_1".to_owned()
             ),
         );

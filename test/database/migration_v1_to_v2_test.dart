@@ -1,10 +1,10 @@
 import 'dart:io';
 
 import 'package:drift/native.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/database/database.dart' as fl;
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/database/database.dart' as fl;
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqlite3/sqlite3.dart';
 import 'package:yaml/yaml.dart';
@@ -1110,7 +1110,7 @@ void main() {
         proxyGroups: const [],
         rules: const [],
         addedRules: await database.rulesDao.queryAddedRules(1).get(),
-        defaultUA: 'ChiliRocket-Test',
+        defaultUA: 'FlClash-Test',
         exitTargets: profiles[1]!,
       ),
     );

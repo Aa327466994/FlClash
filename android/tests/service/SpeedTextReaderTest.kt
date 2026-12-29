@@ -1,4 +1,4 @@
-package com.chilirocket.app.service
+package com.flclash.app.service
 
 import android.net.TrafficStats
 import org.junit.Assert.assertEquals

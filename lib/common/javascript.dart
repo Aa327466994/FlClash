@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:chili_rocket/common/exception.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/clash_config.dart';
+import 'package:fl_clash/common/exception.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/clash_config.dart';
 import 'package:flutter/foundation.dart';
 import 'package:rust_api/rust_api.dart';
 

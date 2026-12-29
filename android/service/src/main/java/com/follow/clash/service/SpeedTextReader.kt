@@ -1,12 +1,12 @@
-package com.chilirocket.app.service
+package com.flclash.app.service
 
 import android.net.TrafficStats
 import android.os.Process
 import android.os.SystemClock
-import com.chilirocket.app.core.Core
-import com.chilirocket.app.service.models.Traffic
-import com.chilirocket.app.service.models.getSpeedTrafficText
-import com.chilirocket.app.service.models.speedText
+import com.flclash.app.core.Core
+import com.flclash.app.service.models.Traffic
+import com.flclash.app.service.models.getSpeedTrafficText
+import com.flclash.app.service.models.speedText
 
 // The Core rates each second on its own ticker, so moved bytes can show a second late.
 internal const val QUIET_MILLIS = 2_000L

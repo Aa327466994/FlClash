@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:chili_rocket/common/file.dart';
-import 'package:chili_rocket/common/print.dart';
-import 'package:chili_rocket/enum/enum.dart';
+import 'package:fl_clash/common/file.dart';
+import 'package:fl_clash/common/print.dart';
+import 'package:fl_clash/enum/enum.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_platform_interface.dart';
 import 'package:shared_preferences_platform_interface/types.dart';
 

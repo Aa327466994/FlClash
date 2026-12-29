@@ -1,7 +1,7 @@
-package com.chilirocket.app.service.models
+package com.flclash.app.service.models
 
-import com.chilirocket.app.common.GlobalState
-import com.chilirocket.app.core.Core
+import com.flclash.app.common.GlobalState
+import com.flclash.app.core.Core
 import com.google.gson.Gson
 
 private val gson = Gson()

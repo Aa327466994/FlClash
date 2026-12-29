@@ -133,7 +133,7 @@ final class CoreBuilder implements Builder {
         !File(p.join(rootDir, 'pubspec.yaml')).existsSync()) {
       throw InfraError(
         message:
-            'The setup package must live at plugins/setup of the ChiliRocket '
+            'The setup package must live at plugins/setup of the FlClash '
             'repository; $rootDir has no core/ and pubspec.yaml',
       );
     }

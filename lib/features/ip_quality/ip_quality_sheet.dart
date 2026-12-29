@@ -1,10 +1,10 @@
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/common/ip_quality.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/providers/config.dart';
-import 'package:chili_rocket/providers/ip_quality.dart';
-import 'package:chili_rocket/ui/icons/icons.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/common/ip_quality.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/providers/config.dart';
+import 'package:fl_clash/providers/ip_quality.dart';
+import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/widgets.dart';
 

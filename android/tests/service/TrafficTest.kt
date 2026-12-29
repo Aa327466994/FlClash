@@ -1,4 +1,4 @@
-package com.chilirocket.app.service.models
+package com.flclash.app.service.models
 
 import java.util.Locale
 import org.junit.After

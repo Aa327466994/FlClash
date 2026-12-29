@@ -1,9 +1,9 @@
-package com.chilirocket.app
+package com.flclash.app
 
-import com.chilirocket.app.common.RunIntentArbiter
-import com.chilirocket.app.models.SharedState
-import com.chilirocket.app.service.models.NotificationParams
-import com.chilirocket.app.service.models.VpnOptions
+import com.flclash.app.common.RunIntentArbiter
+import com.flclash.app.models.SharedState
+import com.flclash.app.service.models.NotificationParams
+import com.flclash.app.service.models.VpnOptions
 import com.google.gson.Gson
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CompletableDeferred

@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:chili_rocket/common/constant.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/common/constant.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:test/test.dart';
 
 void main() {

@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/enum/enum.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/enum/enum.dart';
 
 import 'launcher.dart';
 import 'model.dart';

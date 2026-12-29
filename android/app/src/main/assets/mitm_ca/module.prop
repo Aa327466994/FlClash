@@ -1,6 +1,6 @@
-id=ChiliRocket_mitm_ca
-name=ChiliRocket MITM CA
+id=FlClash_mitm_ca
+name=FlClash MITM CA
 version=1
 versionCode=1
-author=ChiliRocket
-description=Adds ChiliRocket's MITM certificate to the system's trusted CAs.
+author=FlClash
+description=Adds FlClash's MITM certificate to the system's trusted CAs.

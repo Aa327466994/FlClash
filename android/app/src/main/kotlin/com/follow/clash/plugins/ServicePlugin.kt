@@ -1,13 +1,13 @@
-package com.chilirocket.app.plugins
+package com.flclash.app.plugins
 
-import com.chilirocket.app.ServiceController
-import com.chilirocket.app.ServiceState
-import com.chilirocket.app.StartFailure
-import com.chilirocket.app.common.Components
-import com.chilirocket.app.common.GlobalState
-import com.chilirocket.app.core.Core
-import com.chilirocket.app.models.SharedState
-import com.chilirocket.app.service.NetworkObserver
+import com.flclash.app.ServiceController
+import com.flclash.app.ServiceState
+import com.flclash.app.StartFailure
+import com.flclash.app.common.Components
+import com.flclash.app.common.GlobalState
+import com.flclash.app.core.Core
+import com.flclash.app.models.SharedState
+import com.flclash.app.service.NetworkObserver
 import com.google.gson.Gson
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.plugin.common.BinaryMessenger

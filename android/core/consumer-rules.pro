@@ -1,2 +1,2 @@
 -keep class go.** { *; }
--keep class com.chilirocket.app.core.mobile.** { *; }
+-keep class com.flclash.app.core.mobile.** { *; }

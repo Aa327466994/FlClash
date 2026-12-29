@@ -1,6 +1,6 @@
-import 'package:chili_rocket/models/profile.dart';
-import 'package:chili_rocket/pages/editor.dart';
-import 'package:chili_rocket/providers/action.dart';
+import 'package:fl_clash/models/profile.dart';
+import 'package:fl_clash/pages/editor.dart';
+import 'package:fl_clash/providers/action.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

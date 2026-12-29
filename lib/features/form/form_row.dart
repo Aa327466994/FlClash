@@ -1,7 +1,7 @@
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/state.dart';
-import 'package:chili_rocket/ui/icons/icons.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/state.dart';
+import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:prism_ui/prism_ui.dart';

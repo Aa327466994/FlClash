@@ -1,4 +1,4 @@
-package com.chilirocket.app.service
+package com.flclash.app.service
 
 import android.net.ConnectivityManager
 import android.net.LinkProperties
@@ -11,8 +11,8 @@ import android.os.Build
 import android.os.Handler
 import android.os.HandlerThread
 import androidx.core.content.getSystemService
-import com.chilirocket.app.common.GlobalState
-import com.chilirocket.app.core.Core
+import com.flclash.app.common.GlobalState
+import com.flclash.app.core.Core
 import java.net.Inet4Address
 import java.net.Inet6Address
 import java.net.InetAddress

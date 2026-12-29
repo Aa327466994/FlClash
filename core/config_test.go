@@ -39,8 +39,8 @@ func TestRouteConfigCarriesControllerCredentials(t *testing.T) {
 		Controller: &config.Controller{
 			ExternalController:            "127.0.0.1:9090",
 			ExternalControllerTLS:         "127.0.0.1:9443",
-			ExternalControllerUnix:        "/tmp/ChiliRocket.sock",
-			ExternalControllerPipe:        `\\.\pipe\ChiliRocket`,
+			ExternalControllerUnix:        "/tmp/FlClash.sock",
+			ExternalControllerPipe:        `\\.\pipe\FlClash`,
 			ExternalControllerRoutingMark: 1234,
 			ExternalDohServer:             "/dns-query",
 			Secret:                        "s3cret",
@@ -66,7 +66,7 @@ func TestRouteConfigCarriesControllerCredentials(t *testing.T) {
 	if got.Addr != "127.0.0.1:9090" || got.TLSAddr != "127.0.0.1:9443" {
 		t.Errorf("addresses = %q/%q, want the controller's own listen addresses", got.Addr, got.TLSAddr)
 	}
-	if got.UnixAddr != "/tmp/ChiliRocket.sock" || got.PipeAddr != `\\.\pipe\ChiliRocket` {
+	if got.UnixAddr != "/tmp/FlClash.sock" || got.PipeAddr != `\\.\pipe\FlClash` {
 		t.Errorf("local addresses = %q/%q, want them preserved", got.UnixAddr, got.PipeAddr)
 	}
 	if got.RoutingMark != 1234 || got.DohServer != "/dns-query" {
@@ -221,7 +221,7 @@ func TestUpdateConfigAppliesAuthenticationAndClearsLoopbackExemptions(t *testing
 func TestUpdateConfigPatchesOnlyTheTunFieldsItWasGiven(t *testing.T) {
 	withCurrentConfig(t, &config.Config{General: &config.General{}, Controller: &config.Controller{}})
 	currentConfig.General.Tun.Device = "keep-me"
-	device := "ChiliRocket-tun"
+	device := "FlClash-tun"
 
 	if err := updateConfig(&UpdateParams{Tun: &tunSchema{Enable: true}}); err != nil {
 		t.Fatalf("updateConfig error: %v", err)
@@ -245,7 +245,7 @@ func TestUpdateConfigDecodesTheTunSettingsTheHostSends(t *testing.T) {
 	withCurrentConfig(t, &config.Config{General: &config.General{}, Controller: &config.Controller{}})
 	currentConfig.General.Tun.MTU = 1400
 	var params UpdateParams
-	payload := `{"tun":{"enable":true,"device":"ChiliRocket","stack":"gvisor","auto-route":true,"mtu":9000}}`
+	payload := `{"tun":{"enable":true,"device":"FlClash","stack":"gvisor","auto-route":true,"mtu":9000}}`
 	if err := json.Unmarshal([]byte(payload), &params); err != nil {
 		t.Fatalf("decode: %v", err)
 	}
@@ -254,7 +254,7 @@ func TestUpdateConfigDecodesTheTunSettingsTheHostSends(t *testing.T) {
 		t.Fatalf("updateConfig error: %v", err)
 	}
 	tun := currentConfig.General.Tun
-	if !tun.Enable || !tun.AutoRoute || tun.Device != "ChiliRocket" || tun.Stack != constant.TunGvisor {
+	if !tun.Enable || !tun.AutoRoute || tun.Device != "FlClash" || tun.Stack != constant.TunGvisor {
 		t.Errorf("Enable = %v, AutoRoute = %v, Device = %q, Stack = %v", tun.Enable, tun.AutoRoute, tun.Device, tun.Stack)
 	}
 	if tun.MTU != 1400 {

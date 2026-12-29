@@ -1,13 +1,13 @@
-package com.chilirocket.app
+package com.flclash.app
 
 import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import androidx.core.content.pm.ShortcutManagerCompat
-import com.chilirocket.app.common.GlobalState
-import com.chilirocket.app.common.QuickAction
-import com.chilirocket.app.common.action
-import com.chilirocket.app.common.shortcutId
+import com.flclash.app.common.GlobalState
+import com.flclash.app.common.QuickAction
+import com.flclash.app.common.action
+import com.flclash.app.common.shortcutId
 import kotlinx.coroutines.launch
 
 class QuickActionActivity : Activity() {

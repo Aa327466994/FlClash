@@ -1,8 +1,8 @@
 import 'dart:math';
 import 'dart:ui' show Size;
 
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/ui/ui.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/ui/ui.dart';
 import 'package:flutter/widgets.dart' show BuildContext;
 
 import 'constant.dart';

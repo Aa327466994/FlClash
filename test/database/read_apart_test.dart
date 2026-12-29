@@ -2,9 +2,9 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:drift/native.dart';
-import 'package:chili_rocket/database/database.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/database/database.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Future<List<Rule>> _readGlobalRules(Database db) =>
@@ -49,7 +49,7 @@ void main() {
   test(
     'readApart and watchApart read file-backed WAL databases off-isolate',
     () async {
-      final dir = await Directory.systemTemp.createTemp('ChiliRocket_read_apart_');
+      final dir = await Directory.systemTemp.createTemp('FlClash_read_apart_');
       addTearDown(() => dir.delete(recursive: true));
       final file = File('${dir.path}/test.sqlite');
       final db = Database.onFile(file);
@@ -99,7 +99,7 @@ void main() {
     'readApart maps proxy groups with JSON definitions on file DB',
     () async {
       final dir = await Directory.systemTemp.createTemp(
-        'ChiliRocket_groups_apart_',
+        'FlClash_groups_apart_',
       );
       addTearDown(() => dir.delete(recursive: true));
       final file = File('${dir.path}/test.sqlite');
@@ -131,7 +131,7 @@ void main() {
   );
 
   test('watchApart drops a read that a later change overtook', () async {
-    final dir = await Directory.systemTemp.createTemp('ChiliRocket_read_apart_');
+    final dir = await Directory.systemTemp.createTemp('FlClash_read_apart_');
     addTearDown(() => dir.delete(recursive: true));
     final db = Database.onFile(File('${dir.path}/test.sqlite'));
     addTearDown(db.close);

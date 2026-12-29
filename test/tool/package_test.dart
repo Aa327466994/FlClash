@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:crypto/crypto.dart';
-import 'package:chili_rocket/common/release_asset.dart';
+import 'package:fl_clash/common/release_asset.dart';
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
 
@@ -194,25 +194,25 @@ hooks:
 
     expect(
       names(ReleaseOs.windows, ['exe', 'zip'], arch: ReleaseArch.arm64),
-      'ChiliRocket-0.9.4-pre.2-windows-arm64-setup.exe '
-      'ChiliRocket-0.9.4-pre.2-windows-arm64-portable.zip',
+      'FlClash-0.9.4-pre.2-windows-arm64-setup.exe '
+      'FlClash-0.9.4-pre.2-windows-arm64-portable.zip',
     );
     expect(
       names(ReleaseOs.linux, ['deb', 'rpm', 'appimage']),
-      'ChiliRocket-0.9.4-pre.2-linux-amd64.deb '
-      'ChiliRocket-0.9.4-pre.2-linux-amd64.rpm '
-      'ChiliRocket-0.9.4-pre.2-linux-amd64.AppImage',
+      'FlClash-0.9.4-pre.2-linux-amd64.deb '
+      'FlClash-0.9.4-pre.2-linux-amd64.rpm '
+      'FlClash-0.9.4-pre.2-linux-amd64.AppImage',
     );
     expect(
       names(ReleaseOs.macos, ['dmg'], arch: ReleaseArch.arm64),
-      'ChiliRocket-0.9.4-pre.2-macos-arm64.dmg',
+      'FlClash-0.9.4-pre.2-macos-arm64.dmg',
     );
     expect(
       names(ReleaseOs.android, ['apk']),
-      'ChiliRocket-0.9.4-pre.2-android-arm64.apk '
-      'ChiliRocket-0.9.4-pre.2-android-armv7.apk '
-      'ChiliRocket-0.9.4-pre.2-android-amd64.apk '
-      'ChiliRocket-0.9.4-pre.2-android-universal.apk',
+      'FlClash-0.9.4-pre.2-android-arm64.apk '
+      'FlClash-0.9.4-pre.2-android-armv7.apk '
+      'FlClash-0.9.4-pre.2-android-amd64.apk '
+      'FlClash-0.9.4-pre.2-android-universal.apk',
     );
     expect(() => names(ReleaseOs.macos, ['deb']), throwsA(isA<PackageError>()));
   });
@@ -223,9 +223,9 @@ hooks:
         renderInnoScript(
           'AppId={{APP_ID}}\nDefaultDirName={autopf64}\\{{APP_NAME}}\n'
           'Check: {{{param:x}',
-          {'APP_ID': 'GUID', 'APP_NAME': 'ChiliRocket'},
+          {'APP_ID': 'GUID', 'APP_NAME': 'FlClash'},
         ),
-        'AppId=GUID\nDefaultDirName={autopf64}\\ChiliRocket\nCheck: {{{param:x}',
+        'AppId=GUID\nDefaultDirName={autopf64}\\FlClash\nCheck: {{{param:x}',
       );
     });
 
@@ -291,9 +291,9 @@ hooks:
   );
 
   test('the AppImage passes launch arguments on and keeps LD_LIBRARY_PATH', () {
-    final appRun = appImageAppRun('ChiliRocket');
+    final appRun = appImageAppRun('FlClash');
 
-    expect(appRun, contains('exec ./ChiliRocket "\$@"'));
+    expect(appRun, contains('exec ./FlClash "\$@"'));
     expect(
       appRun,
       contains(
@@ -387,7 +387,7 @@ hooks:
       );
       final checksums = writeManifest(dir, [entry]);
 
-      expect(checksums, 'ChiliRocket-0.9.4-SHA256SUMS');
+      expect(checksums, 'FlClash-0.9.4-SHA256SUMS');
       expect(
         File(p.join(dir, checksums)).readAsStringSync(),
         '${sha256.convert(utf8.encode(entry.name))}  ${entry.name}\n',
@@ -398,7 +398,7 @@ hooks:
       expect(json['checksums'], checksums);
       expect(json['artifacts'], [
         {
-          'name': 'ChiliRocket-0.9.4-linux-amd64.deb',
+          'name': 'FlClash-0.9.4-linux-amd64.deb',
           'sha256': entry.sha256,
           'size': entry.name.length,
           'line': 'rs',
@@ -426,17 +426,17 @@ hooks:
       final checksums = await mergeManifests([linux, macos], out);
 
       expect(readManifest(out).map((entry) => entry.name), [
-        'ChiliRocket-0.9.4-linux-amd64.deb',
-        'ChiliRocket-0.9.4-macos-arm64.dmg',
+        'FlClash-0.9.4-linux-amd64.deb',
+        'FlClash-0.9.4-macos-arm64.dmg',
       ]);
       expect(
         File(
           p.join(out, checksums),
         ).readAsLinesSync().map((l) => l.split('  ').last),
-        ['ChiliRocket-0.9.4-linux-amd64.deb', 'ChiliRocket-0.9.4-macos-arm64.dmg'],
+        ['FlClash-0.9.4-linux-amd64.deb', 'FlClash-0.9.4-macos-arm64.dmg'],
       );
       expect(
-        File(p.join(out, 'ChiliRocket-0.9.4-macos-arm64.dmg')).existsSync(),
+        File(p.join(out, 'FlClash-0.9.4-macos-arm64.dmg')).existsSync(),
         isTrue,
       );
     });

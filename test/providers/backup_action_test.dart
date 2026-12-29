@@ -2,12 +2,12 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:drift/native.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/database/database.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/providers/action.dart';
-import 'package:chili_rocket/providers/config.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/database/database.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/providers/action.dart';
+import 'package:fl_clash/providers/config.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_test/flutter_test.dart';
@@ -29,7 +29,7 @@ void main() {
   setUpAll(() async {
     await mockPreferences({'version': 1});
     loadAppLocalizations(const Locale('en'));
-    home = Directory.systemTemp.createTempSync('ChiliRocket-backup-action-');
+    home = Directory.systemTemp.createTempSync('FlClash-backup-action-');
     await useAppPaths(home);
   });
 
@@ -64,7 +64,7 @@ void main() {
     late Directory kept;
 
     setUp(() {
-      kept = Directory.systemTemp.createTempSync('ChiliRocket-backup-kept-');
+      kept = Directory.systemTemp.createTempSync('FlClash-backup-kept-');
       addTearDown(() => kept.deleteSync(recursive: true));
     });
 
@@ -304,7 +304,7 @@ void main() {
         ..createSync(recursive: true)
         ..writeAsStringSync('current');
       final added = File(await appPath.getProfilePath('42'));
-      final staging = Directory.systemTemp.createTempSync('ChiliRocket-staging-');
+      final staging = Directory.systemTemp.createTempSync('FlClash-staging-');
       addTearDown(() => staging.deleteSync(recursive: true));
       for (final id in [41, 42]) {
         File(BackupEntries.resolve(staging.path, BackupEntries.profile(id)))

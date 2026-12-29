@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:archive/archive_io.dart';
-import 'package:chili_rocket/common/release_asset.dart';
+import 'package:fl_clash/common/release_asset.dart';
 import 'package:path/path.dart' as p;
 
 import 'context.dart';

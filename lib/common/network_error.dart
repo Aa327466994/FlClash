@@ -2,9 +2,9 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:dio/dio.dart';
-import 'package:chili_rocket/common/webdav.dart';
-import 'package:chili_rocket/core/method.dart';
-import 'package:chili_rocket/l10n/l10n.dart';
+import 'package:fl_clash/common/webdav.dart';
+import 'package:fl_clash/core/method.dart';
+import 'package:fl_clash/l10n/l10n.dart';
 
 enum _Kind {
   timeout,

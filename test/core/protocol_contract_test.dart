@@ -1,14 +1,14 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:chili_rocket/common/constant.dart';
-import 'package:chili_rocket/core/event.dart';
-import 'package:chili_rocket/core/desktop/model.dart';
-import 'package:chili_rocket/core/interface.dart';
-import 'package:chili_rocket/core/method.dart';
-import 'package:chili_rocket/core/spill.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/common/constant.dart';
+import 'package:fl_clash/core/event.dart';
+import 'package:fl_clash/core/desktop/model.dart';
+import 'package:fl_clash/core/interface.dart';
+import 'package:fl_clash/core/method.dart';
+import 'package:fl_clash/core/spill.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class _RecordingCoreHandler extends CoreHandlerInterface {
@@ -131,7 +131,7 @@ class _RecordingCoreHandler extends CoreHandlerInterface {
       CoreMethod.mitmCertificate => {
         'pem': '-----BEGIN CERTIFICATE-----',
         'fingerprint': 'AB:CD',
-        'subject': 'ChiliRocket CA 0000ABCD',
+        'subject': 'FlClash CA 0000ABCD',
         'not-before': '2026-10-20T00:00:00Z',
         'not-after': '2036-10-22T00:00:00Z',
       },
@@ -276,7 +276,7 @@ void main() {
   test('core interface sends structured request parameters', () async {
     final handler = _RecordingCoreHandler();
 
-    await handler.init(const InitParams(homeDir: '/tmp/ChiliRocket', version: 35));
+    await handler.init(const InitParams(homeDir: '/tmp/FlClash', version: 35));
     await handler.setupConfig(
       const SetupParams(
         selectedMap: {'GLOBAL': 'DIRECT'},
@@ -320,7 +320,7 @@ void main() {
       }
     }
     expect(handler.calls[CoreMethod.coreInit], {
-      'home-dir': '/tmp/ChiliRocket',
+      'home-dir': '/tmp/FlClash',
       'version': 35,
     });
     expect(json.decode(json.encode(handler.calls[CoreMethod.configSetup])), {
@@ -422,7 +422,7 @@ void main() {
 
     final certificate = await handler.getMitmCertificate();
 
-    expect(certificate?.subject, 'ChiliRocket CA 0000ABCD');
+    expect(certificate?.subject, 'FlClash CA 0000ABCD');
     expect(certificate?.notAfter, DateTime.utc(2036, 10, 22));
     await expectLater(
       handler.generateMitmCertificate(),

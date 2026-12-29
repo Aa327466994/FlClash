@@ -1,8 +1,8 @@
-import 'package:chili_rocket/core/controller.dart';
-import 'package:chili_rocket/core/interface.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/providers/core.dart';
-import 'package:chili_rocket/providers/mitm.dart';
+import 'package:fl_clash/core/controller.dart';
+import 'package:fl_clash/core/interface.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/providers/core.dart';
+import 'package:fl_clash/providers/mitm.dart';
 import 'package:riverpod/riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';

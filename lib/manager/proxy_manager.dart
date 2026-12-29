@@ -1,5 +1,5 @@
-import 'package:chili_rocket/common/proxy.dart';
-import 'package:chili_rocket/providers/state.dart';
+import 'package:fl_clash/common/proxy.dart';
+import 'package:fl_clash/providers/state.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

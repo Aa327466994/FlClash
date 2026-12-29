@@ -1,5 +1,5 @@
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/widgets.dart';
 
 import 'mitm_texts.dart';

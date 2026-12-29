@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.chilirocket.app.service"
+    namespace = "com.flclash.app.service"
     compileSdk = libs.versions.compileSdk.get().toInt()
 
     defaultConfig {

@@ -1,15 +1,15 @@
 import 'dart:math' as math;
 import 'dart:typed_data';
 
-import 'package:chili_rocket/common/app_ports.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/pages/home.dart';
-import 'package:chili_rocket/providers/providers.dart';
-import 'package:chili_rocket/state.dart';
-import 'package:chili_rocket/ui/icons/icons.dart';
-import 'package:chili_rocket/views/navigation.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/common/app_ports.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/pages/home.dart';
+import 'package:fl_clash/providers/providers.dart';
+import 'package:fl_clash/state.dart';
+import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:fl_clash/views/navigation.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';

@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:chili_rocket/core/method.dart';
-import 'package:chili_rocket/enum/enum.dart';
+import 'package:fl_clash/core/method.dart';
+import 'package:fl_clash/enum/enum.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

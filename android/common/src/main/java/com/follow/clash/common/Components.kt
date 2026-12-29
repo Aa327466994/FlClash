@@ -1,9 +1,9 @@
-package com.chilirocket.app.common
+package com.flclash.app.common
 
 import android.content.ComponentName
 
 object Components {
-    const val PACKAGE_NAME = "com.chilirocket.app"
+    const val PACKAGE_NAME = "com.flclash.app"
 
     val mainActivity =
         ComponentName(GlobalState.packageName, "${PACKAGE_NAME}.MainActivity")

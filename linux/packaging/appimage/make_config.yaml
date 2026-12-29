@@ -1,19 +1,19 @@
-display_name: ChiliRocket
+display_name: FlClash
 
 icon: ./assets/images/icon.png
 
 supported_mime_type:
   - x-scheme-handler/clash
   - x-scheme-handler/clashmeta
-  - x-scheme-handler/ChiliRocket
+  - x-scheme-handler/FlClash
 
 keywords:
-  - ChiliRocket
+  - FlClash
   - Clash
   - ClashMeta
   - Proxy
 
-generic_name: ChiliRocket
+generic_name: FlClash
 
 categories:
   - Network

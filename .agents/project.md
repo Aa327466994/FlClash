@@ -1,6 +1,6 @@
 # Project Context
 
-ChiliRocket is a multi-platform proxy client based on ClashMeta (mihomo), built with Flutter. It supports Android, Windows, macOS, and Linux, drawing its own components in the `prism_ui` package: a color system of its own with Apple's Human Interface interaction conventions.
+FlClash is a multi-platform proxy client based on ClashMeta (mihomo), built with Flutter. It supports Android, Windows, macOS, and Linux, drawing its own components in the `prism_ui` package: a color system of its own with Apple's Human Interface interaction conventions.
 
 ## Version Notes
 
@@ -40,7 +40,7 @@ of the same number:
 diff -ru ~/.pub-cache/hosted/pub.dev/<name>-<version> ~/.pub-cache/git/<name>-<sha>
 ```
 
-The `window_manager` fork (`chen08209/window_manager`, tag `v0.5.1-ChiliRocket.3`)
+The `window_manager` fork (`chen08209/window_manager`, tag `v0.5.1-FlClash.3`)
 was replaced by an in-repo plugin, now rust_api's `window/` module; the behaviors
 it carried (work-area maximize with a hidden title bar on Windows, geometry
 restore on re-map on Linux, corner preference, terminate and activate events)
@@ -58,7 +58,7 @@ and the Core applies the merge.
 
 The `code_forge` fork (`chen08209/code_forge`) is frozen: its Dart code now lives
 in the in-repo `plugins/code_forge` package and its Rust code in the `editor/`
-module of `plugins/rust_api`, both trimmed to what ChiliRocket uses.
+module of `plugins/rust_api`, both trimmed to what FlClash uses.
 `plugins/code_forge/README.md` records what was kept and what was removed;
 upstream's MIT notice stays in `plugins/code_forge/LICENSE`.
 

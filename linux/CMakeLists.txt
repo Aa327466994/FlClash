@@ -4,10 +4,10 @@ project(runner LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
-set(BINARY_NAME "ChiliRocket")
+set(BINARY_NAME "FlClash")
 # The unique GTK application identifier for this application. See:
 # https://wiki.gnome.org/HowDoI/ChooseApplicationID
-set(APPLICATION_ID "com.chilirocket.app")
+set(APPLICATION_ID "com.flclash.app")
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.
@@ -110,8 +110,8 @@ endforeach(bundled_library)
 # Produced by the setup build hook during flutter_assemble.
 set(CORE_ARTIFACTS_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../libclash/linux")
 install(PROGRAMS
-  "${CORE_ARTIFACTS_DIR}/ChiliRocketCore"
-  "${CORE_ARTIFACTS_DIR}/ChiliRocketHelperService"
+  "${CORE_ARTIFACTS_DIR}/FlClashCore"
+  "${CORE_ARTIFACTS_DIR}/FlClashHelperService"
   DESTINATION "${CMAKE_INSTALL_PREFIX}"
   COMPONENT Runtime)
 install(FILES "${CORE_ARTIFACTS_DIR}/manifest.json"

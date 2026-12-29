@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:chili_rocket/common/app_localizations.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/plugins/app.dart';
-import 'package:chili_rocket/plugins/tile.dart';
-import 'package:chili_rocket/providers/providers.dart';
+import 'package:fl_clash/common/app_localizations.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/plugins/app.dart';
+import 'package:fl_clash/plugins/tile.dart';
+import 'package:fl_clash/providers/providers.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

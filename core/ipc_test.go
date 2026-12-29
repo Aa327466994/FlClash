@@ -292,7 +292,7 @@ func TestDecodeMethodArgumentsAcceptsValidPayload(t *testing.T) {
 	call := &MethodCall{
 		ID:        "1",
 		Method:    coreInitMethod,
-		Arguments: json.RawMessage(`{"home-dir":"/tmp/ChiliRocket","version":3}`),
+		Arguments: json.RawMessage(`{"home-dir":"/tmp/FlClash","version":3}`),
 	}
 
 	target, err := decodeArguments[*InitParams](call)
@@ -300,8 +300,8 @@ func TestDecodeMethodArgumentsAcceptsValidPayload(t *testing.T) {
 	if err != nil {
 		t.Fatalf("decodeArguments rejected a valid payload: %v", err)
 	}
-	if target.HomeDir != "/tmp/ChiliRocket" || target.Version != 3 {
-		t.Errorf("decoded params = %+v, want {/tmp/ChiliRocket 3}", target)
+	if target.HomeDir != "/tmp/FlClash" || target.Version != 3 {
+		t.Errorf("decoded params = %+v, want {/tmp/FlClash 3}", target)
 	}
 }
 

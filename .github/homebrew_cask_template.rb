@@ -1,4 +1,4 @@
-cask "ChiliRocket" do
+cask "FlClash" do
   version "VERSION"
 
   on_macos do
@@ -7,12 +7,12 @@ cask "ChiliRocket" do
     sha256 arm:   "ARM_SHA256",
            intel: "AMD_SHA256"
 
-    url "https://github.com/chen08209/ChiliRocket/releases/download/v#{version}/ChiliRocket-#{version}-macos-#{arch}.dmg"
+    url "https://github.com/chen08209/FlClash/releases/download/v#{version}/FlClash-#{version}-macos-#{arch}.dmg"
   end
 
-  name "ChiliRocket"
+  name "FlClash"
   desc "Multi-platform proxy client based on ClashMeta"
-  homepage "https://github.com/chen08209/ChiliRocket"
+  homepage "https://github.com/chen08209/FlClash"
 
   livecheck do
     url :url
@@ -21,21 +21,21 @@ cask "ChiliRocket" do
 
   depends_on :macos
 
-  app "ChiliRocket.app"
+  app "FlClash.app"
 
   postflight_steps do
     run "/usr/bin/xattr",
-        args:           ["-rd", "com.apple.quarantine", "{{appdir}}/ChiliRocket.app"],
-        writable_paths: ["ChiliRocket.app"],
+        args:           ["-rd", "com.apple.quarantine", "{{appdir}}/FlClash.app"],
+        writable_paths: ["FlClash.app"],
         writable_base:  :appdir
   end
 
-  uninstall quit: "com.chilirocket.app"
+  uninstall quit: "com.flclash.app"
 
   zap trash: [
-    "~/Library/Application Support/com.chilirocket.app",
-    "~/Library/Caches/com.chilirocket.app",
-    "~/Library/Preferences/com.chilirocket.app.plist",
-    "~/Library/Saved Application State/com.chilirocket.app.savedState",
+    "~/Library/Application Support/com.flclash.app",
+    "~/Library/Caches/com.flclash.app",
+    "~/Library/Preferences/com.flclash.app.plist",
+    "~/Library/Saved Application State/com.flclash.app.savedState",
   ]
 end

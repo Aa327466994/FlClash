@@ -2,7 +2,7 @@ import 'dart:ffi';
 import 'dart:io';
 
 import 'package:ffi/ffi.dart';
-import 'package:chili_rocket/common/system.dart' show ProcessRunner;
+import 'package:fl_clash/common/system.dart' show ProcessRunner;
 import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:path/path.dart';
 
@@ -184,7 +184,7 @@ class MacosAppUpdate {
       await Process.start('/bin/sh', [
         '-c',
         macosSwapScript,
-        'ChiliRocket-update',
+        'FlClash-update',
         '$pid',
         bundle,
         staged,

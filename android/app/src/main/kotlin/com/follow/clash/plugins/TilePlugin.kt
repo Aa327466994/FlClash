@@ -1,7 +1,7 @@
-package com.chilirocket.app.plugins
+package com.flclash.app.plugins
 
-import com.chilirocket.app.common.Components
-import com.chilirocket.app.invokeMethodOnMainThread
+import com.flclash.app.common.Components
+import com.flclash.app.invokeMethodOnMainThread
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel

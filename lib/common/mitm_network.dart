@@ -1,6 +1,6 @@
 import 'dart:io' show InternetAddress, InternetAddressType;
 
-import 'package:chili_rocket/common/cidr.dart';
+import 'package:fl_clash/common/cidr.dart';
 
 enum MitmNetworkKey {
   nameserver('nameserver'),

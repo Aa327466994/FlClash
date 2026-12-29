@@ -1,8 +1,8 @@
 import 'dart:collection';
 
-import 'package:chili_rocket/common/constant.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/common/constant.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/scheduler.dart';
 

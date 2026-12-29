@@ -1,10 +1,10 @@
-package com.chilirocket.app.service.modules
+package com.flclash.app.service.modules
 
 import android.app.ActivityManager
 import android.app.Service
 import androidx.core.content.getSystemService
-import com.chilirocket.app.service.MitmPressure
-import com.chilirocket.app.service.ServiceConfig
+import com.flclash.app.service.MitmPressure
+import com.flclash.app.service.ServiceConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow

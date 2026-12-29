@@ -1,13 +1,13 @@
 import 'dart:io';
 
-import 'package:chili_rocket/core/desktop/core_manifest.dart';
+import 'package:fl_clash/core/desktop/core_manifest.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   late Directory directory;
 
   setUp(() {
-    directory = Directory.systemTemp.createTempSync('ChiliRocket_manifest_test_');
+    directory = Directory.systemTemp.createTempSync('FlClash_manifest_test_');
   });
 
   tearDown(() {

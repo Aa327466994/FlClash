@@ -1,7 +1,7 @@
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/features/editor/clash_schema.dart';
-import 'package:chili_rocket/features/editor/relaxed_yaml.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/features/editor/clash_schema.dart';
+import 'package:fl_clash/features/editor/relaxed_yaml.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yaml/yaml.dart';
 

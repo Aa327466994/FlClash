@@ -1,9 +1,9 @@
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/manager/window_manager.dart';
-import 'package:chili_rocket/providers/providers.dart';
-import 'package:chili_rocket/state.dart';
-import 'package:chili_rocket/ui/icons/icons.dart';
-import 'package:chili_rocket/ui/ui.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/manager/window_manager.dart';
+import 'package:fl_clash/providers/providers.dart';
+import 'package:fl_clash/state.dart';
+import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:fl_clash/ui/ui.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

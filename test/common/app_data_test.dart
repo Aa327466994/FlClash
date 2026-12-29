@@ -1,9 +1,9 @@
 import 'dart:io';
 
 import 'package:drift/drift.dart';
-import 'package:chili_rocket/common/app_data.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/database/database.dart' as db;
+import 'package:fl_clash/common/app_data.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/database/database.dart' as db;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart';
 
@@ -16,7 +16,7 @@ void main() {
   late Directory home;
 
   setUpAll(() async {
-    home = Directory.systemTemp.createTempSync('ChiliRocket-app-data-');
+    home = Directory.systemTemp.createTempSync('FlClash-app-data-');
     await useAppPaths(home);
   });
 

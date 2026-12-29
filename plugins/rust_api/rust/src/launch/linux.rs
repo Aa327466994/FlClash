@@ -68,17 +68,17 @@ mod tests {
     fn writes_the_entry_the_launch_at_startup_builds_wrote() {
         let home = temp_home("write");
         let write =
-            |enabled| write_autostart(&home, "ChiliRocket", "ChiliRocket", "/opt/ChiliRocket/ChiliRocket", enabled);
+            |enabled| write_autostart(&home, "FlClash", "FlClash", "/opt/FlClash/FlClash", enabled);
         assert!(write(true));
 
-        let file = home.join(".config/autostart/ChiliRocket.desktop");
+        let file = home.join(".config/autostart/FlClash.desktop");
         assert_eq!(
             fs::read_to_string(&file).unwrap(),
-            "[Desktop Entry]\nType=Application\nName=ChiliRocket\n\
-             Comment=ChiliRocket startup script\nExec=/opt/ChiliRocket/ChiliRocket\n\
+            "[Desktop Entry]\nType=Application\nName=FlClash\n\
+             Comment=FlClash startup script\nExec=/opt/FlClash/FlClash\n\
              StartupNotify=false\nTerminal=false\n",
         );
-        assert!(desktop_file(&home, "ChiliRocket").exists());
+        assert!(desktop_file(&home, "FlClash").exists());
 
         assert!(write(false));
         assert!(!file.exists());

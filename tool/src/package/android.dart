@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:chili_rocket/common/release_asset.dart';
+import 'package:fl_clash/common/release_asset.dart';
 
 import 'context.dart';
 import 'steps.dart';

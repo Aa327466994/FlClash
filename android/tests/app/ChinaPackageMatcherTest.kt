@@ -1,4 +1,4 @@
-package com.chilirocket.app.packages
+package com.flclash.app.packages
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertEquals

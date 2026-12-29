@@ -1,7 +1,7 @@
 import 'dart:io';
 
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/enum/enum.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/enum/enum.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../helpers/app_paths.dart';
@@ -125,7 +125,7 @@ void main() {
     });
 
     test('passes a path containing spaces through untouched', () {
-      const path = '/Users/a b/ChiliRocket.app/Contents/MacOS/ChiliRocketCore';
+      const path = '/Users/a b/FlClash.app/Contents/MacOS/FlClashCore';
       for (final isMacOS in [true, false]) {
         final arguments = System.statArguments(path, isMacOS: isMacOS);
         expect(arguments.last, path);
@@ -165,7 +165,7 @@ void main() {
     });
 
     test('passes a path containing spaces through untouched', () {
-      const path = '/Users/a b/Library/Application Support/com.chilirocket.app';
+      const path = '/Users/a b/Library/Application Support/com.flclash.app';
 
       final arguments = System.aclArguments(path, 'alice');
 
@@ -312,14 +312,14 @@ void main() {
     });
 
     test('Linux hands the Core to the requesting user\'s group', () {
-      final shell = System.linuxElevationShell('/opt/ChiliRocket/ChiliRocketCore');
+      final shell = System.linuxElevationShell('/opt/FlClash/FlClashCore');
 
       expect(
         shell,
         startsWith(r'group=$(id -g "${PKEXEC_UID:-$SUDO_UID}") && '),
       );
       expect(shell, contains(r'chown "root:$group" '));
-      expect(shell, endsWith("chmod 4750 '/opt/ChiliRocket/ChiliRocketCore'"));
+      expect(shell, endsWith("chmod 4750 '/opt/FlClash/FlClashCore'"));
     });
 
     test('neither leaves execute to others', () {

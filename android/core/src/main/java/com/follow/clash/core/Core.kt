@@ -1,8 +1,8 @@
-package com.chilirocket.app.core
+package com.flclash.app.core
 
-import com.chilirocket.app.core.mobile.Mobile
-import com.chilirocket.app.core.mobile.ResultHandler
-import com.chilirocket.app.core.mobile.TunHandler
+import com.flclash.app.core.mobile.Mobile
+import com.flclash.app.core.mobile.ResultHandler
+import com.flclash.app.core.mobile.TunHandler
 import java.net.InetAddress
 import java.net.InetSocketAddress
 import java.net.URI

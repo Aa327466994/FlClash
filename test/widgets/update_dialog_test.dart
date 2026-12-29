@@ -5,12 +5,12 @@ import 'dart:typed_data';
 
 import 'package:crypto/crypto.dart';
 import 'package:dio/dio.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/common/release_asset.dart';
-import 'package:chili_rocket/providers/action.dart';
-import 'package:chili_rocket/providers/app.dart';
-import 'package:chili_rocket/providers/config.dart';
-import 'package:chili_rocket/state.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/common/release_asset.dart';
+import 'package:fl_clash/providers/action.dart';
+import 'package:fl_clash/providers/app.dart';
+import 'package:fl_clash/providers/config.dart';
+import 'package:fl_clash/state.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -54,12 +54,12 @@ const _payload =
     '"Override scripts"}]}]}]}';
 
 const _bulletsOnly =
-    '<!-- ChiliRocket:changelog:begin -->\n'
+    '<!-- FlClash:changelog:begin -->\n'
     '- Override scripts\n'
-    '<!-- ChiliRocket:changelog:end -->\n';
+    '<!-- FlClash:changelog:end -->\n';
 
 String _bodyWith(String payload) =>
-    '$_bulletsOnly\n<!-- ChiliRocket:changelog:json\n$payload\n-->\n';
+    '$_bulletsOnly\n<!-- FlClash:changelog:json\n$payload\n-->\n';
 
 Map<String, dynamic> release(String? body) => <String, dynamic>{
   'tag_name': 'v0.8.96',
@@ -100,8 +100,8 @@ Future<void> tapCancel(WidgetTester tester) async {
 void main() {
   setUpAll(() {
     globalState.packageInfo = PackageInfo(
-      appName: 'ChiliRocket',
-      packageName: 'com.chilirocket.app',
+      appName: 'FlClash',
+      packageName: 'com.flclash.app',
       version: _runningVersion,
       buildNumber: '1',
     );
@@ -175,7 +175,7 @@ void main() {
   });
 
   group('a build that updates itself', () {
-    const asset = 'ChiliRocket-0.8.96-android-arm64.apk';
+    const asset = 'FlClash-0.8.96-android-arm64.apk';
     final package = utf8.encode('package');
     final digest = sha256.convert(package).toString();
     late Directory home;
@@ -263,7 +263,7 @@ void main() {
       tester,
     ) async {
       request.releaseDio.httpClientAdapter = _ReleaseAdapter(
-        sums: '$digest  ChiliRocket-0.8.96-android-armv7.apk\n',
+        sums: '$digest  FlClash-0.8.96-android-armv7.apk\n',
         asset: () => ResponseBody.fromBytes(package, 200),
       );
 

@@ -1,4 +1,4 @@
-package com.chilirocket.app.plugins
+package com.flclash.app.plugins
 
 import android.annotation.SuppressLint
 import android.app.Activity
@@ -15,9 +15,9 @@ import android.os.Looper
 import android.os.PowerManager
 import android.provider.Settings
 import androidx.core.net.toUri
-import com.chilirocket.app.common.Components
-import com.chilirocket.app.common.PendingCallback
-import com.chilirocket.app.common.registerReceiverCompat
+import com.flclash.app.common.Components
+import com.flclash.app.common.PendingCallback
+import com.flclash.app.common.registerReceiverCompat
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware
 import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding

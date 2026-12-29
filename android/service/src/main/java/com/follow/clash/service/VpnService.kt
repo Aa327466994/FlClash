@@ -1,4 +1,4 @@
-package com.chilirocket.app.service
+package com.flclash.app.service
 
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -8,18 +8,18 @@ import android.os.Binder
 import android.os.Build
 import android.os.IBinder
 import androidx.core.content.getSystemService
-import com.chilirocket.app.common.AccessControlMode
-import com.chilirocket.app.common.GlobalState
-import com.chilirocket.app.common.R as CommonR
-import com.chilirocket.app.core.Core
-import com.chilirocket.app.service.models.CIDR
-import com.chilirocket.app.service.models.VpnOptions
-import com.chilirocket.app.service.models.getIpv4RouteAddress
-import com.chilirocket.app.service.models.getIpv6RouteAddress
-import com.chilirocket.app.service.models.toCIDR
-import com.chilirocket.app.service.models.tunMtu
-import com.chilirocket.app.service.models.tunOptions
-import com.chilirocket.app.service.modules.ServiceModules
+import com.flclash.app.common.AccessControlMode
+import com.flclash.app.common.GlobalState
+import com.flclash.app.common.R as CommonR
+import com.flclash.app.core.Core
+import com.flclash.app.service.models.CIDR
+import com.flclash.app.service.models.VpnOptions
+import com.flclash.app.service.models.getIpv4RouteAddress
+import com.flclash.app.service.models.getIpv6RouteAddress
+import com.flclash.app.service.models.toCIDR
+import com.flclash.app.service.models.tunMtu
+import com.flclash.app.service.models.tunOptions
+import com.flclash.app.service.modules.ServiceModules
 import java.net.InetSocketAddress
 import java.util.concurrent.ConcurrentHashMap
 import android.net.VpnService as SystemVpnService
@@ -111,7 +111,7 @@ class VpnService : SystemVpnService(), ManagedService {
         }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        // Android starts always-on VPN through this callback instead of ChiliRocket's bound-service
+        // Android starts always-on VPN through this callback instead of FlClash's bound-service
         // path. Notify the app layer so it can restore Core and fully initialize the VPN service.
         notifyVpnStartRequested()
         return super.onStartCommand(intent, flags, startId)

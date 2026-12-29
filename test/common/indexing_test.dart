@@ -1,4 +1,4 @@
-import 'package:chili_rocket/common/indexing.dart';
+import 'package:fl_clash/common/indexing.dart';
 import 'package:test/test.dart';
 
 void main() {

@@ -1,14 +1,14 @@
-package com.chilirocket.app
+package com.flclash.app
 
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.os.Handler
 import android.os.Looper
-import com.chilirocket.app.common.BroadcastAction
-import com.chilirocket.app.common.BroadcastLease
-import com.chilirocket.app.common.GlobalState
-import com.chilirocket.app.common.action
+import com.flclash.app.common.BroadcastAction
+import com.flclash.app.common.BroadcastLease
+import com.flclash.app.common.GlobalState
+import com.flclash.app.common.action
 import kotlinx.coroutines.launch
 
 class ServiceBroadcastReceiver : BroadcastReceiver() {

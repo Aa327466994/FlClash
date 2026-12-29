@@ -1,9 +1,9 @@
-import 'package:chili_rocket/common/app_localizations.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/features/form/form.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/providers/app.dart';
-import 'package:chili_rocket/ui/ui.dart';
+import 'package:fl_clash/common/app_localizations.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/features/form/form.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/providers/app.dart';
+import 'package:fl_clash/ui/ui.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';

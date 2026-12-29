@@ -1,7 +1,7 @@
 import 'package:collection/collection.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:intl/intl.dart' show NumberFormat;

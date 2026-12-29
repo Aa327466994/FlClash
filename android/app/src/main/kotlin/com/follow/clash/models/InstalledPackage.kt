@@ -1,4 +1,4 @@
-package com.chilirocket.app.models
+package com.flclash.app.models
 
 data class InstalledPackage(
     val packageName: String,

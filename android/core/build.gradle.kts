@@ -11,7 +11,7 @@ plugins {
 }
 
 android {
-    namespace = "com.chilirocket.app.core"
+    namespace = "com.flclash.app.core"
     compileSdk = libs.versions.compileSdk.get().toInt()
     ndkVersion = libs.versions.ndkVersion.get()
 
@@ -151,7 +151,7 @@ abstract class GomobileBind : DefaultTask() {
                 "-trimpath",
                 "-target=${targets.get().joinToString(",")}",
                 "-androidapi=${androidApi.get()}",
-                "-javapkg=com.chilirocket.app.core",
+                "-javapkg=com.flclash.app.core",
                 "-tags=${tags.get()}",
                 "-ldflags=${ldflags.get()} -X=runtime.godebugDefault=${godebug.toString().trim()}",
                 "-o",

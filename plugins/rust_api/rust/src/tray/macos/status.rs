@@ -121,7 +121,7 @@ pub(super) struct ContentIvars {
 define_class!(
     #[unsafe(super(NSView, NSResponder, NSObject))]
     #[thread_kind = MainThreadOnly]
-    #[name = "ChiliRocketTrayContentView"]
+    #[name = "FlClashTrayContentView"]
     #[ivars = ContentIvars]
     pub(super) struct ContentView;
 
@@ -250,7 +250,7 @@ pub(super) struct TitleIvars {
 define_class!(
     #[unsafe(super(NSView, NSResponder, NSObject))]
     #[thread_kind = MainThreadOnly]
-    #[name = "ChiliRocketTrayTitleView"]
+    #[name = "FlClashTrayTitleView"]
     #[ivars = TitleIvars]
     pub(super) struct TitleView;
 

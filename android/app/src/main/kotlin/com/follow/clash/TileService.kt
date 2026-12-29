@@ -1,11 +1,11 @@
-package com.chilirocket.app
+package com.flclash.app
 
 import android.annotation.SuppressLint
 import android.os.Build
 import android.service.quicksettings.Tile
-import com.chilirocket.app.common.QuickAction
-import com.chilirocket.app.common.quickIntent
-import com.chilirocket.app.common.toPendingIntent
+import com.flclash.app.common.QuickAction
+import com.flclash.app.common.quickIntent
+import com.flclash.app.common.toPendingIntent
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

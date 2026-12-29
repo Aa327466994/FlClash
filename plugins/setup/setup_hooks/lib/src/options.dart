@@ -32,10 +32,10 @@ class BuildConfig {
     goLdflags: '-w -s',
     coreVersion: '',
     coreDir: 'core',
-    coreName: 'ChiliRocketCore',
+    coreName: 'FlClashCore',
     outputDir: 'libclash',
     helperDir: 'services/helper',
-    helperName: 'ChiliRocketHelperService',
+    helperName: 'FlClashHelperService',
   );
 
   static BuildConfig load({required String rootDir}) {

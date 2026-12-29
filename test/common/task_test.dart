@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart';
 import 'package:yaml/yaml.dart';
@@ -11,12 +11,12 @@ import 'package:yaml/yaml.dart';
 void main() {
   test('encoding helpers round-trip structured data', () async {
     final encoded = jsonEncode({
-      'name': 'ChiliRocket',
+      'name': 'FlClash',
       'values': [1, true, null],
     });
     final decoded = await decodeJSONTask<Map<String, dynamic>>(encoded);
 
-    expect(decoded['name'], 'ChiliRocket');
+    expect(decoded['name'], 'FlClash');
     expect(decoded['values'], [1, true, null]);
     expect(await encodeYamlTask({'enabled': true}), contains('enabled: true'));
   });
@@ -197,7 +197,7 @@ void main() {
               customExit: true,
             ),
           ],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
         ),
       );
       final config = loadYaml(result.yaml) as YamlMap;
@@ -205,7 +205,7 @@ void main() {
       expect(result.md5, hasLength(32));
       expect(config['mixed-port'], 7893);
       expect(config['allow-lan'], true);
-      expect(config['global-ua'], 'ChiliRocket-Test');
+      expect(config['global-ua'], 'FlClash-Test');
       expect(config['profile']['store-selected'], false);
       expect(
         config['dns']['nameserver'],
@@ -277,7 +277,7 @@ void main() {
           addedRules:
               addedRules ??
               [exitRule('a.example', 'Media'), exitRule('b.example', 'AI')],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
           exitTargets: exitTargets,
           outboundNames: outboundNames,
           defaultExitTarget: defaultExitTarget,
@@ -383,7 +383,7 @@ DOMAIN,c.example,REJECT
           proxyGroups: const [],
           rules: const [],
           addedRules: const [],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
           exitTargets: exitTargets,
           mitmModules: const [module],
         ),
@@ -435,7 +435,7 @@ DOMAIN,c.example,REJECT
           proxyGroups: const [],
           rules: const [],
           addedRules: const [],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
           mitmModules: const [
             MitmModuleSource(
               content: '[Rule]\nDOMAIN-SET,reject.conf,REJECT\n',
@@ -478,7 +478,7 @@ DOMAIN,c.example,REJECT
           ],
           rules: [Rule(ruleAction: RuleAction.MATCH, ruleTarget: 'Select')],
           addedRules: [],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
           exitTargets: {'AI': 'Media'},
           mitmModules: [module],
         ),
@@ -514,7 +514,7 @@ DOMAIN,c.example,REJECT
           proxyGroups: const [],
           rules: const [],
           addedRules: const [],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
         ),
       );
       final config = loadYaml(result.yaml) as YamlMap;
@@ -541,7 +541,7 @@ DOMAIN,c.example,REJECT
       proxyGroups: const [],
       rules: const [],
       addedRules: const [],
-      defaultUA: 'ChiliRocket-Test',
+      defaultUA: 'FlClash-Test',
       authentication: const ['user:pass'],
     );
 
@@ -623,7 +623,7 @@ DOMAIN,c.example,REJECT
         proxyGroups: const [],
         rules: const [],
         addedRules: const [],
-        defaultUA: 'ChiliRocket-Test',
+        defaultUA: 'FlClash-Test',
       ),
     );
     final config = loadYaml(result.yaml) as YamlMap;
@@ -654,7 +654,7 @@ DOMAIN,c.example,REJECT
           proxyGroups: const [],
           rules: const [],
           addedRules: const [],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
           safeMode: safeMode,
         ),
       );
@@ -691,7 +691,7 @@ DOMAIN,c.example,REJECT
             proxyGroups: const [],
             rules: const [],
             addedRules: const [],
-            defaultUA: 'ChiliRocket-Test',
+            defaultUA: 'FlClash-Test',
             safeMode: safeMode,
           ),
         );
@@ -720,7 +720,7 @@ DOMAIN,c.example,REJECT
             proxyGroups: const [],
             rules: const [],
             addedRules: const [],
-            defaultUA: 'ChiliRocket-Test',
+            defaultUA: 'FlClash-Test',
           ),
         );
         return loadYaml(result.yaml) as YamlMap;
@@ -781,7 +781,7 @@ DOMAIN,c.example,REJECT
             proxyGroups: const [],
             rules: const [],
             addedRules: const [],
-            defaultUA: 'ChiliRocket-Test',
+            defaultUA: 'FlClash-Test',
             safeMode: safeMode,
           ),
         );
@@ -840,7 +840,7 @@ DOMAIN,c.example,REJECT
           proxyGroups: const [],
           rules: const [],
           addedRules: const [],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
         ),
       );
       final config = loadYaml(result.yaml) as YamlMap;
@@ -873,7 +873,7 @@ DOMAIN,c.example,REJECT
           proxyGroups: const [],
           rules: const [],
           addedRules: const [],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
         ),
       );
       return loadYaml(result.yaml) as YamlMap;
@@ -925,7 +925,7 @@ DOMAIN,c.example,REJECT
           proxyGroups: const [],
           rules: const [],
           addedRules: const [],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
           mitmModules: mitmModules,
         ),
       );
@@ -1101,7 +1101,7 @@ DOMAIN-SUFFIX,ads.example.com,REJECT
           proxyGroups: const [],
           rules: const [],
           addedRules: const [],
-          defaultUA: 'ChiliRocket-Test',
+          defaultUA: 'FlClash-Test',
         ),
       );
       final config = loadYaml(result.yaml) as YamlMap;

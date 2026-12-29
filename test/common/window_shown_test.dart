@@ -1,4 +1,4 @@
-import 'package:chili_rocket/common/window.dart';
+import 'package:fl_clash/common/window.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../helpers/fake_desktop_window.dart';

@@ -1,4 +1,4 @@
-package com.chilirocket.app.packages
+package com.flclash.app.packages
 
 /**
  * The prefixes in [CHINA_PACKAGE_REGEX] are matched *without* a trailing dot

@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:chili_rocket/common/app_localizations.dart';
-import 'package:chili_rocket/l10n/l10n.dart';
+import 'package:fl_clash/common/app_localizations.dart';
+import 'package:fl_clash/l10n/l10n.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/intl.dart';
@@ -17,7 +17,7 @@ String _flutter() {
 
 void main() {
   test('a message missing from a locale generates its English text', () {
-    final project = Directory.systemTemp.createTempSync('ChiliRocket-l10n-');
+    final project = Directory.systemTemp.createTempSync('FlClash-l10n-');
     addTearDown(() => project.deleteSync(recursive: true));
     File('${project.path}/pubspec.yaml').writeAsStringSync(
       'name: l10n_fixture\n'

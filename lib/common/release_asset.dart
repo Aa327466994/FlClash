@@ -2,7 +2,7 @@
 import 'dart:convert';
 import 'dart:ffi' show Abi;
 
-const releaseFilePrefix = 'ChiliRocket';
+const releaseFilePrefix = 'FlClash';
 
 enum ReleaseLine { dev, rs }
 

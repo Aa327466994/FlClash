@@ -1,6 +1,6 @@
-package com.chilirocket.app
+package com.flclash.app
 
-import com.chilirocket.app.models.SharedState
+import com.flclash.app.models.SharedState
 import io.flutter.embedding.engine.FlutterEngine
 import kotlinx.coroutines.Deferred
 

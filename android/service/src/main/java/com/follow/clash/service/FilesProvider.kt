@@ -1,4 +1,4 @@
-package com.chilirocket.app.service
+package com.flclash.app.service
 
 import android.database.Cursor
 import android.database.MatrixCursor
@@ -6,7 +6,7 @@ import android.os.CancellationSignal
 import android.os.ParcelFileDescriptor
 import android.provider.DocumentsContract
 import android.provider.DocumentsProvider
-import com.chilirocket.app.common.R as CommonR
+import com.flclash.app.common.R as CommonR
 import java.io.File
 import java.io.FileNotFoundException
 import java.io.IOException

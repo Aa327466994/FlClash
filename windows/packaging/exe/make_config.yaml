@@ -1,8 +1,8 @@
 script_template: inno_setup.iss
 app_id: D4E8A1B7-3C92-4F65-8B0A-6E1C9F2A7D53
-app_name: chilirocket
-publisher: chilirocket
-publisher_url: https://github.com/chen08209/chilirocket
-display_name: chilirocket
-executable_name: chilirocket.exe
+app_name: flclash
+publisher: flclash
+publisher_url: https://github.com/chen08209/flclash
+display_name: flclash
+executable_name: flclash.exe
 setup_icon_file: windows\runner\resources\app_icon.ico

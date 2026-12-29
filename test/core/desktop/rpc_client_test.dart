@@ -3,11 +3,11 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:chili_rocket/core/desktop/rpc_client.dart';
-import 'package:chili_rocket/core/event.dart';
-import 'package:chili_rocket/core/method.dart';
-import 'package:chili_rocket/core/spill.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/core/desktop/rpc_client.dart';
+import 'package:fl_clash/core/event.dart';
+import 'package:fl_clash/core/method.dart';
+import 'package:fl_clash/core/spill.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart';
 

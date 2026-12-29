@@ -1,10 +1,10 @@
 import 'dart:io';
 
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/common/mitm_trust.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/plugins/app.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/common/mitm_trust.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/plugins/app.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
@@ -32,7 +32,7 @@ final _ca = MitmCertificate(
   fingerprint:
       '56:84:B9:9A:4C:8E:9C:B4:F3:63:94:25:A5:D2:B6:1C:'
       '2D:4B:05:C6:53:15:36:26:8B:AC:4A:2F:D7:37:8D:17',
-  subject: 'ChiliRocket CA TEST0001',
+  subject: 'FlClash CA TEST0001',
   notBefore: DateTime.utc(2026, 10, 24),
   notAfter: DateTime.utc(2126, 9, 30),
 );
@@ -422,7 +422,7 @@ void main() {
         expect(await store().remove(_ca), MitmRemoveOutcome.removed);
 
         expect(elevated, [
-          ['/bin/sh', '-c', LinuxMitmTrustStore.removeScript, 'ChiliRocket'],
+          ['/bin/sh', '-c', LinuxMitmTrustStore.removeScript, 'FlClash'],
         ]);
       });
 
@@ -552,7 +552,7 @@ void main() {
           '/bin/sh',
           '-c',
           LinuxMitmTrustStore.installScript,
-          'ChiliRocket',
+          'FlClash',
           pemPath,
         ],
       ]);

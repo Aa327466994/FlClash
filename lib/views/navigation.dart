@@ -1,8 +1,8 @@
-import 'package:chili_rocket/common/app_ports.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/ui/icons/app_glyphs.dart';
-import 'package:chili_rocket/views/views.dart';
+import 'package:fl_clash/common/app_ports.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/ui/icons/app_glyphs.dart';
+import 'package:fl_clash/views/views.dart';
 
 class Navigation implements NavigationPort {
   static Navigation? _instance;

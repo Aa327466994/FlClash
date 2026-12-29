@@ -5,7 +5,7 @@
   const PLATFORM_NAMES = { android: 'Android', windows: 'Windows', macos: 'macOS', linux: 'Linux' };
   const PAGE = 15;
   const { REPO, FIRST_PAGE, parseChangelog, translate, formatDate, changelogMeta, timelineHtml } =
-    globalThis.ChiliRocketSite;
+    globalThis.FlClashSite;
   const SITE = new URL('..', document.currentScript.src);
 
   const root = document.documentElement;
@@ -124,7 +124,7 @@
 
   // tool/package.dart check parses these names from this file to hold each release to them.
   function assetName(release, id) {
-    return `ChiliRocket-${release.version}-${id}`;
+    return `FlClash-${release.version}-${id}`;
   }
 
   function assetHref(release, name) {
@@ -374,7 +374,7 @@
               'p',
               {},
               el('a', {
-                href: 'https://chen08209.github.io/ChiliRocket-fdroid-repo/repo?fingerprint=789D6D32668712EF7672F9E58DEEB15FBD6DCEEC5AE7A4371EA72F2AAE8A12FD',
+                href: 'https://chen08209.github.io/FlClash-fdroid-repo/repo?fingerprint=789D6D32668712EF7672F9E58DEEB15FBD6DCEEC5AE7A4371EA72F2AAE8A12FD',
                 text: t('tipFdroidLink'),
               }),
             ),
@@ -383,14 +383,14 @@
             'tipIntentTitle',
             'tipIntent',
             commandBlock(
-              ['com.chilirocket.app.action.START', 'com.chilirocket.app.action.STOP', 'com.chilirocket.app.action.TOGGLE'].join(
+              ['com.flclash.app.action.START', 'com.flclash.app.action.STOP', 'com.flclash.app.action.TOGGLE'].join(
                 '\n',
               ),
             ),
           ),
         ];
       case 'macos':
-        return [tip('tipBrewTitle', 'tipBrew', commandBlock('brew tap chen08209/tap\nbrew install --cask ChiliRocket'))];
+        return [tip('tipBrewTitle', 'tipBrew', commandBlock('brew tap chen08209/tap\nbrew install --cask FlClash'))];
       case 'linux':
         return [tip('tipTrayTitle', 'tipTray')];
       default:
@@ -597,7 +597,7 @@
 
   function rememberLang(lang) {
     try {
-      localStorage.setItem('ChiliRocket.lang', lang);
+      localStorage.setItem('FlClash.lang', lang);
     } catch {}
   }
 

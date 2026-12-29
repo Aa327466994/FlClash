@@ -12,13 +12,13 @@ const changelogFrozenNote =
     '<!-- Entries below predate the structured pipeline. Their wording is kept as '
     'written; only the heading and list style were normalized. -->';
 
-const releaseBeginMarker = '<!-- ChiliRocket:changelog:begin -->';
-const releaseEndMarker = '<!-- ChiliRocket:changelog:end -->';
+const releaseBeginMarker = '<!-- FlClash:changelog:begin -->';
+const releaseEndMarker = '<!-- FlClash:changelog:end -->';
 
 /// Opens the HTML comment that carries the structured entries to the app. The
 /// update dialog reads them from the release GitHub already returns, so the
 /// notes cost no request of their own and stay invisible on the release page.
-const releaseJsonBeginMarker = '<!-- ChiliRocket:changelog:json';
+const releaseJsonBeginMarker = '<!-- FlClash:changelog:json';
 const releaseJsonEndMarker = '-->';
 
 const emptyVersionNote = 'Internal improvements only.';

@@ -25,7 +25,7 @@ void main() {
   }
 
   setUp(() {
-    repo = Directory.systemTemp.createTempSync('ChiliRocket-release-');
+    repo = Directory.systemTemp.createTempSync('FlClash-release-');
     Directory(p.join(repo.path, 'tool')).createSync();
     File('tool/release.sh').copySync(p.join(repo.path, 'tool', 'release.sh'));
     File(

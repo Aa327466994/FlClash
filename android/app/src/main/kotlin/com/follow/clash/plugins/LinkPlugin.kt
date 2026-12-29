@@ -1,8 +1,8 @@
-package com.chilirocket.app.plugins
+package com.flclash.app.plugins
 
 import android.content.Intent
 import android.os.Bundle
-import com.chilirocket.app.common.Components
+import com.flclash.app.common.Components
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware
 import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding

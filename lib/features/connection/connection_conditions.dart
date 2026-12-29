@@ -1,10 +1,10 @@
 import 'dart:math' as math;
 
 import 'package:collection/collection.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/ui/icons/icons.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/widgets.dart';
 
 import 'connection_condition_form.dart';

@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:chili_rocket/common/constant.dart';
-import 'package:chili_rocket/common/preferences.dart';
-import 'package:chili_rocket/common/print.dart';
-import 'package:chili_rocket/common/system.dart';
-import 'package:chili_rocket/enum/enum.dart';
+import 'package:fl_clash/common/constant.dart';
+import 'package:fl_clash/common/preferences.dart';
+import 'package:fl_clash/common/print.dart';
+import 'package:fl_clash/common/system.dart';
+import 'package:fl_clash/enum/enum.dart';
 
 class SystemDnsRecord {
   final String service;

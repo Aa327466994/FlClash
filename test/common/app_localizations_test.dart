@@ -2,14 +2,14 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:dio/dio.dart';
-import 'package:chili_rocket/common/app_localizations.dart';
-import 'package:chili_rocket/common/network_error.dart';
-import 'package:chili_rocket/common/webdav.dart';
-import 'package:chili_rocket/core/desktop/helper_client.dart';
-import 'package:chili_rocket/core/desktop/launch_policy.dart';
-import 'package:chili_rocket/core/desktop/model.dart';
-import 'package:chili_rocket/core/method.dart';
-import 'package:chili_rocket/l10n/l10n.dart';
+import 'package:fl_clash/common/app_localizations.dart';
+import 'package:fl_clash/common/network_error.dart';
+import 'package:fl_clash/common/webdav.dart';
+import 'package:fl_clash/core/desktop/helper_client.dart';
+import 'package:fl_clash/core/desktop/launch_policy.dart';
+import 'package:fl_clash/core/desktop/model.dart';
+import 'package:fl_clash/core/method.dart';
+import 'package:fl_clash/l10n/l10n.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 

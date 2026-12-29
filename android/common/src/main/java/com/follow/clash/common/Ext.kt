@@ -1,4 +1,4 @@
-package com.chilirocket.app.common
+package com.flclash.app.common
 
 import android.annotation.SuppressLint
 import android.app.Notification

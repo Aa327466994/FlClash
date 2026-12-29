@@ -1,9 +1,9 @@
 import 'dart:collection';
 
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/l10n/l10n.dart';
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/l10n/l10n.dart';
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 

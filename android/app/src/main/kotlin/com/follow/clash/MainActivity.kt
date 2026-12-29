@@ -1,11 +1,11 @@
-package com.chilirocket.app
+package com.flclash.app
 
-import com.chilirocket.app.plugins.AppPlugin
-import com.chilirocket.app.plugins.BatteryPlugin
-import com.chilirocket.app.plugins.LinkPlugin
-import com.chilirocket.app.plugins.ServicePlugin
-import com.chilirocket.app.plugins.TilePlugin
-import com.chilirocket.app.plugins.WifiSsidPlugin
+import com.flclash.app.plugins.AppPlugin
+import com.flclash.app.plugins.BatteryPlugin
+import com.flclash.app.plugins.LinkPlugin
+import com.flclash.app.plugins.ServicePlugin
+import com.flclash.app.plugins.TilePlugin
+import com.flclash.app.plugins.WifiSsidPlugin
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 

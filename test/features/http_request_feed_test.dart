@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:chili_rocket/features/features.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/features/features.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 MitmExchangeSummary _exchange(

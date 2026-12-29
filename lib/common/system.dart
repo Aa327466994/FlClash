@@ -2,12 +2,12 @@ import 'dart:ffi';
 import 'dart:io';
 
 import 'package:ffi/ffi.dart';
-import 'package:chili_rocket/common/boot_record.dart';
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/common/system_dns.dart';
-import 'package:chili_rocket/core/desktop/helper_client.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/plugins/app.dart';
+import 'package:fl_clash/common/boot_record.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/common/system_dns.dart';
+import 'package:fl_clash/core/desktop/helper_client.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/plugins/app.dart';
 import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:flutter/services.dart';
 import 'package:prism_ui/banner.dart';

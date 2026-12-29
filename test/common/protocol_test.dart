@@ -1,19 +1,19 @@
-import 'package:chili_rocket/common/constant.dart';
-import 'package:chili_rocket/common/protocol.dart';
+import 'package:fl_clash/common/constant.dart';
+import 'package:fl_clash/common/protocol.dart';
 import 'package:test/test.dart';
 
 void main() {
   group('LinuxProtocolRegistrationPlan', () {
     const plan = LinuxProtocolRegistrationPlan(
       schemes: protocolSchemes,
-      executable: '/home/me/Apps/ChiliRocket.AppImage',
+      executable: '/home/me/Apps/FlClash.AppImage',
       applicationsDir: '/home/me/.local/share/applications',
     );
 
     test('writes a hidden desktop entry claiming every scheme', () {
       expect(
         plan.desktopPath,
-        '/home/me/.local/share/applications/ChiliRocket-url-handler.desktop',
+        '/home/me/.local/share/applications/FlClash-url-handler.desktop',
       );
       expect(
         plan.desktopEntry,
@@ -21,25 +21,25 @@ void main() {
         'Type=Application\n'
         'Name=$appName\n'
         'NoDisplay=true\n'
-        'Exec="/home/me/Apps/ChiliRocket.AppImage" %u\n'
+        'Exec="/home/me/Apps/FlClash.AppImage" %u\n'
         'MimeType=x-scheme-handler/clash;x-scheme-handler/clashmeta;'
-        'x-scheme-handler/ChiliRocket;\n',
+        'x-scheme-handler/FlClash;\n',
       );
     });
 
     test('makes the entry the default handler for every scheme', () {
       expect(plan.xdgMimeArguments, [
         'default',
-        'ChiliRocket-url-handler.desktop',
+        'FlClash-url-handler.desktop',
         'x-scheme-handler/clash',
         'x-scheme-handler/clashmeta',
-        'x-scheme-handler/ChiliRocket',
+        'x-scheme-handler/FlClash',
       ]);
     });
 
     test('escapes reserved characters in the executable path', () {
       const plan = LinuxProtocolRegistrationPlan(
-        schemes: ['ChiliRocket'],
+        schemes: ['FlClash'],
         executable: r'/opt/my "apps"/$HOME/100%/Fl`Clash\bin',
         applicationsDir: '/tmp',
       );

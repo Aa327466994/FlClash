@@ -1,6 +1,6 @@
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/features/connection/mitm_texts.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/features/connection/mitm_texts.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';

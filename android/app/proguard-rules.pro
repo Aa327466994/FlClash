@@ -1,4 +1,4 @@
 
--keep class com.chilirocket.app.models.** { *; }
+-keep class com.flclash.app.models.** { *; }
 
--keep class com.chilirocket.app.service.models.** { *; }
+-keep class com.flclash.app.service.models.** { *; }

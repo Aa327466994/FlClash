@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/enum/enum.dart';
-import 'package:chili_rocket/models/models.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/enum/enum.dart';
+import 'package:fl_clash/models/models.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yaml/yaml.dart';
 
@@ -45,7 +45,7 @@ Future<YamlMap?> _snifferOf({
       proxyGroups: const [],
       rules: const [],
       addedRules: const [],
-      defaultUA: 'ChiliRocket-Test',
+      defaultUA: 'FlClash-Test',
     ),
   );
   final config = loadYaml(result.yaml) as YamlMap;

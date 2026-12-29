@@ -1,4 +1,4 @@
-import 'package:chili_rocket/common/function.dart';
+import 'package:fl_clash/common/function.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 

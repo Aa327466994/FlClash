@@ -1,5 +1,5 @@
-import 'package:chili_rocket/common/common.dart';
-import 'package:chili_rocket/ui/ui.dart';
+import 'package:fl_clash/common/common.dart';
+import 'package:fl_clash/ui/ui.dart';
 import 'package:intl/intl.dart' show NumberFormat;
 import 'package:flutter/widgets.dart';
 

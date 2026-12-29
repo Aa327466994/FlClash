@@ -1,5 +1,5 @@
 import 'package:collection/collection.dart';
-import 'package:chili_rocket/enum/enum.dart';
+import 'package:fl_clash/enum/enum.dart';
 import 'package:flutter/foundation.dart';
 
 const recordFacetMaxOptions = 12;

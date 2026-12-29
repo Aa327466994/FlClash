@@ -1,11 +1,11 @@
 import 'package:drift/native.dart';
-import 'package:chili_rocket/database/database.dart' hide IconSets;
-import 'package:chili_rocket/models/models.dart';
-import 'package:chili_rocket/providers/providers.dart';
-import 'package:chili_rocket/state.dart';
-import 'package:chili_rocket/ui/icons/icons.dart';
-import 'package:chili_rocket/views/profiles/custom/icon.dart';
-import 'package:chili_rocket/widgets/widgets.dart';
+import 'package:fl_clash/database/database.dart' hide IconSets;
+import 'package:fl_clash/models/models.dart';
+import 'package:fl_clash/providers/providers.dart';
+import 'package:fl_clash/state.dart';
+import 'package:fl_clash/ui/icons/icons.dart';
+import 'package:fl_clash/views/profiles/custom/icon.dart';
+import 'package:fl_clash/widgets/widgets.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';

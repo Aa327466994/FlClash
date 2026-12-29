@@ -1,9 +1,9 @@
-package com.chilirocket.app.service
+package com.flclash.app.service
 
-import com.chilirocket.app.common.AccessControlMode
-import com.chilirocket.app.service.models.AccessControlProps
-import com.chilirocket.app.service.models.NotificationParams
-import com.chilirocket.app.service.models.VpnOptions
+import com.flclash.app.common.AccessControlMode
+import com.flclash.app.service.models.AccessControlProps
+import com.flclash.app.service.models.NotificationParams
+import com.flclash.app.service.models.VpnOptions
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotSame
@@ -33,7 +33,7 @@ class ServiceConfigTest {
     fun `notification params default to the app name and stop label`() {
         val defaults = NotificationParams()
 
-        assertEquals("ChiliRocket", defaults.title)
+        assertEquals("FlClash", defaults.title)
         assertEquals("STOP", defaults.stopText)
         assertEquals(false, defaults.onlyStatisticsProxy)
         assertEquals(true, defaults.showStopAction)
