@@ -8,7 +8,7 @@
 FlutterWindow::FlutterWindow(const flutter::DartProject& project)
     : project_(project),
       window_message_(RustApiFunction<WindowMessageFunction>(
-          "FlClash_window_message")) {}
+          "flclash_window_message")) {}
 
 FlutterWindow::~FlutterWindow() {}
 

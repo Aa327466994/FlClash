@@ -12,8 +12,8 @@ extension PackageInfoExtension on PackageInfo {
   ].join(' ');
 }
 
-const releaseNotesBeginMarker = '<!-- FlClash:changelog:begin -->';
-const releaseNotesEndMarker = '<!-- FlClash:changelog:end -->';
+const releaseNotesBeginMarker = '<!-- flclash:changelog:begin -->';
+const releaseNotesEndMarker = '<!-- flclash:changelog:end -->';
 
 List<String> parseReleaseBody(String? body) {
   if (body == null) return [];

@@ -1,13 +1,13 @@
-package com.flclash.app.plugins
+package com.follow.clash.plugins
 
-import com.flclash.app.ServiceController
-import com.flclash.app.ServiceState
-import com.flclash.app.StartFailure
-import com.flclash.app.common.Components
-import com.flclash.app.common.GlobalState
-import com.flclash.app.core.Core
-import com.flclash.app.models.SharedState
-import com.flclash.app.service.NetworkObserver
+import com.follow.clash.ServiceController
+import com.follow.clash.ServiceState
+import com.follow.clash.StartFailure
+import com.follow.clash.common.Components
+import com.follow.clash.common.GlobalState
+import com.follow.clash.core.Core
+import com.follow.clash.models.SharedState
+import com.follow.clash.service.NetworkObserver
 import com.google.gson.Gson
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.plugin.common.BinaryMessenger

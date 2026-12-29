@@ -1,11 +1,11 @@
-package com.flclash.app.plugins
+package com.follow.clash.plugins
 
 import android.net.ConnectivityManager
 import android.net.Network
 import android.net.NetworkCapabilities
 import android.os.Handler
 import android.os.Looper
-import com.flclash.app.common.GlobalState
+import com.follow.clash.common.GlobalState
 
 // `activeNetwork` can name the previous default for seconds after the callbacks moved on.
 class DefaultNetworkWatcher(

@@ -165,7 +165,7 @@ void main() {
     });
 
     test('passes a path containing spaces through untouched', () {
-      const path = '/Users/a b/Library/Application Support/com.flclash.app';
+      const path = '/Users/a b/Library/Application Support/com.follow.clash';
 
       final arguments = System.aclArguments(path, 'alice');
 

@@ -1,9 +1,9 @@
-package com.flclash.app
+package com.follow.clash
 
-import com.flclash.app.common.RunIntentArbiter
-import com.flclash.app.models.SharedState
-import com.flclash.app.service.models.NotificationParams
-import com.flclash.app.service.models.VpnOptions
+import com.follow.clash.common.RunIntentArbiter
+import com.follow.clash.models.SharedState
+import com.follow.clash.service.models.NotificationParams
+import com.follow.clash.service.models.VpnOptions
 import com.google.gson.Gson
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CompletableDeferred

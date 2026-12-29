@@ -276,7 +276,7 @@ void main() {
   test('core interface sends structured request parameters', () async {
     final handler = _RecordingCoreHandler();
 
-    await handler.init(const InitParams(homeDir: '/tmp/FlClash', version: 35));
+    await handler.init(const InitParams(homeDir: '/tmp/flclash', version: 35));
     await handler.setupConfig(
       const SetupParams(
         selectedMap: {'GLOBAL': 'DIRECT'},
@@ -320,7 +320,7 @@ void main() {
       }
     }
     expect(handler.calls[CoreMethod.coreInit], {
-      'home-dir': '/tmp/FlClash',
+      'home-dir': '/tmp/flclash',
       'version': 35,
     });
     expect(json.decode(json.encode(handler.calls[CoreMethod.configSetup])), {

@@ -1,8 +1,8 @@
-package com.flclash.app.plugins
+package com.follow.clash.plugins
 
 import android.content.Intent
 import android.os.Bundle
-import com.flclash.app.common.Components
+import com.follow.clash.common.Components
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware
 import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding

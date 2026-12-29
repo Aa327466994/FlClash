@@ -59,7 +59,7 @@ Get the latest build from [GitHub Releases](https://github.com/chen08209/FlClash
 
 ```bash
 brew tap chen08209/tap
-brew install --cask FlClash
+brew install --cask flclash
 ```
 
 **macOS first launch**
@@ -76,12 +76,12 @@ AppIndicator and KStatusNotifierItem Support extension.
 **Unattended desktop**
 
 FlClash starts the core only after the disclaimer is accepted. Where nobody can click it, such as a container, set
-`FlClash_ACCEPT_DISCLAIMER=1` in the app's environment to accept it on first launch.
+`FLCLASH_ACCEPT_DISCLAIMER=1` in the app's environment to accept it on first launch.
 
 ## Usage
 
 **Import a profile from a link.** Opening a link in this form imports the subscription into FlClash. The `clashmeta://`
-and `FlClash://` schemes work the same way.
+and `flclash://` schemes work the same way.
 
 ```text
 clash://install-config?url=<URL-encoded subscription link>
@@ -91,15 +91,15 @@ clash://install-config?url=<URL-encoded subscription link>
 activity with one of these actions:
 
 ```text
-com.flclash.app.action.START
-com.flclash.app.action.STOP
-com.flclash.app.action.TOGGLE
+com.follow.clash.action.START
+com.follow.clash.action.STOP
+com.follow.clash.action.TOGGLE
 ```
 
 From a computer, the same works over adb:
 
 ```bash
-adb shell am start -a com.flclash.app.action.TOGGLE
+adb shell am start -a com.follow.clash.action.TOGGLE
 ```
 
 ## Build from source

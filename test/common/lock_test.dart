@@ -9,7 +9,7 @@ void main() {
   late Directory home;
 
   setUp(() {
-    home = Directory.systemTemp.createTempSync('FlClash-lock-');
+    home = Directory.systemTemp.createTempSync('flclash-lock-');
     SingleInstanceLock.resolvePath = () async =>
         join(home.path, 'FlClash.lock');
   });

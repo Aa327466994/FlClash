@@ -1,4 +1,4 @@
-package com.flclash.app.service
+package com.follow.clash.service
 
 import android.net.TrafficStats
 import org.junit.Assert.assertEquals

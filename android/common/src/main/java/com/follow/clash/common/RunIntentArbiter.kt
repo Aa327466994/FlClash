@@ -1,4 +1,4 @@
-package com.flclash.app.common
+package com.follow.clash.common
 
 import java.util.concurrent.atomic.AtomicReference
 

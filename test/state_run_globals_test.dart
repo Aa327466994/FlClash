@@ -9,7 +9,7 @@ import 'package:riverpod/riverpod.dart';
 
 final _packageInfo = PackageInfo(
   appName: 'FlClash',
-  packageName: 'com.flclash.app',
+  packageName: 'com.follow.clash',
   version: '1.2.3',
   buildNumber: '1',
 );

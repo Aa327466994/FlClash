@@ -1,2 +1,2 @@
 -keep class go.** { *; }
--keep class com.flclash.app.core.mobile.** { *; }
+-keep class com.follow.clash.core.mobile.** { *; }

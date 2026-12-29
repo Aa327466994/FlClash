@@ -45,7 +45,7 @@ mod tests {
 
     #[test]
     fn writes_the_url_protocol_keys_the_older_builds_wrote() {
-        assert_eq!(url_protocol_key("FlClash"), r"Software\Classes\FlClash");
+        assert_eq!(url_protocol_key("flclash"), r"Software\Classes\flclash");
         assert_eq!(
             url_command(r"C:\Program Files\FlClash\FlClash.exe"),
             r#""C:\Program Files\FlClash\FlClash.exe" "%1""#,

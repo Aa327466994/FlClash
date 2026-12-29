@@ -1,4 +1,4 @@
-package com.flclash.app
+package com.follow.clash
 
 import android.content.ComponentName
 import android.content.Context
@@ -7,15 +7,15 @@ import android.content.ServiceConnection
 import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
-import com.flclash.app.common.GlobalState
-import com.flclash.app.common.intent
-import com.flclash.app.core.Core
-import com.flclash.app.service.ManagedService
-import com.flclash.app.service.NetworkObserver
-import com.flclash.app.service.ProxyService
-import com.flclash.app.service.ServiceConfig
-import com.flclash.app.service.VpnService
-import com.flclash.app.service.models.VpnOptions
+import com.follow.clash.common.GlobalState
+import com.follow.clash.common.intent
+import com.follow.clash.core.Core
+import com.follow.clash.service.ManagedService
+import com.follow.clash.service.NetworkObserver
+import com.follow.clash.service.ProxyService
+import com.follow.clash.service.ServiceConfig
+import com.follow.clash.service.VpnService
+import com.follow.clash.service.models.VpnOptions
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.filterNotNull

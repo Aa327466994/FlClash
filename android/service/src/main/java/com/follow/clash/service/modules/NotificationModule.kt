@@ -1,4 +1,4 @@
-package com.flclash.app.service.modules
+package com.follow.clash.service.modules
 
 import android.app.Notification.FOREGROUND_SERVICE_IMMEDIATE
 import android.app.Service
@@ -8,18 +8,18 @@ import android.os.Build
 import android.os.PowerManager
 import androidx.core.app.NotificationCompat
 import androidx.core.content.getSystemService
-import com.flclash.app.common.Components
-import com.flclash.app.common.GlobalState
-import com.flclash.app.common.QuickAction
-import com.flclash.app.common.ensureNotificationChannel
-import com.flclash.app.common.quickIntent
-import com.flclash.app.common.receiveBroadcastFlow
-import com.flclash.app.common.startForeground
-import com.flclash.app.common.toPendingIntent
-import com.flclash.app.service.R
-import com.flclash.app.service.ServiceConfig
-import com.flclash.app.service.SpeedTextReader
-import com.flclash.app.service.models.NotificationParams
+import com.follow.clash.common.Components
+import com.follow.clash.common.GlobalState
+import com.follow.clash.common.QuickAction
+import com.follow.clash.common.ensureNotificationChannel
+import com.follow.clash.common.quickIntent
+import com.follow.clash.common.receiveBroadcastFlow
+import com.follow.clash.common.startForeground
+import com.follow.clash.common.toPendingIntent
+import com.follow.clash.service.R
+import com.follow.clash.service.ServiceConfig
+import com.follow.clash.service.SpeedTextReader
+import com.follow.clash.service.models.NotificationParams
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest

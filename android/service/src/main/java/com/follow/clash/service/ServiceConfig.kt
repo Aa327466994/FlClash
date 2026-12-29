@@ -1,7 +1,7 @@
-package com.flclash.app.service
+package com.follow.clash.service
 
-import com.flclash.app.service.models.NotificationParams
-import com.flclash.app.service.models.VpnOptions
+import com.follow.clash.service.models.NotificationParams
+import com.follow.clash.service.models.VpnOptions
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 

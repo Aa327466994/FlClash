@@ -1,4 +1,4 @@
-package com.flclash.app.service.models
+package com.follow.clash.service.models
 
 data class NotificationParams(
     val title: String = "FlClash",

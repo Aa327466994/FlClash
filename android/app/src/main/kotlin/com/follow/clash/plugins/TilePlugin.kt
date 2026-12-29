@@ -1,7 +1,7 @@
-package com.flclash.app.plugins
+package com.follow.clash.plugins
 
-import com.flclash.app.common.Components
-import com.flclash.app.invokeMethodOnMainThread
+import com.follow.clash.common.Components
+import com.follow.clash.invokeMethodOnMainThread
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel

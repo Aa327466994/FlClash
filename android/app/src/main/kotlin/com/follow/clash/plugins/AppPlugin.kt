@@ -1,4 +1,4 @@
-package com.flclash.app.plugins
+package com.follow.clash.plugins
 
 import android.Manifest
 import android.app.Activity
@@ -35,18 +35,18 @@ import androidx.core.net.toUri
 import androidx.core.view.OnApplyWindowInsetsListener
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.flclash.app.R
-import com.flclash.app.SystemCaStore
-import com.flclash.app.common.Components
-import com.flclash.app.common.GlobalState
-import com.flclash.app.common.PendingCallback
-import com.flclash.app.common.QuickAction
-import com.flclash.app.common.quickIntent
-import com.flclash.app.common.registerReceiverCompat
-import com.flclash.app.common.shortcutId
-import com.flclash.app.getPackageIconPath
-import com.flclash.app.packages.PackageResolver
-import com.flclash.app.showToast
+import com.follow.clash.R
+import com.follow.clash.SystemCaStore
+import com.follow.clash.common.Components
+import com.follow.clash.common.GlobalState
+import com.follow.clash.common.PendingCallback
+import com.follow.clash.common.QuickAction
+import com.follow.clash.common.quickIntent
+import com.follow.clash.common.registerReceiverCompat
+import com.follow.clash.common.shortcutId
+import com.follow.clash.getPackageIconPath
+import com.follow.clash.packages.PackageResolver
+import com.follow.clash.showToast
 import com.google.gson.Gson
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware

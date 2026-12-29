@@ -31,7 +31,7 @@ void main() {
 
   setUpAll(() async {
     loadAppLocalizations(const Locale('en'));
-    home = Directory.systemTemp.createTempSync('FlClash-profiles-action-');
+    home = Directory.systemTemp.createTempSync('flclash-profiles-action-');
     await useAppPaths(home);
   });
 

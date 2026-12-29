@@ -1,10 +1,10 @@
-package com.flclash.app.service
+package com.follow.clash.service
 
 import android.app.Service
 import android.content.Intent
 import android.os.Binder
 import android.os.IBinder
-import com.flclash.app.service.modules.ServiceModules
+import com.follow.clash.service.modules.ServiceModules
 
 class ProxyService : Service(), ManagedService {
     private val modules = ServiceModules(this)

@@ -383,14 +383,14 @@
             'tipIntentTitle',
             'tipIntent',
             commandBlock(
-              ['com.flclash.app.action.START', 'com.flclash.app.action.STOP', 'com.flclash.app.action.TOGGLE'].join(
+              ['com.follow.clash.action.START', 'com.follow.clash.action.STOP', 'com.follow.clash.action.TOGGLE'].join(
                 '\n',
               ),
             ),
           ),
         ];
       case 'macos':
-        return [tip('tipBrewTitle', 'tipBrew', commandBlock('brew tap chen08209/tap\nbrew install --cask FlClash'))];
+        return [tip('tipBrewTitle', 'tipBrew', commandBlock('brew tap chen08209/tap\nbrew install --cask flclash'))];
       case 'linux':
         return [tip('tipTrayTitle', 'tipTray')];
       default:
@@ -597,7 +597,7 @@
 
   function rememberLang(lang) {
     try {
-      localStorage.setItem('FlClash.lang', lang);
+      localStorage.setItem('flclash.lang', lang);
     } catch {}
   }
 

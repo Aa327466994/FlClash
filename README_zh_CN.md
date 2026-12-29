@@ -56,7 +56,7 @@
 
 ```bash
 brew tap chen08209/tap
-brew install --cask FlClash
+brew install --cask flclash
 ```
 
 **macOS 首次打开**
@@ -71,11 +71,11 @@ brew install --cask FlClash
 **无人值守的桌面环境**
 
 FlClash 要在免责声明被接受后才会启动核心。在容器等无人点击的环境里，可在应用的环境变量中设置
-`FlClash_ACCEPT_DISCLAIMER=1`，首次启动时即视为接受。
+`FLCLASH_ACCEPT_DISCLAIMER=1`，首次启动时即视为接受。
 
 ## 使用
 
-**通过链接导入配置。** 打开下面格式的链接，即可把订阅导入 FlClash。`clashmeta://` 和 `FlClash://` 开头的链接同样可用。
+**通过链接导入配置。** 打开下面格式的链接，即可把订阅导入 FlClash。`clashmeta://` 和 `flclash://` 开头的链接同样可用。
 
 ```text
 clash://install-config?url=<经过 URL 编码的订阅链接>
@@ -84,15 +84,15 @@ clash://install-config?url=<经过 URL 编码的订阅链接>
 **Android 自动化。** Tasker、MacroDroid 等应用可以用下面的 Action 启动 Activity，从而启动、停止或切换代理：
 
 ```text
-com.flclash.app.action.START
-com.flclash.app.action.STOP
-com.flclash.app.action.TOGGLE
+com.follow.clash.action.START
+com.follow.clash.action.STOP
+com.follow.clash.action.TOGGLE
 ```
 
 在电脑上也可以通过 adb 触发：
 
 ```bash
-adb shell am start -a com.flclash.app.action.TOGGLE
+adb shell am start -a com.follow.clash.action.TOGGLE
 ```
 
 ## 从源码构建

@@ -1,9 +1,9 @@
-package com.flclash.app.service
+package com.follow.clash.service
 
-import com.flclash.app.common.AccessControlMode
-import com.flclash.app.service.models.AccessControlProps
-import com.flclash.app.service.models.NotificationParams
-import com.flclash.app.service.models.VpnOptions
+import com.follow.clash.common.AccessControlMode
+import com.follow.clash.service.models.AccessControlProps
+import com.follow.clash.service.models.NotificationParams
+import com.follow.clash.service.models.VpnOptions
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotSame

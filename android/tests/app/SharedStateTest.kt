@@ -1,6 +1,6 @@
-package com.flclash.app.models
+package com.follow.clash.models
 
-import com.flclash.app.common.AccessControlMode
+import com.follow.clash.common.AccessControlMode
 import com.google.gson.Gson
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull

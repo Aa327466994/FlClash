@@ -48,7 +48,7 @@ void main() {
 
   setUpAll(() async {
     registerFallbackValue(0);
-    home = Directory.systemTemp.createTempSync('FlClash-store-');
+    home = Directory.systemTemp.createTempSync('flclash-store-');
     await useAppPaths(home);
   });
 

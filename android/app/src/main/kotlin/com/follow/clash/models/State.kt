@@ -1,6 +1,6 @@
-package com.flclash.app.models
+package com.follow.clash.models
 
-import com.flclash.app.service.models.VpnOptions
+import com.follow.clash.service.models.VpnOptions
 import com.google.gson.JsonObject
 
 data class SharedState(

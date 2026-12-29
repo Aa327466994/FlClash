@@ -1,4 +1,4 @@
-package com.flclash.app.packages
+package com.follow.clash.packages
 
 /**
  * The prefixes in [CHINA_PACKAGE_REGEX] are matched *without* a trailing dot

@@ -1,4 +1,4 @@
-package com.flclash.app.common
+package com.follow.clash.common
 
 import com.google.gson.annotations.SerializedName
 

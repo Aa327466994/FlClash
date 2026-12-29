@@ -1,4 +1,4 @@
-cask "FlClash" do
+cask "flclash" do
   version "VERSION"
 
   on_macos do
@@ -30,12 +30,12 @@ cask "FlClash" do
         writable_base:  :appdir
   end
 
-  uninstall quit: "com.flclash.app"
+  uninstall quit: "com.follow.clash"
 
   zap trash: [
-    "~/Library/Application Support/com.flclash.app",
-    "~/Library/Caches/com.flclash.app",
-    "~/Library/Preferences/com.flclash.app.plist",
-    "~/Library/Saved Application State/com.flclash.app.savedState",
+    "~/Library/Application Support/com.follow.clash",
+    "~/Library/Caches/com.follow.clash",
+    "~/Library/Preferences/com.follow.clash.plist",
+    "~/Library/Saved Application State/com.follow.clash.savedState",
   ]
 end

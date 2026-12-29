@@ -1,8 +1,8 @@
-package com.flclash.app.service
+package com.follow.clash.service
 
 import android.app.ActivityManager
 import android.content.ComponentCallbacks2
-import com.flclash.app.core.Core
+import com.follow.clash.core.Core
 
 // The levels of mitm.SetPressure in the Core.
 internal object MitmPressure {

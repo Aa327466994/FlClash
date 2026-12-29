@@ -1,4 +1,4 @@
-package com.flclash.app.common
+package com.follow.clash.common
 
 /**
  * Only the newest request is ever pending: [replace] settles the request it

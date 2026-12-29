@@ -13,7 +13,7 @@ void main() {
     test('writes a hidden desktop entry claiming every scheme', () {
       expect(
         plan.desktopPath,
-        '/home/me/.local/share/applications/FlClash-url-handler.desktop',
+        '/home/me/.local/share/applications/flclash-url-handler.desktop',
       );
       expect(
         plan.desktopEntry,
@@ -23,23 +23,23 @@ void main() {
         'NoDisplay=true\n'
         'Exec="/home/me/Apps/FlClash.AppImage" %u\n'
         'MimeType=x-scheme-handler/clash;x-scheme-handler/clashmeta;'
-        'x-scheme-handler/FlClash;\n',
+        'x-scheme-handler/flclash;\n',
       );
     });
 
     test('makes the entry the default handler for every scheme', () {
       expect(plan.xdgMimeArguments, [
         'default',
-        'FlClash-url-handler.desktop',
+        'flclash-url-handler.desktop',
         'x-scheme-handler/clash',
         'x-scheme-handler/clashmeta',
-        'x-scheme-handler/FlClash',
+        'x-scheme-handler/flclash',
       ]);
     });
 
     test('escapes reserved characters in the executable path', () {
       const plan = LinuxProtocolRegistrationPlan(
-        schemes: ['FlClash'],
+        schemes: ['flclash'],
         executable: r'/opt/my "apps"/$HOME/100%/Fl`Clash\bin',
         applicationsDir: '/tmp',
       );

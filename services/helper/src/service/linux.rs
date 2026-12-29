@@ -19,12 +19,12 @@ use tokio::signal::unix::{signal, SignalKind};
 use tokio::time::Sleep;
 use tokio_stream::Stream;
 
-const SERVICE_NAME: &str = "FlClash-helper";
-const UNIT_PATH: &str = "/etc/systemd/system/FlClash-helper.service";
-const RUNTIME_DIR_NAME: &str = "FlClash";
-const SOCKET_PATH: &str = "/run/FlClash/helper.sock";
-const OWNER_UID_ENV: &str = "FlClash_HELPER_OWNER_UID";
-const OWNER_GID_ENV: &str = "FlClash_HELPER_OWNER_GID";
+const SERVICE_NAME: &str = "flclash-helper";
+const UNIT_PATH: &str = "/etc/systemd/system/flclash-helper.service";
+const RUNTIME_DIR_NAME: &str = "flclash";
+const SOCKET_PATH: &str = "/run/flclash/helper.sock";
+const OWNER_UID_ENV: &str = "FLCLASH_HELPER_OWNER_UID";
+const OWNER_GID_ENV: &str = "FLCLASH_HELPER_OWNER_GID";
 const SOCKET_MODE: u32 = 0o660;
 const ACCEPT_RETRY_DELAY: Duration = Duration::from_secs(1);
 
@@ -391,9 +391,9 @@ mod tests {
 
         assert!(unit.contains("ExecStart=\"/opt/FlClash/FlClashHelperService\"\n"));
         assert!(unit.contains("Group=1001\n"));
-        assert!(unit.contains("Environment=FlClash_HELPER_OWNER_UID=1000\n"));
-        assert!(unit.contains("Environment=FlClash_HELPER_OWNER_GID=1001\n"));
-        assert!(unit.contains("RuntimeDirectory=FlClash\n"));
+        assert!(unit.contains("Environment=FLCLASH_HELPER_OWNER_UID=1000\n"));
+        assert!(unit.contains("Environment=FLCLASH_HELPER_OWNER_GID=1001\n"));
+        assert!(unit.contains("RuntimeDirectory=flclash\n"));
         assert!(unit.contains("Restart=on-failure\n"));
         assert!(unit.contains("StartLimitBurst=5\n"));
         assert!(!unit.contains("network-online.target"));

@@ -1,10 +1,10 @@
-package com.flclash.app.service.modules
+package com.follow.clash.service.modules
 
 import android.app.ActivityManager
 import android.app.Service
 import androidx.core.content.getSystemService
-import com.flclash.app.service.MitmPressure
-import com.flclash.app.service.ServiceConfig
+import com.follow.clash.service.MitmPressure
+import com.follow.clash.service.ServiceConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow

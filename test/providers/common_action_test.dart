@@ -27,7 +27,7 @@ void main() {
     core = MockCoreHandlerInterface();
     globalState.packageInfo = PackageInfo(
       appName: 'FlClash',
-      packageName: 'com.flclash.app',
+      packageName: 'com.follow.clash',
       version: runningVersion,
       buildNumber: '1',
     );

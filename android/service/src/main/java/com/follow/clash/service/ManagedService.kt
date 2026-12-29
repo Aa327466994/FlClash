@@ -1,11 +1,11 @@
-package com.flclash.app.service
+package com.follow.clash.service
 
 import android.app.Service
 import android.content.ComponentCallbacks2
-import com.flclash.app.common.BroadcastAction
-import com.flclash.app.common.GlobalState
-import com.flclash.app.common.sendBroadcast
-import com.flclash.app.core.Core
+import com.follow.clash.common.BroadcastAction
+import com.follow.clash.common.GlobalState
+import com.follow.clash.common.sendBroadcast
+import com.follow.clash.core.Core
 
 interface ManagedService {
     fun start()

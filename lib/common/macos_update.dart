@@ -184,7 +184,7 @@ class MacosAppUpdate {
       await Process.start('/bin/sh', [
         '-c',
         macosSwapScript,
-        'FlClash-update',
+        'flclash-update',
         '$pid',
         bundle,
         staged,

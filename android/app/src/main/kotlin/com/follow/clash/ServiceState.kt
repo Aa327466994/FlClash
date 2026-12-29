@@ -1,6 +1,6 @@
-package com.flclash.app
+package com.follow.clash
 
-import com.flclash.app.models.SharedState
+import com.follow.clash.models.SharedState
 import io.flutter.embedding.engine.FlutterEngine
 import kotlinx.coroutines.Deferred
 

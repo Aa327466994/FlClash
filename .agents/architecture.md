@@ -7,7 +7,7 @@ The Go proxy core in `core/` operates in two modes.
 Android lib mode:
 
 - `gomobile bind` builds `core/mobile` into an AAR: a native library per ABI, shipped as `libclash.so`, and the Java
-  classes gobind generates in `com.flclash.app.core.mobile`. The `:core` Gradle module builds it and takes in its
+  classes gobind generates in `com.follow.clash.core.mobile`. The `:core` Gradle module builds it and takes in its
   classes and libraries (see Android Core Build).
 - The Android `:core` module owns the binding: `Core.kt` is the only caller of the generated `Mobile` class. Flutter
   crosses MethodChannels through `lib/plugins/service.dart` and Android's `ServicePlugin` rather than calling the Core
@@ -1852,7 +1852,7 @@ NDK version stands in for the hook's cache.
   finds what it rewrites, the constant exactly once. Go writes no `DT_SONAME` into a c-shared library, so the ELF
   needs no change.
 - The AAR's own `proguard.txt` goes with the rest of it. `android/core/consumer-rules.pro` keeps `go.**` and
-  `com.flclash.app.core.mobile.**`, the classes gobind's C glue looks up by name.
+  `com.follow.clash.core.mobile.**`, the classes gobind's C glue looks up by name.
 - The CI `android` job compiles `:core` without Flutter, so it passes `-Ptarget-platform=android-arm64` to build one ABI.
 
 ## Local Plugins
@@ -1942,14 +1942,14 @@ a top-left origin on every platform; Windows converts with `GetDpiForWindow`. Ev
 nothing is shown natively).
 
 - Threading: every `api/window.rs` function is an ordinary asynchronous bridge call that hands its work to the
-  platform's main thread and waits for it there: a job posted to the top-level window (a registered `FlClash.window.job`
+  platform's main thread and waits for it there: a job posted to the top-level window (a registered `flclash.window.job`
   message) on Windows, the main dispatch queue on macOS, a GLib idle source on Linux. None is `#[frb(sync)]`, though
   Flutter 3.50 runs the UI isolate on that thread: a resize or a drag runs a nested loop that services engine tasks,
   which must not find Dart in the middle of an FFI call. State lives in a thread-local on the main thread in `Cell`s,
   never borrowed across a platform call, because those calls re-enter the module's own handlers synchronously.
 - Finding the window and its messages: Windows' runner loads `rust_api.dll` before the engine (`windows/runner/rust_api.h`)
   and keeps it, so Dart's later load gets the same module. `FlutterWindow::MessageHandler` calls the exported
-  `FlClash_window_message` after `HandleTopLevelWindowProc`, where a plugin's top-level delegate ran, rather than
+  `flclash_window_message` after `HandleTopLevelWindowProc`, where a plugin's top-level delegate ran, rather than
   `SetWindowSubclass`, which would run first and consume the minimize `WM_SIZE` before the runner forwards it to the
   engine. The first message records the top-level `HWND`; `ensureInitialized` finds the `FLUTTERVIEW` child. macOS takes
   the `NSApp` window whose content view controller is a `FlutterViewController` and becomes its delegate; the
@@ -1994,9 +1994,9 @@ nothing is shown natively).
   it as `HTTOP`. The module therefore owns the view placement on `WM_SIZE`. Mica extends the whole frame, under which
   DWM would draw its own caption buttons, so a hidden title bar under Mica clears `WS_SYSMENU`. Fullscreen is emulated:
   the module raises `enterFullScreen` and `leaveFullScreen` itself and mutes `WM_SIZE` while it is on. Single instance:
-  the runner calls the exported `FlClash_find_running_window`, `FlClash_forward_links` and `FlClash_activate_window`
+  the runner calls the exported `flclash_find_running_window`, `flclash_forward_links` and `flclash_activate_window`
   before any engine exists; the activate message is registered from the executable path and allowed through UIPI, with
-  the links' `WM_COPYDATA`, so a non-elevated launcher reaches an elevated instance. `FlClash_find_running_window`
+  the links' `WM_COPYDATA`, so a non-elevated launcher reaches an elevated instance. `flclash_find_running_window`
   first claims a session-local mutex named from the same path: a launch that finds it taken waits up to ten seconds
   for the other instance's window instead of exiting on the data-directory lock with its link, and an elevated
   owner's mutex, which a non-elevated launch is denied, counts as taken. The runner's window exists before its engine,
@@ -2005,8 +2005,8 @@ nothing is shown natively).
 - Links (`package:rust_api/link.dart`, which replaced `app_links`) share one buffer in `window/link.rs`: a link that
   arrives while no Dart listener can take it waits for the next listener, so each is delivered once. The first listen
   adds the process's own `://` arguments on Windows and Linux. A relaunch forwards its arguments: on Windows by
-  `WM_COPYDATA` from `FlClash_forward_links`; on Linux the runner's `command_line` handler activates the `open-link`
-  action, or holds them under the `FlClash-pending-links` object data until the module adds it. On macOS the app
+  `WM_COPYDATA` from `flclash_forward_links`; on Linux the runner's `command_line` handler activates the `open-link`
+  action, or holds them under the `flclash-pending-links` object data until the module adds it. On macOS the app
   delegate installs the `kAEGetURL` handler in `applicationWillFinishLaunching`, holds events until the module calls
   `takePendingLinks`, and posts `FlClashApplicationOpenLink` after. Android links come from `LinkPlugin`, which holds
   the launch intent and any `onNewIntent` link until Dart calls `takeLinks`. Registering the schemes is not part of
@@ -2139,8 +2139,8 @@ UTF-8 bytes rather than a `String` so that decoding them stays off the UI isolat
   Windows a hidden top-level window on its own thread turns a proxy this run set back off at `WM_ENDSESSION`, since
   shutdown kills the process before the Dart exit path runs. The package installer and uninstaller kill the app and
   then run `FlClash.exe --clear-stale-proxy`, the installer once the new files are in place; the runner loads
-  `rust_api.dll` and calls its exported `FlClash_clear_stale_proxy` before any engine starts, which turns off only a
-  proxy or `/FlClash.pac` URL still set to FlClash's `127.0.0.1:<port>` with nothing listening on that port. In the app
+  `rust_api.dll` and calls its exported `flclash_clear_stale_proxy` before any engine starts, which turns off only a
+  proxy or `/flclash.pac` URL still set to FlClash's `127.0.0.1:<port>` with nothing listening on that port. In the app
   `SystemProxyQueue` (`lib/common/proxy.dart`) sets the system proxy when the Core starts with it on, and stops it on
   a stop or exit only when this run set it, since a stop also clears a proxy, PAC or auto-detect setting someone else
   made. Nothing is stored, so a launch leaves alone the proxy a crashed run left.
@@ -2207,7 +2207,7 @@ polkit agent runs (common under tiling window managers), it falls back to `sudo`
 password the app asks for and hands to `sudo -S` on stdin. A 126 means the user dismissed the polkit dialog and is final.
 
 - `FlClashHelperService install`, run through `LinuxElevation` (`lib/common/linux_elevation.dart`), writes
-  `/etc/systemd/system/FlClash-helper.service` for the current executable path and enables and restarts it. It reads
+  `/etc/systemd/system/flclash-helper.service` for the current executable path and enables and restarts it. It reads
   `PKEXEC_UID`/`SUDO_UID` to learn who asked, and refuses to install without one — there would be no account to grant
   the socket to. It also refuses a Helper whose binary or directory is not root-owned and non-writable (a unit runs it
   as root at every boot, so an unpacked bundle would be a standing escalation), and refuses to replace a unit already
@@ -2219,10 +2219,10 @@ password the app asks for and hands to `sudo -S` on stdin. A 126 means the user 
   brp-strip rewrite `FlClashCore`, and a Core whose SHA256 no longer matches the Helper's embedded value is refused at
   `/start`, which silently degrades every launch to the direct Core.
 - `FlClashHelperService uninstall` disables the unit, removes it and reloads systemd.
-- The unit carries `Group=` (the owner's primary GID), `RuntimeDirectory=FlClash`, the owner's UID/GID in
-  `FlClash_HELPER_OWNER_UID`/`_GID`, a double-quoted `ExecStart=` with `%` escaped, and `Restart=on-failure` under a
+- The unit carries `Group=` (the owner's primary GID), `RuntimeDirectory=flclash`, the owner's UID/GID in
+  `FLCLASH_HELPER_OWNER_UID`/`_GID`, a double-quoted `ExecStart=` with `%` escaped, and `Restart=on-failure` under a
   start limit so a broken unit ends up failed instead of restarting forever. The helper serves
-  `/run/FlClash/helper.sock` at mode `0660`, additionally drops any connection whose `SO_PEERCRED` UID is not the
+  `/run/flclash/helper.sock` at mode `0660`, additionally drops any connection whose `SO_PEERCRED` UID is not the
   owner's, logs and retries an `accept` failure instead of letting hyper end the server, and handles SIGTERM so
   `systemctl stop` still runs its own Core teardown.
 - `/start` additionally requires the Core address to be a socket owned by the owner UID before spawning, since the
@@ -2247,7 +2247,7 @@ validates it against the SHA256 embedded only in the Helper, and keeps that hand
 it never hashes the Core. Protocol version 6 (8 on Windows, where the owner check and the browser-origin check arrived
 and an older Helper must be reinstalled) uses 32-character lowercase-hex session ownership:
 
-- `GET /ping?coreSha256=...` returns the current Helper executable path with `x-FlClash-helper-protocol` when the
+- `GET /ping?coreSha256=...` returns the current Helper executable path with `x-flclash-helper-protocol` when the
   requested SHA matches.
 - `POST /start` rejects unknown JSON fields and validates `{address, sessionId}` and, on Linux, the socket owner, which
   leaves a running Core alone. It then releases any previously managed Core before verifying the Core — so every
@@ -2262,7 +2262,7 @@ rebinding through an owner-account browser, which would otherwise pass the Windo
 authorities are `127.0.0.1`, `localhost` and the Linux Unix-socket placeholder `FlClashHelperService`. The Helper grants
 no CORS access.
 
-Endpoints bind only to `127.0.0.1` on Windows and to `/run/FlClash/helper.sock` on Linux, and do not use
+Endpoints bind only to `127.0.0.1` on Windows and to `/run/flclash/helper.sock` on Linux, and do not use
 request-token authentication. The Windows port is picked by the system, because Hyper-V and WinNAT reserve ranges that
 can cover any fixed one, and published as the `Port` DWORD of a volatile `Runtime` key under the service's own registry
 key, which only administrators can write; `HelperClient` reads it per request and falls back to 47890, where a Helper

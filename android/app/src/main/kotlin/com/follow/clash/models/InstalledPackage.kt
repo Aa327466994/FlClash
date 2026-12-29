@@ -1,4 +1,4 @@
-package com.flclash.app.models
+package com.follow.clash.models
 
 data class InstalledPackage(
     val packageName: String,

@@ -1,7 +1,7 @@
-package com.flclash.app.service.models
+package com.follow.clash.service.models
 
-import com.flclash.app.common.GlobalState
-import com.flclash.app.core.Core
+import com.follow.clash.common.GlobalState
+import com.follow.clash.core.Core
 import com.google.gson.Gson
 
 private val gson = Gson()

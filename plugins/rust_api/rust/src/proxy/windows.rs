@@ -90,7 +90,7 @@ fn clear_stale() -> bool {
 }
 
 #[no_mangle]
-pub extern "C" fn FlClash_clear_stale_proxy() -> bool {
+pub extern "C" fn flclash_clear_stale_proxy() -> bool {
     clear_stale()
 }
 

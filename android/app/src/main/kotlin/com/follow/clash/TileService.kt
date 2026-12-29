@@ -1,11 +1,11 @@
-package com.flclash.app
+package com.follow.clash
 
 import android.annotation.SuppressLint
 import android.os.Build
 import android.service.quicksettings.Tile
-import com.flclash.app.common.QuickAction
-import com.flclash.app.common.quickIntent
-import com.flclash.app.common.toPendingIntent
+import com.follow.clash.common.QuickAction
+import com.follow.clash.common.quickIntent
+import com.follow.clash.common.toPendingIntent
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

@@ -1,4 +1,4 @@
-package com.flclash.app
+package com.follow.clash
 
 import android.content.Context
 import java.io.File
@@ -14,7 +14,7 @@ import java.util.zip.ZipOutputStream
 // copy at once for the running apps: assets/mitm_ca.
 object SystemCaStore {
     private const val ASSETS = "mitm_ca"
-    private const val GRANTED = "FlClash_ROOT_GRANTED"
+    private const val GRANTED = "FLCLASH_ROOT_GRANTED"
     private const val UNMANAGED = 3
     private const val PREFERENCES = "root"
     private const val ROOT_GRANTED = "granted"

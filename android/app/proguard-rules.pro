@@ -1,4 +1,4 @@
 
--keep class com.flclash.app.models.** { *; }
+-keep class com.follow.clash.models.** { *; }
 
--keep class com.flclash.app.service.models.** { *; }
+-keep class com.follow.clash.service.models.** { *; }

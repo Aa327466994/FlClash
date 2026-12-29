@@ -29,7 +29,7 @@ void main() {
   late Directory home;
 
   setUpAll(() async {
-    home = Directory.systemTemp.createTempSync('FlClash-resources-');
+    home = Directory.systemTemp.createTempSync('flclash-resources-');
     await useAppPaths(home);
   });
 

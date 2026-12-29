@@ -1,13 +1,13 @@
-package com.flclash.app
+package com.follow.clash
 
 import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import androidx.core.content.pm.ShortcutManagerCompat
-import com.flclash.app.common.GlobalState
-import com.flclash.app.common.QuickAction
-import com.flclash.app.common.action
-import com.flclash.app.common.shortcutId
+import com.follow.clash.common.GlobalState
+import com.follow.clash.common.QuickAction
+import com.follow.clash.common.action
+import com.follow.clash.common.shortcutId
 import kotlinx.coroutines.launch
 
 class QuickActionActivity : Activity() {

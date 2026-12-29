@@ -108,7 +108,7 @@ void main() {
   late Directory home;
 
   setUpAll(() async {
-    home = Directory.systemTemp.createTempSync('FlClash-rule-sets-view-');
+    home = Directory.systemTemp.createTempSync('flclash-rule-sets-view-');
     await useAppPaths(home);
   });
 

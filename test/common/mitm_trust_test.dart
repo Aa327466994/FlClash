@@ -422,7 +422,7 @@ void main() {
         expect(await store().remove(_ca), MitmRemoveOutcome.removed);
 
         expect(elevated, [
-          ['/bin/sh', '-c', LinuxMitmTrustStore.removeScript, 'FlClash'],
+          ['/bin/sh', '-c', LinuxMitmTrustStore.removeScript, 'flclash'],
         ]);
       });
 
@@ -552,7 +552,7 @@ void main() {
           '/bin/sh',
           '-c',
           LinuxMitmTrustStore.installScript,
-          'FlClash',
+          'flclash',
           pemPath,
         ],
       ]);

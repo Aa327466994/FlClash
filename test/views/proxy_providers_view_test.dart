@@ -71,7 +71,7 @@ void main() {
   setUpAll(() async {
     await initEditorNative();
     core = _MockCoreHandlerInterface();
-    home = Directory.systemTemp.createTempSync('FlClash-providers-');
+    home = Directory.systemTemp.createTempSync('flclash-providers-');
   });
 
   setUp(() => reset(core));

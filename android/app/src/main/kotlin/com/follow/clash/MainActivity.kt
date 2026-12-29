@@ -1,11 +1,11 @@
-package com.flclash.app
+package com.follow.clash
 
-import com.flclash.app.plugins.AppPlugin
-import com.flclash.app.plugins.BatteryPlugin
-import com.flclash.app.plugins.LinkPlugin
-import com.flclash.app.plugins.ServicePlugin
-import com.flclash.app.plugins.TilePlugin
-import com.flclash.app.plugins.WifiSsidPlugin
+import com.follow.clash.plugins.AppPlugin
+import com.follow.clash.plugins.BatteryPlugin
+import com.follow.clash.plugins.LinkPlugin
+import com.follow.clash.plugins.ServicePlugin
+import com.follow.clash.plugins.TilePlugin
+import com.follow.clash.plugins.WifiSsidPlugin
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 

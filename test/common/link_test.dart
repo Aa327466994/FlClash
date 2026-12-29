@@ -62,7 +62,7 @@ void main() {
   test('a link for another host is ignored', () async {
     await listen();
 
-    await emit('FlClash://open-profile?url=https://example.com/a.yaml');
+    await emit('flclash://open-profile?url=https://example.com/a.yaml');
 
     expect(received, isEmpty);
   });
@@ -145,7 +145,7 @@ void main() {
     });
 
     test('unwraps the url of an install-config link for every scheme', () {
-      for (final scheme in ['clash', 'clashmeta', 'FlClash']) {
+      for (final scheme in ['clash', 'clashmeta', 'flclash']) {
         expect(
           profileUrlFromQrCodes([
             '$scheme://install-config?url=https%3A%2F%2Fexample.com%2Fa.yaml',

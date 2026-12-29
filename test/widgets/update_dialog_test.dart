@@ -54,12 +54,12 @@ const _payload =
     '"Override scripts"}]}]}]}';
 
 const _bulletsOnly =
-    '<!-- FlClash:changelog:begin -->\n'
+    '<!-- flclash:changelog:begin -->\n'
     '- Override scripts\n'
-    '<!-- FlClash:changelog:end -->\n';
+    '<!-- flclash:changelog:end -->\n';
 
 String _bodyWith(String payload) =>
-    '$_bulletsOnly\n<!-- FlClash:changelog:json\n$payload\n-->\n';
+    '$_bulletsOnly\n<!-- flclash:changelog:json\n$payload\n-->\n';
 
 Map<String, dynamic> release(String? body) => <String, dynamic>{
   'tag_name': 'v0.8.96',
@@ -101,7 +101,7 @@ void main() {
   setUpAll(() {
     globalState.packageInfo = PackageInfo(
       appName: 'FlClash',
-      packageName: 'com.flclash.app',
+      packageName: 'com.follow.clash',
       version: _runningVersion,
       buildNumber: '1',
     );

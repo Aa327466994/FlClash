@@ -1,14 +1,14 @@
-package com.flclash.app
+package com.follow.clash
 
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.os.Handler
 import android.os.Looper
-import com.flclash.app.common.BroadcastAction
-import com.flclash.app.common.BroadcastLease
-import com.flclash.app.common.GlobalState
-import com.flclash.app.common.action
+import com.follow.clash.common.BroadcastAction
+import com.follow.clash.common.BroadcastLease
+import com.follow.clash.common.GlobalState
+import com.follow.clash.common.action
 import kotlinx.coroutines.launch
 
 class ServiceBroadcastReceiver : BroadcastReceiver() {

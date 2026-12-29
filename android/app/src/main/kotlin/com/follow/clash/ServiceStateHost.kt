@@ -1,18 +1,18 @@
-package com.flclash.app
+package com.follow.clash
 
 import android.Manifest
 import android.content.pm.PackageManager
 import android.net.VpnService
 import android.os.Build
 import androidx.core.content.ContextCompat
-import com.flclash.app.common.GlobalState
-import com.flclash.app.models.SharedState
-import com.flclash.app.plugins.AppPlugin
-import com.flclash.app.plugins.ServicePlugin
-import com.flclash.app.plugins.TilePlugin
-import com.flclash.app.service.ServiceConfig
-import com.flclash.app.service.models.NotificationParams
-import com.flclash.app.service.models.VpnOptions
+import com.follow.clash.common.GlobalState
+import com.follow.clash.models.SharedState
+import com.follow.clash.plugins.AppPlugin
+import com.follow.clash.plugins.ServicePlugin
+import com.follow.clash.plugins.TilePlugin
+import com.follow.clash.service.ServiceConfig
+import com.follow.clash.service.models.NotificationParams
+import com.follow.clash.service.models.VpnOptions
 import io.flutter.embedding.engine.FlutterEngine
 import kotlinx.coroutines.CoroutineScope
 
