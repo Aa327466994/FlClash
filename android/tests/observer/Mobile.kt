@@ -1,8 +1,8 @@
-package com.follow.clash.core.mobile
+package com.chilirocket.app.core.mobile
 
 import android.os.Looper
-import com.follow.clash.core.FrameReceiver
-import com.follow.clash.core.PlatformHost
+import com.chilirocket.app.core.FrameReceiver
+import com.chilirocket.app.core.PlatformHost
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 

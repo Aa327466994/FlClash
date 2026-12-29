@@ -115,8 +115,8 @@ void main() {
     // AboutView reads globalState.packageInfo, which only the real app bootstrap
     // populates.
     globalState.packageInfo = PackageInfo(
-      appName: 'FlClash',
-      packageName: 'com.follow.clash',
+      appName: 'ChiliRocket',
+      packageName: 'com.chilirocket.app',
       version: '0.0.0',
       buildNumber: '1',
     );

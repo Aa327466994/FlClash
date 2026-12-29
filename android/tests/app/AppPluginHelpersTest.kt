@@ -1,8 +1,8 @@
-package com.follow.clash.plugins
+package com.chilirocket.app.plugins
 
 import android.content.pm.PackageManager
-import com.follow.clash.common.QuickAction
-import com.follow.clash.common.shortcutId
+import com.chilirocket.app.common.QuickAction
+import com.chilirocket.app.common.shortcutId
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

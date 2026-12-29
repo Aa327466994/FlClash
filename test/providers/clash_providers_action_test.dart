@@ -61,7 +61,7 @@ void main() {
   late Exception? reloadError;
 
   setUpAll(() async {
-    home = Directory.systemTemp.createTempSync('flclash-providers-action-');
+    home = Directory.systemTemp.createTempSync('chilirocket-providers-action-');
     await useAppPaths(home);
   });
 

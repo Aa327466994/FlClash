@@ -6,7 +6,7 @@ void main() {
   group('LinuxProtocolRegistrationPlan', () {
     const plan = LinuxProtocolRegistrationPlan(
       schemes: protocolSchemes,
-      executable: '/home/me/Apps/FlClash.AppImage',
+      executable: '/home/me/Apps/ChiliRocket.AppImage',
       applicationsDir: '/home/me/.local/share/applications',
     );
 
@@ -21,9 +21,9 @@ void main() {
         'Type=Application\n'
         'Name=$appName\n'
         'NoDisplay=true\n'
-        'Exec="/home/me/Apps/FlClash.AppImage" %u\n'
+        'Exec="/home/me/Apps/ChiliRocket.AppImage" %u\n'
         'MimeType=x-scheme-handler/clash;x-scheme-handler/clashmeta;'
-        'x-scheme-handler/flclash;\n',
+        'x-scheme-handler/chilirocket;\n',
       );
     });
 
@@ -33,13 +33,13 @@ void main() {
         linuxUrlHandlerDesktopId,
         'x-scheme-handler/clash',
         'x-scheme-handler/clashmeta',
-        'x-scheme-handler/flclash',
+        'x-scheme-handler/chilirocket',
       ]);
     });
 
     test('escapes reserved characters in the executable path', () {
       const plan = LinuxProtocolRegistrationPlan(
-        schemes: ['flclash'],
+        schemes: ['chilirocket'],
         executable: r'/opt/my "apps"/$HOME/100%/Fl`Clash\bin',
         applicationsDir: '/tmp',
       );

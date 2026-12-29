@@ -1,4 +1,4 @@
-package com.follow.clash.core
+package com.chilirocket.app.core
 
 import com.google.gson.JsonElement
 import com.google.gson.JsonObject

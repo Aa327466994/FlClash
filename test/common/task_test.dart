@@ -9,12 +9,12 @@ import 'package:yaml/yaml.dart';
 void main() {
   test('encoding helpers round-trip structured data', () async {
     final encoded = jsonEncode({
-      'name': 'FlClash',
+      'name': 'ChiliRocket',
       'values': [1, true, null],
     });
     final decoded = await decodeJSONTask<Map<String, dynamic>>(encoded);
 
-    expect(decoded['name'], 'FlClash');
+    expect(decoded['name'], 'ChiliRocket');
     expect(decoded['values'], [1, true, null]);
     expect(await encodeYamlTask({'enabled': true}), contains('enabled: true'));
   });

@@ -1187,7 +1187,7 @@ void main() {
         patchConfig: const PatchClashConfig(),
         appendSystemDns: false,
         addedRules: await database.rulesDao.queryAddedRules(1).get(),
-        defaultUA: 'FlClash-Test',
+        defaultUA: 'ChiliRocket-Test',
         exitTargets: profiles[1]!,
       ),
     );

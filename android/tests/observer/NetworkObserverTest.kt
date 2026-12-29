@@ -1,4 +1,4 @@
-package com.follow.clash.service
+package com.chilirocket.app.service
 
 import android.net.LinkAddress
 import android.net.LinkProperties
@@ -7,9 +7,9 @@ import android.net.Network.MOBILE
 import android.net.Network.WIFI
 import android.os.Looper
 import android.util.Log
-import com.follow.clash.common.GlobalState
-import com.follow.clash.core.mobile.Mobile
-import com.follow.clash.plugins.DefaultNetworkWatcher
+import com.chilirocket.app.common.GlobalState
+import com.chilirocket.app.core.mobile.Mobile
+import com.chilirocket.app.plugins.DefaultNetworkWatcher
 import java.net.InetAddress
 import org.junit.After
 import org.junit.Assert.assertEquals

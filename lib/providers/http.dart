@@ -8,10 +8,10 @@ import 'package:fl_clash/providers/state.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-class FlClashHttpOverrides extends HttpOverrides {
+class ChiliRocketHttpOverrides extends HttpOverrides {
   final ProviderContainer _container;
 
-  FlClashHttpOverrides(this._container);
+  ChiliRocketHttpOverrides(this._container);
 
   static const _coreRootsAsset = 'concord/assets/ca-certificates.crt';
 

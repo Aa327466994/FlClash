@@ -1,6 +1,6 @@
-package com.follow.clash.plugins
+package com.chilirocket.app.plugins
 
-import com.follow.clash.VpnConsentRequest
+import com.chilirocket.app.VpnConsentRequest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Test

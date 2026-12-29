@@ -110,7 +110,7 @@ void main() {
           ),
           bypassPrivateRoute: true,
           appendSystemDns: false,
-          defaultUA: 'FlClash-Test',
+          defaultUA: 'ChiliRocket-Test',
           mitmModules: [
             if (replace != null)
               MitmModuleSource(

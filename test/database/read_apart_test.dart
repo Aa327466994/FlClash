@@ -49,7 +49,7 @@ void main() {
   test(
     'readApart and watchApart read file-backed WAL databases off-isolate',
     () async {
-      final dir = await Directory.systemTemp.createTemp('flclash_read_apart_');
+      final dir = await Directory.systemTemp.createTemp('chilirocket_read_apart_');
       addTearDown(() => dir.delete(recursive: true));
       final file = File('${dir.path}/test.sqlite');
       final db = Database.onFile(file);
@@ -99,7 +99,7 @@ void main() {
     'readApart maps proxy groups with JSON definitions on file DB',
     () async {
       final dir = await Directory.systemTemp.createTemp(
-        'flclash_groups_apart_',
+        'chilirocket_groups_apart_',
       );
       addTearDown(() => dir.delete(recursive: true));
       final file = File('${dir.path}/test.sqlite');
@@ -131,7 +131,7 @@ void main() {
   );
 
   test('watchApart drops a read that a later change overtook', () async {
-    final dir = await Directory.systemTemp.createTemp('flclash_read_apart_');
+    final dir = await Directory.systemTemp.createTemp('chilirocket_read_apart_');
     addTearDown(() => dir.delete(recursive: true));
     final db = Database.onFile(File('${dir.path}/test.sqlite'));
     addTearDown(db.close);

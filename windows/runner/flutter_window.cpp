@@ -8,7 +8,7 @@
 FlutterWindow::FlutterWindow(const flutter::DartProject& project)
     : project_(project),
       window_message_(NativeFunction<WindowMessageFunction>(
-          "flclash_window_message")) {}
+          "chilirocket_window_message")) {}
 
 FlutterWindow::~FlutterWindow() {}
 

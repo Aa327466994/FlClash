@@ -1,22 +1,22 @@
-package com.follow.clash
+package com.chilirocket.app
 
-import com.follow.clash.common.AccessControlMode
-import com.follow.clash.common.BroadcastAction
-import com.follow.clash.common.RunId
-import com.follow.clash.common.extras
-import com.follow.clash.core.CoreCallException
-import com.follow.clash.models.SharedState
-import com.follow.clash.models.StoredState
-import com.follow.clash.plugins.ServiceChannel
-import com.follow.clash.plugins.VpnConsent
-import com.follow.clash.plugins.VpnPreparation
-import com.follow.clash.service.ManagedRuns
-import com.follow.clash.service.ManagedService
-import com.follow.clash.service.RunResources
-import com.follow.clash.service.Tunnel
-import com.follow.clash.service.models.AccessControlProps
-import com.follow.clash.service.models.NotificationParams
-import com.follow.clash.service.models.VpnOptions
+import com.chilirocket.app.common.AccessControlMode
+import com.chilirocket.app.common.BroadcastAction
+import com.chilirocket.app.common.RunId
+import com.chilirocket.app.common.extras
+import com.chilirocket.app.core.CoreCallException
+import com.chilirocket.app.models.SharedState
+import com.chilirocket.app.models.StoredState
+import com.chilirocket.app.plugins.ServiceChannel
+import com.chilirocket.app.plugins.VpnConsent
+import com.chilirocket.app.plugins.VpnPreparation
+import com.chilirocket.app.service.ManagedRuns
+import com.chilirocket.app.service.ManagedService
+import com.chilirocket.app.service.RunResources
+import com.chilirocket.app.service.Tunnel
+import com.chilirocket.app.service.models.AccessControlProps
+import com.chilirocket.app.service.models.NotificationParams
+import com.chilirocket.app.service.models.VpnOptions
 import com.google.gson.Gson
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
@@ -380,7 +380,7 @@ private class FakeHost(
         log = { logs += it },
         onLost = { stillBound, release -> machine.handleBindingLost(stillBound, release) },
     )
-    override val homeDirPath = "/data/user/0/com.follow.clash/files"
+    override val homeDirPath = "/data/user/0/com.chilirocket.app/files"
     override val sdkInt = 34
 
     val runtime: ServiceRuntime?

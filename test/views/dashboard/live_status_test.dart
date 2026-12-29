@@ -53,8 +53,8 @@ void main() {
     container.listen(appSettingProvider, (_, _) {});
     globalState.container = container;
     globalState.packageInfo = PackageInfo(
-      appName: 'FlClash',
-      packageName: 'com.follow.clash',
+      appName: 'ChiliRocket',
+      packageName: 'com.chilirocket.app',
       version: '0.9.3',
       buildNumber: '1',
     );

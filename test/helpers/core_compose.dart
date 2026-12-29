@@ -78,7 +78,7 @@ Future<Map<String, dynamic>> composedWithPatch(
       appendSystemDns: appendSystemDns,
       os: os,
       addedRules: addedRules,
-      defaultUA: 'FlClash-Test',
+      defaultUA: 'ChiliRocket-Test',
       authentication: authentication,
       exitTargets: exitTargets,
       mitmModules: mitmModules,

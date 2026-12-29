@@ -43,10 +43,10 @@ void main() {
         await RustLib.init();
         final version = await system.init(() => app!.getDeviceInfo());
         final container = await bootstrap.init(version);
-        await FlClashHttpOverrides.trustCoreRoots();
-        HttpOverrides.global = FlClashHttpOverrides(container);
+        await ChiliRocketHttpOverrides.trustCoreRoots();
+        HttpOverrides.global = ChiliRocketHttpOverrides(container);
         request.attach(
-          proxyFor: (uri) => FlClashHttpOverrides.findProxyFor(container, uri),
+          proxyFor: (uri) => ChiliRocketHttpOverrides.findProxyFor(container, uri),
           userAgent: () => globalState.ua,
         );
         runApp(guardedRoot(buildAppRoot(container)));

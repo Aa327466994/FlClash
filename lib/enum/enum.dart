@@ -1065,7 +1065,7 @@ extension RulePayloadErrorExt on RulePayloadError {
 enum TailnetPhase {
   off,
 
-  /// The network only runs while FlClash does.
+  /// The network only runs while ChiliRocket does.
   idle,
   connecting,
   suspended,

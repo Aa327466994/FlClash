@@ -119,7 +119,7 @@ void main() {
       expect(config['mixed-port'], 7893);
       expect(config['tproxy-port'], 7894);
       expect(config['allow-lan'], true);
-      expect(config['global-ua'], 'FlClash-Test');
+      expect(config['global-ua'], 'ChiliRocket-Test');
       expect(config['profile']['store-selected'], false);
       expect(config['dns']['nameserver'], ['1.1.1.1', 'system://']);
       expect(config['hosts'], {
@@ -351,7 +351,7 @@ void main() {
             patchConfig: PatchClashConfig(),
             bypassPrivateRoute: true,
             appendSystemDns: false,
-            defaultUA: 'FlClash-Test',
+            defaultUA: 'ChiliRocket-Test',
           ),
         );
         for (final excluded in const [
@@ -645,7 +645,7 @@ void main() {
           patchConfig: PatchClashConfig(),
           overrides: ProfileOverrides(tailscaleDialerProxy: 'Exit'),
           appendSystemDns: false,
-          defaultUA: 'FlClash-Test',
+          defaultUA: 'ChiliRocket-Test',
           tailscale: Tailscale(enable: true),
         );
         Future<Object?> dialerOf(List<String> groups) async =>

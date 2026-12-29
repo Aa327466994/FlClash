@@ -10,9 +10,9 @@ sourceSets.test {
         include(
             "observer/**/*.kt",
             "app/NetworkReportsTest.kt",
-            "com/follow/clash/plugins/DefaultNetworkWatcher.kt",
-            "com/follow/clash/service/NetworkObserver.kt",
-            "com/follow/clash/core/*.kt",
+            "com/chilirocket/app/plugins/DefaultNetworkWatcher.kt",
+            "com/chilirocket/app/service/NetworkObserver.kt",
+            "com/chilirocket/app/core/*.kt",
         )
     }
 }

@@ -124,7 +124,7 @@ void main() {
     });
 
     test('passes a path containing spaces through untouched', () {
-      const path = '/Users/a b/FlClash.app/Contents/MacOS/FlClashCore';
+      const path = '/Users/a b/ChiliRocket.app/Contents/MacOS/ChiliRocketCore';
       for (final isMacOS in [true, false]) {
         final arguments = CorePrivilege.statArguments(path, isMacOS: isMacOS);
         expect(arguments.last, path);
@@ -164,7 +164,7 @@ void main() {
     });
 
     test('passes a path containing spaces through untouched', () {
-      const path = '/Users/a b/Library/Application Support/com.follow.clash';
+      const path = '/Users/a b/Library/Application Support/com.chilirocket.app';
 
       final arguments = System.aclArguments(path, 'alice');
 
@@ -322,17 +322,17 @@ void main() {
 
     test('Linux hands the Core to the requesting user\'s group', () {
       final shell = CorePrivilege.linuxElevationShell(
-        '/opt/FlClash/FlClashCore',
+        '/opt/ChiliRocket/ChiliRocketCore',
       );
 
       expect(
         shell,
         startsWith(r'group=$(id -g "${PKEXEC_UID:-$SUDO_UID}") && '),
       );
-      expect(shell, contains("[ -f '/opt/FlClash/FlClashCore' ]"));
-      expect(shell, contains("[ ! -L '/opt/FlClash/FlClashCore' ]"));
+      expect(shell, contains("[ -f '/opt/ChiliRocket/ChiliRocketCore' ]"));
+      expect(shell, contains("[ ! -L '/opt/ChiliRocket/ChiliRocketCore' ]"));
       expect(shell, contains(r'chown -h "root:$group" '));
-      expect(shell, endsWith("chmod 4750 '/opt/FlClash/FlClashCore'"));
+      expect(shell, endsWith("chmod 4750 '/opt/ChiliRocket/ChiliRocketCore'"));
     });
 
     test('neither leaves execute to others', () {
@@ -364,7 +364,7 @@ void main() {
 
   group('Windows isCurrentHelperCommand', () {
     const copy =
-        r'C:\Program Files\FlClashHelperService\FlClashHelperService.exe';
+        r'C:\Program Files\ChiliRocketHelperService\ChiliRocketHelperService.exe';
     const sid = 'S-1-5-21-1004336348-1177238915-682003330-1001';
 
     test('accepts the registration the Helper install writes', () {
@@ -374,7 +374,7 @@ void main() {
       );
       expect(
         System.isCurrentHelperCommand(
-          r'"c:\program files\flclashhelperservice\FlClashHelperService.exe" '
+          r'"c:\program files\chilirockethelperservice\ChiliRocketHelperService.exe" '
           '--owner-sid $sid',
           copy,
         ),
@@ -382,9 +382,9 @@ void main() {
       );
       expect(
         System.isCurrentHelperCommand(
-          r'C:\Apps\FlClashHelperService\FlClashHelperService.exe '
+          r'C:\Apps\ChiliRocketHelperService\ChiliRocketHelperService.exe '
               '--owner-sid $sid',
-          r'C:\Apps\FlClashHelperService\FlClashHelperService.exe',
+          r'C:\Apps\ChiliRocketHelperService\ChiliRocketHelperService.exe',
         ),
         isTrue,
       );
@@ -393,14 +393,14 @@ void main() {
     test('rejects one an older Helper left in the app folder', () {
       expect(
         System.isCurrentHelperCommand(
-          r'"C:\Program Files\FlClash\FlClashHelperService.exe"',
+          r'"C:\Program Files\ChiliRocket\ChiliRocketHelperService.exe"',
           copy,
         ),
         isFalse,
       );
       expect(
         System.isCurrentHelperCommand(
-          r'"C:\Program Files\FlClash\FlClashHelperService.exe" '
+          r'"C:\Program Files\ChiliRocket\ChiliRocketHelperService.exe" '
           '--owner-sid $sid',
           copy,
         ),
@@ -423,7 +423,7 @@ void main() {
 
   group('Windows windowsHelperRegistered', () {
     const copy =
-        r'C:\Program Files\FlClashHelperService\FlClashHelperService.exe';
+        r'C:\Program Files\ChiliRocketHelperService\ChiliRocketHelperService.exe';
     const sid = 'S-1-5-21-1004336348-1177238915-682003330-1001';
     bool registered(String? imagePath, {String? helperCopy = copy}) =>
         System.windowsHelperRegistered(
@@ -434,7 +434,7 @@ void main() {
 
     test('counts a service an older Helper left as not installed', () {
       expect(registered('"$copy" --owner-sid $sid'), isTrue);
-      expect(registered(r'"C:\w\FlClash\FlClashHelperService.exe"'), isFalse);
+      expect(registered(r'"C:\w\ChiliRocket\ChiliRocketHelperService.exe"'), isFalse);
       expect(registered('"$copy"'), isFalse);
     });
 

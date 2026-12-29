@@ -1,9 +1,9 @@
-package com.follow.clash
+package com.chilirocket.app
 
-import com.follow.clash.core.CoreCallException
-import com.follow.clash.core.CoreClient
-import com.follow.clash.core.FrameReceiver
-import com.follow.clash.core.FrameTransport
+import com.chilirocket.app.core.CoreCallException
+import com.chilirocket.app.core.CoreClient
+import com.chilirocket.app.core.FrameReceiver
+import com.chilirocket.app.core.FrameTransport
 import com.google.gson.JsonParser
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.ExperimentalCoroutinesApi

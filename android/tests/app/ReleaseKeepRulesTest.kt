@@ -1,6 +1,6 @@
-package com.follow.clash
+package com.chilirocket.app
 
-import com.follow.clash.models.RunObservation
+import com.chilirocket.app.models.RunObservation
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File

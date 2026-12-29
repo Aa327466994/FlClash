@@ -26,8 +26,8 @@ void main() {
 
   setUpAll(() {
     globalState.packageInfo = PackageInfo(
-      appName: 'FlClash',
-      packageName: 'com.follow.clash',
+      appName: 'ChiliRocket',
+      packageName: 'com.chilirocket.app',
       version: runningVersion,
       buildNumber: '1',
     );

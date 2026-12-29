@@ -66,7 +66,7 @@ void main() {
   );
 
   setUp(() {
-    repo = Directory.systemTemp.createTempSync('flclash-check-');
+    repo = Directory.systemTemp.createTempSync('chilirocket-check-');
     calls = File(p.join(repo.path, 'calls.log'));
     write(
       'tool/check_changed.sh',

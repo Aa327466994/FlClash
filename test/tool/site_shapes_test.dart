@@ -93,7 +93,7 @@ String _number(double value) {
 }
 
 String _script() {
-  final out = StringBuffer('${_header}globalThis.FlClashShapes = {\n');
+  final out = StringBuffer('${_header}globalThis.ChiliRocketShapes = {\n');
   for (final MapEntry(:key, value: shape) in _shapes.entries) {
     out.write('  $key: [\n');
     for (final cubic in shape.cubics) {

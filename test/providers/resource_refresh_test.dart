@@ -52,8 +52,8 @@ void main() {
   setUpAll(() {
     loadAppLocalizations(const Locale('en'));
     globalState.packageInfo = PackageInfo(
-      appName: 'FlClash',
-      packageName: 'com.follow.clash',
+      appName: 'ChiliRocket',
+      packageName: 'com.chilirocket.app',
       version: '1.0.0',
       buildNumber: '1',
     );

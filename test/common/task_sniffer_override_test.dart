@@ -43,7 +43,7 @@ Future<Map<String, Object?>?> _snifferOf({
         overrides: overrides,
         appendSystemDns: false,
         addedRules: const [],
-        defaultUA: 'FlClash-Test',
+        defaultUA: 'ChiliRocket-Test',
       ),
     ),
   );

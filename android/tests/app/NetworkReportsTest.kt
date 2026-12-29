@@ -1,7 +1,7 @@
-package com.follow.clash.plugins
+package com.chilirocket.app.plugins
 
-import com.follow.clash.service.AssignedAddress
-import com.follow.clash.service.dialableAddresses
+import com.chilirocket.app.service.AssignedAddress
+import com.chilirocket.app.service.dialableAddresses
 import java.net.InetAddress
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals

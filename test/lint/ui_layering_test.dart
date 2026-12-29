@@ -74,7 +74,7 @@ void main() {
       offenders,
       isEmpty,
       reason:
-          'lib/ui holds what FlClash adds to prism_ui and knows nothing of the '
+          'lib/ui holds what ChiliRocket adds to prism_ui and knows nothing of the '
           'app either. It may use lib/common files whose own imports stay out '
           'of the app, never the lib/common/common.dart barrel, and gets app '
           'state through ViewScope, MeasureScope and UiLocalizations instead:\n'

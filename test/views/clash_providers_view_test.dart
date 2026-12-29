@@ -106,7 +106,7 @@ void main() {
   late Directory home;
 
   setUpAll(() async {
-    home = Directory.systemTemp.createTempSync('flclash-rule-sets-view-');
+    home = Directory.systemTemp.createTempSync('chilirocket-rule-sets-view-');
     await useAppPaths(home);
   });
 

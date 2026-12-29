@@ -326,16 +326,16 @@ void main() {
   });
 
   test("the Core's own traffic counts as this app's in every read", () async {
-    final flClash = basename(Platform.resolvedExecutable);
+    final chiliRocket = basename(Platform.resolvedExecutable);
     await database.ingest(1, [
       _sample(first, app: 'concord', domain: 'dns.example', up: 10, down: 20),
-      _sample(first, app: flClash, up: 1, down: 2),
+      _sample(first, app: chiliRocket, up: 1, down: 2),
       _sample(first, up: 4, down: 8),
     ]);
-    final own = (dimension: UsageDimension.app, name: flClash);
+    final own = (dimension: UsageDimension.app, name: chiliRocket);
 
     expect(await database.ranking(UsageDimension.app, 20260301, 20260301), [
-      (name: flClash, up: 11, down: 22),
+      (name: chiliRocket, up: 11, down: 22),
       (name: 'browser', up: 4, down: 8),
     ]);
     expect(await database.nameCount(UsageDimension.app, 20260301, 20260301), 2);
@@ -361,7 +361,7 @@ void main() {
         20260301,
         within: (dimension: UsageDimension.node, name: 'HK'),
       ),
-      [(name: flClash, up: 11, down: 22), (name: 'browser', up: 4, down: 8)],
+      [(name: chiliRocket, up: 11, down: 22), (name: 'browser', up: 4, down: 8)],
     );
   });
 

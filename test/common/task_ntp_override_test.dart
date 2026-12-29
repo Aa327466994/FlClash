@@ -29,7 +29,7 @@ Future<Map<String, Object?>?> _ntpOf({
         overrides: overrides,
         appendSystemDns: false,
         addedRules: const [],
-        defaultUA: 'FlClash-Test',
+        defaultUA: 'ChiliRocket-Test',
       ),
     ),
   );

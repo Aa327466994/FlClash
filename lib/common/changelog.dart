@@ -6,7 +6,7 @@ import 'package:fl_clash/models/changelog.dart';
 
 import 'print.dart';
 
-const releaseChangelogJsonMarker = '<!-- flclash:changelog:json';
+const releaseChangelogJsonMarker = '<!-- chilirocket:changelog:json';
 
 const _releaseChangelogJsonEndMarker = '-->';
 

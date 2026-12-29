@@ -35,7 +35,7 @@ Future<Map<String, Object?>> _tunOf({
         appendSystemDns: false,
         os: os,
         addedRules: const [],
-        defaultUA: 'FlClash-Test',
+        defaultUA: 'ChiliRocket-Test',
       ),
     ),
   );

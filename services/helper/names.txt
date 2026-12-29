@@ -1,5 +1,5 @@
-HELPER_SERVICE_NAME=FlClashHelperService
-HELPER_PORT_KEY=SYSTEM\CurrentControlSet\Services\FlClashHelperService\Runtime
+HELPER_SERVICE_NAME=ChiliRocketHelperService
+HELPER_PORT_KEY=SYSTEM\CurrentControlSet\Services\ChiliRocketHelperService\Runtime
 HELPER_PORT_VALUE=Port
-HELPER_UNIT_PATH=/etc/systemd/system/flclash-helper.service
-HELPER_SOCKET_PATH=/run/flclash/helper.sock
+HELPER_UNIT_PATH=/etc/systemd/system/chilirocket-helper.service
+HELPER_SOCKET_PATH=/run/chilirocket/helper.sock

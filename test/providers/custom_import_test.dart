@@ -1024,7 +1024,7 @@ rules: ["SUB-RULE,(NETWORK,tcp),sub", "MATCH,A"]
 
     setUp(() async {
       loadAppLocalizations(const Locale('en'));
-      home = Directory.systemTemp.createTempSync('flclash-custom-import-');
+      home = Directory.systemTemp.createTempSync('chilirocket-custom-import-');
       addTearDown(() => home.deleteSync(recursive: true));
       await useAppPaths(home);
       testDatabase = useTestDatabase();
@@ -1402,8 +1402,8 @@ mesh:
       test('${change == 'saved' ? 'F2217' : 'F2195'} a provider $change while '
           'queued is not written back', () async {
         globalState.packageInfo = PackageInfo(
-          appName: 'FlClash',
-          packageName: 'com.follow.clash',
+          appName: 'ChiliRocket',
+          packageName: 'com.chilirocket.app',
           version: '1.0.0',
           buildNumber: '1',
         );
@@ -1476,8 +1476,8 @@ proxy-groups:
       setUp(() async {
         TestWidgetsFlutterBinding.ensureInitialized();
         globalState.packageInfo = PackageInfo(
-          appName: 'FlClash',
-          packageName: 'com.follow.clash',
+          appName: 'ChiliRocket',
+          packageName: 'com.chilirocket.app',
           version: '1.0.0',
           buildNumber: '1',
         );
@@ -1619,8 +1619,8 @@ proxy-groups:
         test('F2208 an inline $kind provider $change while others download is '
             'not created again', () async {
           globalState.packageInfo = PackageInfo(
-            appName: 'FlClash',
-            packageName: 'com.follow.clash',
+            appName: 'ChiliRocket',
+            packageName: 'com.chilirocket.app',
             version: '1.0.0',
             buildNumber: '1',
           );

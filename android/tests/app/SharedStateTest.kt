@@ -1,11 +1,11 @@
-package com.follow.clash.models
+package com.chilirocket.app.models
 
-import com.follow.clash.common.AccessControlMode
-import com.follow.clash.PlatformSecrets
-import com.follow.clash.platformSecretsFrom
-import com.follow.clash.replayOf
-import com.follow.clash.storedStateFrom
-import com.follow.clash.usageRecordingFrom
+import com.chilirocket.app.common.AccessControlMode
+import com.chilirocket.app.PlatformSecrets
+import com.chilirocket.app.platformSecretsFrom
+import com.chilirocket.app.replayOf
+import com.chilirocket.app.storedStateFrom
+import com.chilirocket.app.usageRecordingFrom
 import com.google.gson.Gson
 import com.google.gson.JsonParser
 import java.io.File
@@ -91,7 +91,7 @@ class SharedStateTest {
     fun `the constructed default keeps every fallback Flutter relies on`() {
         val defaults = SharedState()
 
-        assertEquals("FlClash", defaults.currentProfileName)
+        assertEquals("ChiliRocket", defaults.currentProfileName)
         assertEquals("Stop", defaults.stopText)
         assertEquals(false, defaults.onlyStatisticsProxy)
         assertEquals(true, defaults.showStopAction)
@@ -107,7 +107,7 @@ class SharedStateTest {
 
         assertNotNull(state)
         assertEquals("Starting VPN...", state.startTip)
-        assertEquals("FlClash", state.currentProfileName)
+        assertEquals("ChiliRocket", state.currentProfileName)
         assertNull(state.vpnOptions)
     }
 

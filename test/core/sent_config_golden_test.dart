@@ -28,7 +28,7 @@ const _sections = {
   'profile',
 };
 
-/// Keys FlClash writes whatever the user sets.
+/// Keys ChiliRocket writes whatever the user sets.
 const _fixed = {
   'profile.store-selected',
   'tun.auto-route',
@@ -146,7 +146,7 @@ PatchInputs _inputs(String os) => PatchInputs(
   bypassPrivateRoute: true,
   appendSystemDns: true,
   os: os,
-  defaultUA: 'FlClash-Test',
+  defaultUA: 'ChiliRocket-Test',
   authentication: const ['user:pass'],
 );
 
@@ -272,7 +272,7 @@ recipe of each platform makes with every setting changed, and from the Core's
 Whether a key takes effect is what `make core-sent-config`
 reports through `concord -t`, not this table.
 
-| Key | FlClash setting | Sent on | Concord tier | mihomo default |
+| Key | ChiliRocket setting | Sent on | Concord tier | mihomo default |
 | --- | --- | --- | --- | --- |
 ${rows.join('\n')}
 ''';

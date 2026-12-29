@@ -13,29 +13,29 @@ import 'system.dart';
 
 /// Subscription servers match it in the User-Agent and the Helper accepts a
 /// Core socket only under a directory of this name.
-const appName = 'FlClash';
+const appName = 'ChiliRocket';
 
 /// The status card's glow while su is granted stays off until the card shows
 /// something that needs root again.
 const suAccessGlowShown = false;
 
-const appHelperService = 'FlClashHelperService';
+const appHelperService = 'ChiliRocketHelperService';
 const coreManifestName = 'manifest.json';
 const browserUa =
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
-const packageName = 'com.follow.clash';
+const packageName = 'com.chilirocket.app';
 final unixSocketPath = _privateSocketPath();
-final windowsPipeName = '\\\\.\\pipe\\FlClashCore_${_randomId()}';
+final windowsPipeName = '\\\\.\\pipe\\ChiliRocketCore_${_randomId()}';
 const helperPort = 47890;
 const helperServiceKey =
     'SYSTEM\\CurrentControlSet\\Services\\$appHelperService';
 const helperPortKey = '$helperServiceKey\\Runtime';
 const helperPortValue = 'Port';
-const helperSocketPath = '/run/flclash/helper.sock';
-const helperUnitName = 'flclash-helper.service';
+const helperSocketPath = '/run/chilirocket/helper.sock';
+const helperUnitName = 'chilirocket-helper.service';
 const helperUnitPath = '/etc/systemd/system/$helperUnitName';
-const linuxUrlHandlerDesktopId = 'flclash-url-handler.desktop';
-const helperProtocolVersionHeader = 'x-flclash-helper-protocol';
+const linuxUrlHandlerDesktopId = 'chilirocket-url-handler.desktop';
+const helperProtocolVersionHeader = 'x-chilirocket-helper-protocol';
 final helperProtocolVersion = Platform.isWindows ? '10' : '7';
 const maxTextScale = 1.4;
 const minTextScale = 0.8;
@@ -125,7 +125,7 @@ final double kHeaderHeight = getWindowHeaderHeight(
 );
 const profilesDirectoryName = 'profiles';
 
-/// Under [profilesDirectoryName]: the source FlClash writes for a profile that
+/// Under [profilesDirectoryName]: the source ChiliRocket writes for a profile that
 /// has no file of its own, named by the profile's id or [emptySourceName].
 const profileSourcesDirectoryName = 'sources';
 const emptySourceName = 'empty';

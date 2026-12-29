@@ -3045,8 +3045,8 @@ void main() {
       loadAppLocalizations(const Locale('en'));
       originalAppliedConfig = globalState.appliedConfig;
       globalState.packageInfo = PackageInfo(
-        appName: 'FlClash',
-        packageName: 'com.follow.clash',
+        appName: 'ChiliRocket',
+        packageName: 'com.chilirocket.app',
         version: '0.0.0',
         buildNumber: '0',
       );
@@ -3462,7 +3462,7 @@ void main() {
       test(
         'disconnected service keeps proxy and the primary button only stops',
         () async {
-          String proxy() => FlClashHttpOverrides.findProxyFor(
+          String proxy() => ChiliRocketHttpOverrides.findProxyFor(
             scoped,
             Uri.https('example.test', '/'),
           );
@@ -3503,7 +3503,7 @@ void main() {
         expect(scoped.read(isStartProvider), isTrue);
         expect(scoped.read(runTimeProvider), isNull);
         expect(
-          FlClashHttpOverrides.findProxyFor(
+          ChiliRocketHttpOverrides.findProxyFor(
             scoped,
             Uri.https('example.test', '/'),
           ),

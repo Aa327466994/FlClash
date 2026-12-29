@@ -97,7 +97,7 @@ void main() {
         PatchInputs(
           patchConfig: const PatchClashConfig(),
           appendSystemDns: false,
-          defaultUA: 'FlClash-Test',
+          defaultUA: 'ChiliRocket-Test',
           addedRules: [exitRule('a.example', 'Media')],
           exitTargets: const {'Media': tailscaleOutbound},
         ),

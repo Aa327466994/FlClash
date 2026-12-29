@@ -142,8 +142,8 @@ void main() {
       addTearDown(container.dispose);
       globalState.container = container;
       globalState.packageInfo = PackageInfo(
-        appName: 'FlClash',
-        packageName: 'com.follow.clash',
+        appName: 'ChiliRocket',
+        packageName: 'com.chilirocket.app',
         version: '1.0.0',
         buildNumber: '1',
       );

@@ -53,7 +53,7 @@ void main() {
 
   setUpAll(() async {
     registerFallbackValue(0);
-    home = Directory.systemTemp.createTempSync('flclash-store-');
+    home = Directory.systemTemp.createTempSync('chilirocket-store-');
     await useAppPaths(home);
   });
 

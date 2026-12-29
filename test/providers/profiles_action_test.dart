@@ -30,7 +30,7 @@ void main() {
 
   setUpAll(() async {
     loadAppLocalizations(const Locale('en'));
-    home = Directory.systemTemp.createTempSync('flclash-profiles-action-');
+    home = Directory.systemTemp.createTempSync('chilirocket-profiles-action-');
     await useAppPaths(home);
   });
 
@@ -211,8 +211,8 @@ void main() {
       'keeps the task number in the log and message when a subscription fails',
       (tester) async {
         globalState.packageInfo = PackageInfo(
-          appName: 'FlClash',
-          packageName: 'com.follow.clash',
+          appName: 'ChiliRocket',
+          packageName: 'com.chilirocket.app',
           version: '1.0.0',
           buildNumber: '1',
         );

@@ -41,7 +41,7 @@ Future<Map<String, Object?>> _dnsOf({
         overrides: ProfileOverrides(dns: dns, dnsOverrideKeys: keys),
         appendSystemDns: false,
         addedRules: const [],
-        defaultUA: 'FlClash-Test',
+        defaultUA: 'ChiliRocket-Test',
       ),
     ),
   );
@@ -237,7 +237,7 @@ void main() {
             patchConfig: PatchClashConfig(),
             overrides: overrides,
             appendSystemDns: false,
-            defaultUA: 'FlClash-Test',
+            defaultUA: 'ChiliRocket-Test',
           ),
         ))
           pointerOf(entry.path),

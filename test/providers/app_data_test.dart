@@ -16,7 +16,7 @@ void main() {
   late Directory home;
 
   setUpAll(() async {
-    home = Directory.systemTemp.createTempSync('flclash-app-data-');
+    home = Directory.systemTemp.createTempSync('chilirocket-app-data-');
     await useAppPaths(home);
   });
 

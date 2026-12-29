@@ -1,4 +1,4 @@
-package com.follow.clash.service
+package com.chilirocket.app.service
 
 import android.content.ComponentCallbacks2
 import java.util.concurrent.Executor

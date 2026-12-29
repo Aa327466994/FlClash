@@ -278,7 +278,7 @@ void main() {
       expect(harness.saved().trustedFingerprint, isNull);
     });
 
-    testWidgets('installs where FlClash has a trust store', (tester) async {
+    testWidgets('installs where ChiliRocket has a trust store', (tester) async {
       final store = FakeMitmTrustStore(MitmTrust.notInstalled);
       await harness.pumpView(
         tester,

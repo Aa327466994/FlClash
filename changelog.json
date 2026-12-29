@@ -254,12 +254,12 @@
             {
               "id": "49bab1c",
               "scope": "tailscale",
-              "text": "Tailscale shows as suspended instead of connecting while on-demand rules suspend FlClash"
+              "text": "Tailscale shows as suspended instead of connecting while on-demand rules suspend ChiliRocket"
             },
             {
               "id": "4324c74",
               "scope": "profiles",
-              "text": "Subscription updates on Windows and Linux identify as FlClash again in the default User-Agent"
+              "text": "Subscription updates on Windows and Linux identify as ChiliRocket again in the default User-Agent"
             },
             {
               "id": "75e06da",
@@ -353,7 +353,7 @@
             {
               "id": "41c03ce",
               "scope": "linux",
-              "text": "If FlClash was pinned to the panel or favorites, pin it again after this update"
+              "text": "If ChiliRocket was pinned to the panel or favorites, pin it again after this update"
             },
             {
               "id": "b1983d9",
@@ -490,7 +490,7 @@
             {
               "id": "5e1d1d5",
               "scope": "core",
-              "text": "FlClash now runs on the Concord core, with smart groups, faster rule loading and a built-in Rust TUN stack on every platform"
+              "text": "ChiliRocket now runs on the Concord core, with smart groups, faster rule loading and a built-in Rust TUN stack on every platform"
             },
             {
               "id": "503bd17",
@@ -1151,7 +1151,7 @@
             {
               "id": "6928521",
               "scope": "desktop",
-              "text": "Sidebar blur; Windows fixes; keeps system proxies FlClash didn't set"
+              "text": "Sidebar blur; Windows fixes; keeps system proxies ChiliRocket didn't set"
             },
             {
               "id": "eaaf3e3",

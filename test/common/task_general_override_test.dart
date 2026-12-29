@@ -21,7 +21,7 @@ Future<Map<String, Object?>> _configOf(PatchClashConfig patchConfig) async {
         overrides: const ProfileOverrides(),
         appendSystemDns: false,
         addedRules: const [],
-        defaultUA: 'FlClash-Test',
+        defaultUA: 'ChiliRocket-Test',
       ),
     ),
   );
